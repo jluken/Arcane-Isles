@@ -191,7 +191,7 @@ public class CharStats : MonoBehaviour
     private int maxHealth => MaxHealthCalc(GetCurrStat(StatVal.endurance));
     public static int MaxMagickCalc(int arcana) { return 2 * arcana; }
     private int maxMagick => MaxMagickCalc(GetCurrStat(StatVal.arcana));
-    private int sigilSlots => (GetCurrStat(StatVal.arcana) + 1) / 2;
+    private int sigilSlots => (GetCurrStat(StatVal.arcana) + 7) / 2; // TODO: maybe double? More meaningful arcana, but bloated abilities
     public static int ActionPointsCalc(int finesse) { return 6 + finesse; }
     private int actionPoints => ActionPointsCalc(GetCurrStat(StatVal.finesse));
     private int evade => GetCurrStat(StatVal.finesse) + 6;  // TODO: make it easier to hit? Is this used?
@@ -208,6 +208,8 @@ public class CharStats : MonoBehaviour
         statMap[StatVal.actionPoints] = actionPoints;
         statMap[StatVal.sigilSlots] = sigilSlots;
         statMap[StatVal.evade] = evade;
+        if(PartyController.Instance.activePartyMember != null) PartyController.Instance.activePartyMember.SetCharacterActions();
+        //PartyController.Instance.UpdateParty();  // TODO: better way to handle this for all stat updates
     }
 
     public void maxBars()
@@ -277,6 +279,7 @@ public class CharStats : MonoBehaviour
 
     public int addModifier(StatVal stat, int amount, float duration)
     {
+        Debug.Log("Adding modifier");
         int[] existingIDs = this.modifiers.Keys.ToArray();
         var newId = rnd.Next();
         while (existingIDs.Contains(newId)) newId = rnd.Next();
@@ -284,6 +287,7 @@ public class CharStats : MonoBehaviour
         PartyController.Instance.UpdateParty();
         // TODO: eventually allow potions to add new actions, not just stat modifiers? [status effects]
         if(duration > 0) { modifierTimeouts[newId] = GameData.Instance.gameTime + duration; }
+        setDerivedStats();
         return newId;
     }
 
@@ -294,11 +298,13 @@ public class CharStats : MonoBehaviour
             modifiers.Remove(modId);
             modifierTimeouts.Remove(modId);
         }
+        setDerivedStats();
     }
 
     public void removeModifier(int id)
     {
         modifiers.Remove(id);
+        setDerivedStats();
     }
 
     public void updateHealth(int amount = 0)
@@ -332,6 +338,7 @@ public class CharStats : MonoBehaviour
             }
         }
         PartyController.Instance.UpdateParty();
+        setDerivedStats();
     }
 
     public void SetStatBoxes(StatVal stat, int val)
@@ -344,7 +351,7 @@ public class CharStats : MonoBehaviour
         return skillBoxMap[stat];
     }
 
-    public void ResetSkills() { foreach (var skill in SkillAttrMap.Keys) statMap[skill] = 0; }
+    public void ResetSkills() { foreach (var skill in SkillAttrMap.Keys) statMap[skill] = 0; setDerivedStats(); }
 
     public int currStatMods(StatVal stat)
     {
@@ -371,6 +378,7 @@ public class CharStats : MonoBehaviour
         statMap[StatVal.health] = GetCurrStat(StatVal.maxHealth);
         statMap[StatVal.magick] = GetCurrStat(StatVal.maxMagick);
         // TODO: handle spell selection [magic/status]
+        setDerivedStats();
     }
 
 }

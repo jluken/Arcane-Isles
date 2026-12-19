@@ -183,10 +183,10 @@ public class Character : Selectable
     {
         var totalAbilities = new List<AbilityAction>();
         var mainWeapon = inventory.GetEquipment(EntityInventory.EquipmentInvType.holdMainHand);
-        if(mainWeapon != null) totalAbilities.AddRange(mainWeapon.ItemActions());
-        else if (defaultWeapon != null) totalAbilities.AddRange(defaultWeapon.ItemActions());
+        if(mainWeapon != null) totalAbilities.AddRange(mainWeapon.ItemActions(EntityInventory.EquipmentInvType.holdMainHand));
+        else if (defaultWeapon != null) totalAbilities.AddRange(defaultWeapon.ItemActions(EntityInventory.EquipmentInvType.na));
         var offWeapon = inventory.GetEquipment(EntityInventory.EquipmentInvType.holdOffHand);
-        if (offWeapon != null) totalAbilities.AddRange(offWeapon.ItemActions());
+        if (offWeapon != null) totalAbilities.AddRange(offWeapon.ItemActions(EntityInventory.EquipmentInvType.holdOffHand));
         foreach ( var action in totalAbilities) { action.SetActor(this); }
         return totalAbilities;
     }
@@ -194,7 +194,7 @@ public class Character : Selectable
     public List<AbilityAction> GetSigilAbilities()
     {
         if (sigils == null) return new List<AbilityAction>();
-        var abilities = sigils.PreparedSigilAbilities();
+        var abilities = sigils.SigilAbilities();
         foreach (var action in abilities) { if(action != null) action.SetActor(this); }
         return abilities;
     }
@@ -228,7 +228,9 @@ public class Character : Selectable
 
     public void Alert()  // TODO: maybe move this to Character and make a more universal system?
     {
-        if (onSight) combatantType = CombatManager.CombatantType.Enemy;
+        if (onSight) { combatantType = CombatManager.CombatantType.Enemy;
+            EventHandler.Instance.TriggerMakeEnemy(this); // TODO: combine and make callable
+        }
     }
 
     private void FixedUpdate()
@@ -240,6 +242,7 @@ public class Character : Selectable
     {
         Debug.Log("Fight me for " + gameObject.name);
         combatantType = CombatManager.CombatantType.Enemy;  // TODO: handle other possible alliances (only considering player attacking rando?)
+        EventHandler.Instance.TriggerMakeEnemy(this); // TODO: combine into single callable
         //isAggroed = true;
         //SetToCombat();
         CombatManager.Instance.InitiateCombat(new List<Character> { this });
@@ -259,8 +262,13 @@ public class Character : Selectable
 
     public virtual void SetActiveChar()
     {
-        CombatManager.Instance.SetActions(this, GetWeaponAbilities(), GetSigilAbilities());
+        SetCharacterActions();
         StateMachine.CurrentPlayerState.SetActiveChar();
+    }
+
+    public void SetCharacterActions()
+    {
+        CombatManager.Instance.SetActions(this, GetWeaponAbilities(), GetSigilAbilities());
     }
 
     public virtual void SetIdle()

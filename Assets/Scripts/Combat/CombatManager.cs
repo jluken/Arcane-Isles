@@ -326,6 +326,7 @@ public class CombatManager : MonoBehaviour
     public void SetCurrentAction(int actionIdx)
     {
         if (selectedIdx == actionIdx) UnsetAction();
+        else if (GetAction(actionIdx).immediateAct) UseCombatAbility(actionIdx, GetAction(actionIdx));
         else selectedIdx = actionIdx;
         UpdateCombatDisplay(selectedIdx, GetAction(selectedIdx));
         combatActionUpdate.Invoke();
@@ -379,7 +380,7 @@ public class CombatManager : MonoBehaviour
                 LockAction(action);
                 Debug.Log("Starting action: " + action);
                 StartCoroutine(action.UseAbility());
-                if (!combatActive) InitiateCombat(new List<Character> { PartyController.Instance.activePartyMember });
+                //if (!combatActive) InitiateCombat(new List<Character> { PartyController.Instance.activePartyMember });
                 //SpendActionPoints(currentAction.UseAbility(activeCombatant, target));
                 SelectionController.Instance.playerUnderControl = prev;
             }
@@ -467,7 +468,7 @@ public class CombatManager : MonoBehaviour
         executingAction = null;
 
         if (selectedIdx >= weaponIdx && selectedIdx < sigilIdx) actor.inventory.UseMainWeapon();
-        else if (selectedIdx >= sigilIdx) actor.sigils.ActivateSigil(selectedIdx - sigilIdx);
+        //else if (selectedIdx >= sigilIdx) actor.sigils.ActivateSigil(selectedIdx - sigilIdx);
         selectedIdx = -1;
         if (activeCombatant != null) activeCombatant.SetActiveChar();
         combatActionUpdate.Invoke();

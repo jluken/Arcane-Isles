@@ -16,7 +16,7 @@ public class Bomb : WeaponItem
         return new AoeAttackAction(name: "Throw", icon: bombIcon, range: range, weaponAttack: true, attackCost: swingAp, damageDie: damageDie, radius: radius);
     }
 
-    public override List<AbilityAction> ItemActions()
+    public override List<AbilityAction> ItemActions(EntityInventory.EquipmentInvType itemSource)
     {
         return new List<AbilityAction>() { new AoeAttackAction(name: "Throw", icon: bombIcon, range: range, weaponAttack: true, attackCost: swingAp, damageDie: damageDie, radius: radius) };
     }

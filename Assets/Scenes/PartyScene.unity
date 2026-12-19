@@ -725,6 +725,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7504396571943478859, guid: 8d35153cadd876c4e958db9e43631cc0, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 0f2dfff27529d6c4eb7b7ab8f875378c, type: 3}
     - target: {fileID: 9103874006994836209, guid: 8d35153cadd876c4e958db9e43631cc0, type: 3}
       propertyPath: m_Name
       value: Destination
@@ -767,7 +771,7 @@ Transform:
   m_GameObject: {fileID: 1042328343}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 14.4500065, y: -2.2666667, z: -7.4333696}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1.6666666, y: 1.1111112, z: 1.6666666}
   m_ConstrainProportionsScale: 0
   m_Children:

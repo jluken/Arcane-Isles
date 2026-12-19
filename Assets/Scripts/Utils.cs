@@ -1,3 +1,4 @@
+using NUnit;
 using System;
 using System.Net;
 using Unity.Mathematics;
@@ -15,7 +16,8 @@ public class Utils
     public static bool LineOfSight(GameObject origin, Vector3 target)
     {
         int barrier = 1 << LayerMask.NameToLayer("Barrier");
-        return !Physics.Linecast(origin.transform.position, target, barrier);
+        var blocked = Physics.Linecast(origin.transform.position, target, barrier);
+        return !blocked;
     }
 
     public static Vector3 GroundPoint(GameObject obj)

@@ -62,8 +62,8 @@ public class ItemSlot : MonoBehaviour, IPointerClickHandler, IDropHandler
 
     public void CreateDraggable(InventoryData itemData) 
     {
-        dragObject = Instantiate(dragPrefab, transform.position, Quaternion.identity);
-        dragObject.transform.SetParent(transform);
+        dragObject = Instantiate(dragPrefab, transform, false);
+        //dragObject.transform.SetParent(transform, false);
         var draggable = dragObject.GetComponent<DraggableItem>();
         draggable.invSlot = slotID;
         draggable.image.sprite = itemData.sprite;
@@ -138,16 +138,13 @@ public class ItemSlot : MonoBehaviour, IPointerClickHandler, IDropHandler
 
     public void OnLeftClick()
     {
-        Debug.Log("left click");
         if (itemSelected && this.itemData != null)
         {
-            Debug.Log("Activate");
             slotPanel.ActivateItem(this.itemData, slotID);
             slotPanel.DeselectMenuSlots();
         }
         else
         {
-            Debug.Log("select");
             slotPanel.SelectItem(this.itemData, slotID);
             selectedShader.SetActive(true);
             itemSelected = true;

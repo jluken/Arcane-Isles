@@ -16,10 +16,10 @@ public class SigilSaveData
             etchedSigils.Add(charSigils.etchedSigils[j].name);
         }
 
-        preparedSigils = new Dictionary<int, string>();
-        foreach(var slotNum in charSigils.preparedSigils.Keys)
-        {
-            if (charSigils.preparedSigils[slotNum].Item1 != null && charSigils.preparedSigils[slotNum].Item2 == true) preparedSigils[slotNum] =charSigils.preparedSigils[slotNum].Item1.name;
-        }
+        preparedSigils = new Dictionary<int, string>();  // TODO: get rid of this (might break saves)
+        //foreach(var slotNum in charSigils.preparedSigils.Keys)
+        //{
+        //    if (charSigils.preparedSigils[slotNum].Item1 != null && charSigils.preparedSigils[slotNum].Item2 == true) preparedSigils[slotNum] =charSigils.preparedSigils[slotNum].Item1.name;
+        //}
     }
 }

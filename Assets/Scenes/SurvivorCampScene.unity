@@ -1172,6 +1172,7 @@ GameObject:
   - component: {fileID: 597588045}
   - component: {fileID: 597588054}
   - component: {fileID: 597588053}
+  - component: {fileID: 597588055}
   m_Layer: 13
   m_Name: Mr Tunnels
   m_TagString: Player
@@ -1727,6 +1728,18 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &597588055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 597588027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa659e2a99d310b4f9bfbc8890d9041b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Survivor
 --- !u!1 &704512416
 GameObject:
   m_ObjectHideFlags: 0
@@ -4121,6 +4134,7 @@ GameObject:
   - component: {fileID: 1418875985}
   - component: {fileID: 1418876000}
   - component: {fileID: 1418875999}
+  - component: {fileID: 1418876001}
   m_Layer: 13
   m_Name: Diane
   m_TagString: Player
@@ -4676,6 +4690,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   sandStep: {fileID: 0}
+--- !u!114 &1418876001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1418875983}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa659e2a99d310b4f9bfbc8890d9041b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Survivor
 --- !u!1001 &1525746875
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5527,6 +5553,7 @@ GameObject:
   - component: {fileID: 1660249513}
   - component: {fileID: 1660249528}
   - component: {fileID: 1660249527}
+  - component: {fileID: 1660249529}
   m_Layer: 13
   m_Name: Will
   m_TagString: Player
@@ -6082,6 +6109,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   sandStep: {fileID: 0}
+--- !u!114 &1660249529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1660249511}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa659e2a99d310b4f9bfbc8890d9041b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Survivor
 --- !u!1 &1752502029
 GameObject:
   m_ObjectHideFlags: 0
@@ -7169,6 +7208,7 @@ GameObject:
   - component: {fileID: 1640500864137888330}
   - component: {fileID: 3802340932065820112}
   - component: {fileID: 6050156517784373337}
+  - component: {fileID: 9022375922510669179}
   m_Layer: 7
   m_Name: Charles
   m_TagString: Player
@@ -7594,6 +7634,18 @@ MonoBehaviour:
   hasEquip: 0
   money: 72
   merchant: 0
+--- !u!114 &9022375922510669179
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4329134769927105361}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa659e2a99d310b4f9bfbc8890d9041b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Survivor
 --- !u!1001 &9065070659949130732
 PrefabInstance:
   m_ObjectHideFlags: 0

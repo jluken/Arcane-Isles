@@ -10,8 +10,8 @@ public class Healing : WeaponItem
 
     public Sprite healingIcon;
 
-    public override List<AbilityAction> ItemActions()
+    public override List<AbilityAction> ItemActions(EntityInventory.EquipmentInvType itemSource)
     {
-        return new List<AbilityAction>() { new HealAction(name: "Heal", icon: healingIcon, range: 1.5f, healCost: healAp, slots: healingSlots, modifier: StatVal.physick) };
+        return new List<AbilityAction>() { new HealAction(name: "Heal", icon: healingIcon, range: 1.5f, healCost: healAp, slots: healingSlots, modifier: StatVal.physick, itemSource: itemSource) };
     }
 }

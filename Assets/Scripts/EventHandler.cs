@@ -18,6 +18,12 @@ public class EventHandler : MonoBehaviour
         deathEvent?.Invoke(npc);
     }
 
+    public event CharEvent makeEnemy;
+    public void TriggerMakeEnemy(Character npc)
+    {
+        makeEnemy?.Invoke(npc);
+    }
+
     public delegate void CharMovementEvent(Character npc, string movement);
     public event CharMovementEvent charMovement;
 

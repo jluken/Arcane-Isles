@@ -8,7 +8,7 @@ public class HealAction : InteractionAction
     public int healthSlots;
     public StatVal modifier;
 
-    public HealAction(int healCost, int slots, StatVal modifier, string name = "", Sprite icon = null, float range = 0f, Character actor = null, Selectable target = null, string animation = null) : base(name: name, actionCost: healCost, icon: icon, range: range, actor: actor, target: target, animation: animation)
+    public HealAction(int healCost, int slots, StatVal modifier, string name = "", Sprite icon = null, float range = 0f, Character actor = null, Selectable target = null, string animation = null, EntityInventory.EquipmentInvType itemSource = EntityInventory.EquipmentInvType.na) : base(name: name, actionCost: healCost, icon: icon, range: range, actor: actor, target: target, animation: animation, itemSource: itemSource)
     {
         this.healthSlots = slots;
         this.modifier = modifier;
@@ -38,6 +38,7 @@ public class HealAction : InteractionAction
         yield return new WaitForSeconds(1.0f); // TODO: first aid timeskip?
 
         victim.charStats.updateHealth(totalHealing);
+        //actor.inventory. // TODO: maybe handle "consumption" here using itemSource instead of from inventory?
         CombatManager.Instance.FinishAction();
         yield break;
     }

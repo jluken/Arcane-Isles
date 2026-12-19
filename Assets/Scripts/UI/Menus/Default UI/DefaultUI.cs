@@ -125,7 +125,7 @@ public class DefaultUI : MenuScreen
         }
         else
         {
-            var actions = CombatManager.Instance.actions;
+            var actions = CombatManager.Instance.actions;  // TODO: handle updating actions without creating event loop
             //CombatManager.Instance.SetActions(selectedNPC.GetWeaponAbilities(), selectedNPC.GetSigilAbilities());
             ActionMenu.SetActive(true);
             NextTurnButton.interactable = CombatManager.Instance.combatActive;

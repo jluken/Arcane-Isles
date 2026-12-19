@@ -82,7 +82,7 @@ public class InventoryData : ScriptableObject
         return null;
     }
 
-    public virtual List<AbilityAction> ItemActions()
+    public virtual List<AbilityAction> ItemActions(EntityInventory.EquipmentInvType itemSource)
     {
         return new List<AbilityAction>();
     }

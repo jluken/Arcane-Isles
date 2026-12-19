@@ -33,6 +33,7 @@ public class PlaceholderEquip : MonoBehaviour
 
     public void Unequip()
     {
+        knife.SetActive(false);
         sword.SetActive(false);
         gun.SetActive(false);
         //bomb.SetActive(false);

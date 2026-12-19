@@ -204,12 +204,15 @@ public class EntityInventory : MonoBehaviour
         
         equipment[type] = itemData;
         EquipModel();
+        PartyController.Instance.UpdateParty();
+        PartyController.Instance.activePartyMember.SetCharacterActions();  // TODO: consolidate this logic
     }
 
     public void EquipModel() // TODO: placeholder for more complex equipment system
     {
         if(GetComponent<PlaceholderEquip>() != null)
         {
+            GetComponent<PlaceholderEquip>().Unequip();
             foreach (var (type, itemData) in equipment)
             {
                 if (itemData != null && itemData.name.ToLower().Contains("sword"))
@@ -220,14 +223,14 @@ public class EntityInventory : MonoBehaviour
                 {
                     GetComponent<PlaceholderEquip>().Equip("knife");
                 }
-                else if (itemData != null && itemData.name.ToLower().Contains("gun"))
+                else if (itemData != null && itemData.name.ToLower().Contains("pistol"))
                 {
                     GetComponent<PlaceholderEquip>().Equip("gun");
                 }
-                else if (type == EquipmentInvType.holdMainHand)
-                {
-                    GetComponent<PlaceholderEquip>().Unequip();
-                }
+                //else if (type == EquipmentInvType.holdMainHand)
+                //{
+                //    GetComponent<PlaceholderEquip>().Unequip();
+                //}
             }
         }
     }
@@ -243,6 +246,8 @@ public class EntityInventory : MonoBehaviour
         }
         if (leftover != null) leftover.DropItem(transform.position);
         EquipModel(); // TODO: figure out how to grab "equipped" inventory
+        PartyController.Instance.UpdateParty();
+        PartyController.Instance.activePartyMember.SetCharacterActions();
     }
 
     public InventoryData GetEquipment(EquipmentInvType type)
@@ -332,7 +337,7 @@ public class EntityInventory : MonoBehaviour
     public bool ItemCheck(string itemName)
     {
         if (itemName == null) return false;
-        return inventory.Any(inv => inv.type.itemName == itemName);  // TODO: maybe make a count for robustness
+        return inventory.Any(inv => inv.type != null && inv.type.itemName == itemName);  // TODO: maybe make a count for robustness
     }
 
     public void DropAllInventory()

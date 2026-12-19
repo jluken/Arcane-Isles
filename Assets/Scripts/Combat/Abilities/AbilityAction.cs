@@ -13,7 +13,10 @@ public abstract class AbilityAction
 
     public Character actor;
 
-    public AbilityAction(string name="", int actionCost = -1, Sprite icon = null, float range=-1f, Character actor=null, string animation=null)
+    public EntityInventory.EquipmentInvType itemSource;
+    public bool immediateAct;
+
+    public AbilityAction(string name="", int actionCost = -1, Sprite icon = null, float range=-1f, Character actor=null, string animation=null, EntityInventory.EquipmentInvType itemSource= EntityInventory.EquipmentInvType.na, bool isImmediate = false)
     {
         actionName = name;
         this.actionCost = actionCost;
@@ -21,6 +24,8 @@ public abstract class AbilityAction
         this.actor = actor;
         this.range = range;
         this.animation = animation;
+        this.itemSource = itemSource;
+        this.immediateAct = isImmediate;
     }
 
     public void SetActor(Character actor)

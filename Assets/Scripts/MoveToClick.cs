@@ -201,19 +201,21 @@ public class MoveToClick : MonoBehaviour
     {
         var agentWidth = Math.Max(agent.transform.localScale.x, agent.transform.localScale.z);
         var interactRad = agent.GetComponent<Character>().reach;
-        var rawPath = PathToPoint(target.transform.position);
+        //var closestPoint = target.transform.position
+        var closestPoint = target.GetComponent<Collider>().ClosestPoint(agent.transform.position);  // TODO: smarter "path finding"
+        var rawPath = PathToPoint(closestPoint);
         if (rawPath == null) return agent.transform.position; // too close to move "near" target; stay still
         const float interactBuffer = 0.05f;
 
         int backtrack = 1;
-        var ghostPoint = new Vector3(rawPath.corners[^backtrack].x, target.transform.position.y, rawPath.corners[^backtrack].z);
+        var ghostPoint = new Vector3(rawPath.corners[^backtrack].x, closestPoint.y, rawPath.corners[^backtrack].z);
         while (target.GetComponent<Collider>().ClosestPoint(ghostPoint) == ghostPoint && backtrack < rawPath.corners.Length)
         {
             backtrack++;
-            ghostPoint = new Vector3(rawPath.corners[^backtrack].x, target.transform.position.y, rawPath.corners[^backtrack].z);
+            ghostPoint = new Vector3(rawPath.corners[^backtrack].x, closestPoint.y, rawPath.corners[^backtrack].z);
         }
-        var pointOfContact = target.GetComponent<Collider>().ClosestPoint(ghostPoint);
-        var pathToEdge = PathToPoint(pointOfContact);
+        //var pointOfContact = target.GetComponent<Collider>().ClosestPoint(ghostPoint);
+        var pathToEdge = PathToPoint(closestPoint);
 
         return PointAlongPath(pathToEdge, (PathDist(pathToEdge) - (interactRad * agentWidth/2)) + interactBuffer); ;
     }

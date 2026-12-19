@@ -11,7 +11,7 @@ public class AttackAction : InteractionAction
     public bool precisionAttack;
     public bool powerAttack;
 
-    public AttackAction(int attackCost, int damageDice, int modifier, bool precisionAttack = false, bool powerAttack = false, string name = "", Sprite icon = null, float range = 0f, Character actor = null, Selectable target = null, string animation = null) : base(name: name, actionCost: attackCost, icon: icon, range: range, actor: actor, target: target, animation: animation)
+    public AttackAction(int attackCost, int damageDice, int modifier, bool precisionAttack = false, bool powerAttack = false, string name = "", Sprite icon = null, float range = 0f, Character actor = null, Selectable target = null, string animation = null, EntityInventory.EquipmentInvType itemSource = EntityInventory.EquipmentInvType.na) : base(name: name, actionCost: attackCost, icon: icon, range: range, actor: actor, target: target, animation: animation, itemSource: itemSource)
     {
         this.damageDice = damageDice;
         this.modifier = modifier;

@@ -92,7 +92,7 @@ public class CharacterMenu : MenuScreen
 
     public override void DeactivateMenu()
     {
-        if(currChar != null) currChar.sigils.ClearExcessSigils();
+        //if(currChar != null) currChar.sigils.ClearExcessSigils();
         SetInitLevel(false);
         CharMenu.SetActive(false);
         UIActive = false;
@@ -111,7 +111,7 @@ public class CharacterMenu : MenuScreen
         CharMenu.SetActive(true);
         Debug.Log("Set char menu");
 
-        foreach (SkillBar s in skillBars) s.Populate(currChar, levelUp);
+        foreach (SkillBar s in skillBars) s.Populate(currChar, levelUp, true);
         //foreach (StatVal skill in CharStats.Skills) statIncreases[skill] = 0;
         vigor.text = currChar.charStats.GetCurrStat(StatVal.vigor, false).ToString();
         finesse.text = currChar.charStats.GetCurrStat(StatVal.finesse, false).ToString();
@@ -231,7 +231,7 @@ public class CharacterMenu : MenuScreen
             //var nextActionButton = Instantiate(emptyButtonPrefab, etchedSigils.transform);
             //etchedSigilObjs.Add(nextActionButton);
             etchedSigilObjs[i].GetComponent<Image>().sprite = charSigil.sprite;
-            etchedSigilObjs[i].GetComponent<Button>().onClick.AddListener(() => PrePrepSigil(charSigil));
+            //etchedSigilObjs[i].GetComponent<Button>().onClick.AddListener(() => PrePrepSigil(charSigil));
             etchedSigilObjs[i].SetActive(true);
         }
 
@@ -242,63 +242,61 @@ public class CharacterMenu : MenuScreen
             sigil.GetComponent<Button>().onClick.RemoveAllListeners();
             sigil.SetActive(false);
         }
-        Debug.Log("sigils: " + currChar.sigils);
-        Debug.Log("prepared: " + currChar.sigils.preparedSigils);
-        var lastSigilSlot = currChar.sigils.preparedSigils.Count > 0 ? currChar.sigils.preparedSigils.Keys.Max() : -1;
+        var lastSigilSlot = currChar.sigils.etchedSigils.Count > 0 ? currChar.sigils.etchedSigils.Count - 1 : -1;
         for (int i = 0; i <= lastSigilSlot; i++)
         {
             Debug.Log("preparing sigil");
             //var nextActionButton = Instantiate(emptyButtonPrefab, preparedSigils.transform);
             //preparedSigilObjs.Add(nextActionButton);
-            if(!currChar.sigils.preparedSigils.ContainsKey(i) || currChar.sigils.preparedSigils[i].Item1 == null) // empty slot
+            if(currChar.sigils.etchedSigils[i] == null) // empty slot
             {
                 Debug.Log("empty sigil");
                 preparedSigilObjs[i].GetComponent<Image>().sprite = null;
             }
-            else if(currChar.sigils.preparedSigils[i].Item2 == false)  // preprepped sigil
-            {
-                Debug.Log("preprepped sigil");
-                var sigil = currChar.sigils.preparedSigils[i].Item1;
-                var buttonImage = preparedSigilObjs.Last().GetComponent<Image>();
-                buttonImage.sprite = sigil.sprite;
+            //else if(currChar.sigils.preparedSigils[i].Item2 == false)  // preprepped sigil
+            //{
+            //    Debug.Log("preprepped sigil");
+            //    var sigil = currChar.sigils.preparedSigils[i].Item1;
+            //    var buttonImage = preparedSigilObjs.Last().GetComponent<Image>();
+            //    buttonImage.sprite = sigil.sprite;
 
-                Color tempColor = buttonImage.color;
-                tempColor.a = 0.5f;
-                buttonImage.color = tempColor;
-                int currIdx = i;
-                preparedSigilObjs[i].GetComponent<Button>().onClick.AddListener(() => UnPrepSigil(currIdx));
-                preparedSigilObjs[i].SetActive(true);
-            }
+            //    Color tempColor = buttonImage.color;
+            //    tempColor.a = 0.5f;
+            //    buttonImage.color = tempColor;
+            //    int currIdx = i;
+            //    preparedSigilObjs[i].GetComponent<Button>().onClick.AddListener(() => UnPrepSigil(currIdx));
+            //    preparedSigilObjs[i].SetActive(true);
+            //}
             else  // prepped sigil
             {
                 Debug.Log("prepped sigil");
-                var sigil = currChar.sigils.preparedSigils[i].Item1;
+                var sigil = currChar.sigils.etchedSigils[i];
                 var buttonImage = preparedSigilObjs[i].GetComponent<Image>();
                 buttonImage.sprite = sigil.sprite;
-                preparedSigilObjs[i].GetComponent<Button>().onClick.AddListener(() => UnPrepSigil(i));
+                //preparedSigilObjs[i].GetComponent<Button>().onClick.AddListener(() => UnPrepSigil(i));
                 preparedSigilObjs[i].SetActive(true);
                 // TODO: maybe way to remove prepared sigils to clear up slots other than just spending them?
             }
         }
 
-        magickCost.text = currChar.sigils.CostToPrepare() + "/" + currChar.charStats.GetCurrStat(StatVal.magick);
+        //magickCost.text = currChar.sigils.CostToPrepare() + "/" + currChar.charStats.GetCurrStat(StatVal.magick);
     }
 
-    private void PrePrepSigil(Sigil sigil) // TODO: maybe replace these with events that update the display
-    {
-        if (currChar.sigils.PreprepSigil(sigil)) DisplaySigils();
-    }
+    //private void PrePrepSigil(Sigil sigil) // TODO: maybe replace these with events that update the display
+    //{
+    //    if (currChar.sigils.PreprepSigil(sigil)) DisplaySigils();
+    //}
 
-    private void UnPrepSigil(int i)
-    {
-        Debug.Log("unprep " + i);
-        if (currChar.sigils.UnprepSigil(i)) DisplaySigils();
-    }
+    //private void UnPrepSigil(int i)
+    //{
+    //    Debug.Log("unprep " + i);
+    //    if (currChar.sigils.UnprepSigil(i)) DisplaySigils();
+    //}
 
-    public void PrepSigils()
-    {
-        if (currChar.sigils.PrepareSigils()) DisplaySigils();
-    }
+    //public void PrepSigils()
+    //{
+    //    if (currChar.sigils.PrepareSigils()) DisplaySigils();
+    //}
 
     public override bool IsActive()
     {

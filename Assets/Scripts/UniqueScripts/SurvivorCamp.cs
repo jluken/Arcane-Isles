@@ -12,6 +12,7 @@ public class SurvivorCamp : MonoBehaviour
         if (!DialogueLua.GetVariable("SwirlingIsle.Camp.Arrived").asBool && other.gameObject.GetComponent<PartyMember>() != null)
         {
             DialogueLua.SetVariable("SwirlingIsle.Camp.Arrived", true);
+            DialogueInterface.Instance.ActivateQuestEntry("Stranded", 2);
             DialogueInterface.SpeakBark(doctor, "Over here!");
         }
     }

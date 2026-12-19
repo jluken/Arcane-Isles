@@ -5,7 +5,7 @@ public class InteractionAction : AbilityAction
 {
     protected Selectable target;
 
-    public InteractionAction(string name = "", int actionCost = -1, Sprite icon = null, float range = -1f, Character actor = null, Selectable target = null, string animation = null) : base(name: name, actionCost: actionCost, icon: icon, range: range, actor: actor, animation: animation)
+    public InteractionAction(string name = "", int actionCost = -1, Sprite icon = null, float range = -1f, Character actor = null, Selectable target = null, string animation = null, EntityInventory.EquipmentInvType itemSource = EntityInventory.EquipmentInvType.na) : base(name: name, actionCost: actionCost, icon: icon, range: range, actor: actor, animation: animation, itemSource: itemSource)
     {
         if (target != null) SetTarget(target);
     }

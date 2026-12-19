@@ -138,7 +138,7 @@ public class Selectable : MonoBehaviour
 
     public virtual List<SelectionData> Actions()
     {
-        var acts = new List<SelectionData>() { goHere, inspectSelection};
+        var acts = new List<SelectionData>() { inspectSelection, goHere };
         return acts;
     }
 

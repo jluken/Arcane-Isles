@@ -13,12 +13,12 @@ public class CharSigils : MonoBehaviour  // TODO: save system
     public List<Sigil> initEtchedSigils;
 
     public List<Sigil> etchedSigils;
-    public Dictionary<int, (Sigil, bool)> preparedSigils;  // mapped to slotNum, boolean for locked in
+    //public Dictionary<int, (Sigil, bool)> preparedSigils;  // mapped to slotNum, boolean for locked in  // TODO: get rid of "prepared" and just auto prepare etched?
 
     void Awake()
     {
         SetInitSigils();
-        preparedSigils = new();
+        //preparedSigils = new();
     }
 
     private void SetInitSigils()
@@ -37,11 +37,11 @@ public class CharSigils : MonoBehaviour  // TODO: save system
             etchedSigils.Add(Resources.Load<Sigil>("Scriptables/" + saveData.etchedSigils[j]));
         }
 
-        preparedSigils = new();
-        foreach(var slotNum in saveData.preparedSigils.Keys)
-        {
-            preparedSigils[slotNum] = (Resources.Load<Sigil>("Scriptables/" + saveData.preparedSigils[slotNum]), true);
-        }
+        //preparedSigils = new();
+        //foreach(var slotNum in saveData.preparedSigils.Keys)
+        //{
+        //    preparedSigils[slotNum] = (Resources.Load<Sigil>("Scriptables/" + saveData.preparedSigils[slotNum]), true);
+        //}
     }
 
     public bool EtchSigil(Sigil sigil)
@@ -63,67 +63,67 @@ public class CharSigils : MonoBehaviour  // TODO: save system
         return true;
     }
 
-    public bool PreprepSigil(Sigil sigil)
-    {
-        int slotNum = Enumerable.Range(0, character.charStats.GetCurrStat(StatVal.sigilSlots)).
-            Where(i => !preparedSigils.ContainsKey(i) || preparedSigils[i].Item1 == null).DefaultIfEmpty(-1).First();
-        if (!etchedSigils.Contains(sigil) || slotNum == -1) return false;
+    //public bool PreprepSigil(Sigil sigil)
+    //{
+    //    int slotNum = Enumerable.Range(0, character.charStats.GetCurrStat(StatVal.sigilSlots)).
+    //        Where(i => !preparedSigils.ContainsKey(i) || preparedSigils[i].Item1 == null).DefaultIfEmpty(-1).First();
+    //    if (!etchedSigils.Contains(sigil) || slotNum == -1) return false;
 
-        preparedSigils[slotNum] = (sigil, false);
-        Debug.Log("prepped");
+    //    preparedSigils[slotNum] = (sigil, false);
+    //    Debug.Log("prepped");
 
-        return true;
-    }
+    //    return true;
+    //}
 
-    public bool UnprepSigil(int i)
-    {
-        if(!preparedSigils.ContainsKey(i) || preparedSigils[i].Item2 == true) return false;
-        preparedSigils.Remove(i);
-        return true;
-    }
+    //public bool UnprepSigil(int i)
+    //{
+    //    if(!preparedSigils.ContainsKey(i) || preparedSigils[i].Item2 == true) return false;
+    //    preparedSigils.Remove(i);
+    //    return true;
+    //}
 
-    public int CostToPrepare()
-    {
-        Debug.Log("Cost to prepare");
-        foreach(var sigil in preparedSigils.Values) Debug.Log(sigil.Item1.arcanaCost);
-        return preparedSigils.Values.Where(sigil => sigil.Item2 == false).Sum(sigil => sigil.Item1.arcanaCost);
-    }
+    //public int CostToPrepare()
+    //{
+    //    Debug.Log("Cost to prepare");
+    //    foreach(var sigil in preparedSigils.Values) Debug.Log(sigil.Item1.arcanaCost);
+    //    return preparedSigils.Values.Where(sigil => sigil.Item2 == false).Sum(sigil => sigil.Item1.arcanaCost);
+    //}
 
-    public bool PrepareSigils()
-    {
-        int arcanaCost = CostToPrepare();
-        if(arcanaCost > character.charStats.GetCurrStat(StatVal.arcana)) return false;
+    //public bool PrepareSigils()
+    //{
+    //    int arcanaCost = CostToPrepare();
+    //    if(arcanaCost > character.charStats.GetCurrStat(StatVal.arcana)) return false;
 
-        character.charStats.updateMagick(-arcanaCost);
-        var sigilKeys = preparedSigils.Keys.ToList();
-        foreach (int i in sigilKeys)
-        {
-            if (preparedSigils[i].Item2 == false) preparedSigils[i] = (preparedSigils[i].Item1, true);
-        }
+    //    character.charStats.updateMagick(-arcanaCost);
+    //    var sigilKeys = preparedSigils.Keys.ToList();
+    //    foreach (int i in sigilKeys)
+    //    {
+    //        if (preparedSigils[i].Item2 == false) preparedSigils[i] = (preparedSigils[i].Item1, true);
+    //    }
 
-        return true;
-    }
+    //    return true;
+    //}
 
-    public void ClearExcessSigils()
-    {
-        var sigilKeys = preparedSigils.Keys.ToList();
-        foreach (int i in sigilKeys)
-        {
-            if(preparedSigils[i].Item2 == false) preparedSigils.Remove(i);
-        }
-    }
+    //public void ClearExcessSigils()
+    //{
+    //    var sigilKeys = preparedSigils.Keys.ToList();
+    //    foreach (int i in sigilKeys)
+    //    {
+    //        if(preparedSigils[i].Item2 == false) preparedSigils.Remove(i);
+    //    }
+    //}
 
-    public bool ActivateSigil(int slotNum)
-    {
-        Debug.Log("Activate sigil " + slotNum);
-        if (!preparedSigils.ContainsKey(slotNum) || preparedSigils[slotNum].Item2 != true) return false;
-        preparedSigils[slotNum] = (null, false);
-        return true;
-    }
+    //public bool ActivateSigil(int slotNum)
+    //{
+    //    Debug.Log("Activate sigil " + slotNum);
+    //    if (!preparedSigils.ContainsKey(slotNum) || preparedSigils[slotNum].Item2 != true) return false;
+    //    preparedSigils[slotNum] = (null, false);
+    //    return true;
+    //}
 
-    public List<AbilityAction> PreparedSigilAbilities()
+    public List<AbilityAction> SigilAbilities()
     {
         return Enumerable.Range(0, character.charStats.GetCurrStat(StatVal.sigilSlots)).
-            Select(i => preparedSigils.ContainsKey(i) && preparedSigils[i].Item2 ? preparedSigils[i].Item1.action : null).ToList();
+            Select(i => etchedSigils.Count > i ? etchedSigils[i].action : null).ToList();
     }
 }
