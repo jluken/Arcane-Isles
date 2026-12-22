@@ -303,11 +303,17 @@ public class Character : Selectable
 
 public class Talk : Interaction
 {
-    public override void Interact(Character player, Selectable interactable)
+    public override void Interact(Character player, Selectable interactable)  
     {
         if (interactable.GetComponent<Character>() == null) { Debug.LogError("Can only talk to NPCs"); }
         var npc = interactable.GetComponent<Character>();
-        DialogueInterface.Instance.StartPlayerCharConversation(npc.charConversation, player, npc);
+
+        if(player != PartyController.Instance.playerChar)
+        {
+            if(npc == PartyController.Instance.playerChar) DialogueInterface.Instance.StartPlayerCharConversation(npc.charConversation, npc, player);
+            else DialogueInterface.Instance.StartPlayerCharConversation(npc.charConversation, PartyController.Instance.playerChar, npc);// TODO: eventually handle better when a companion tries to talk to someone
+        }
+        else DialogueInterface.Instance.StartPlayerCharConversation(npc.charConversation, player, npc);
     }
 }
 

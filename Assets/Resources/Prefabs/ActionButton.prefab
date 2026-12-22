@@ -283,4 +283,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5a81405b3c8231e4bbbb75af59d8a93a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InfoHover
+  title: 
   text: 

@@ -1397,7 +1397,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c8094ff1d3bf6184e8425c143869d80a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Character
-  description: A beleagured man carefully inspects a table of documents
+  description: 'The bearded man masks his exhaustion with an air of menace and rum '
   hoverInfo: 
   renderBody: {fileID: 570109431}
   animator: {fileID: 570109430}
@@ -3061,7 +3061,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c8094ff1d3bf6184e8425c143869d80a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Character
-  description: A woman works diligently on a damaged longboat
+  description: The woman bounces her leg with impatience as she looks around distrustfully.
   hoverInfo: 
   renderBody: {fileID: 852558577}
   animator: {fileID: 852558578}
@@ -4717,7 +4717,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95728c884db1556488f2aa86436087c4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inspectable
-  description: 
+  description: A wooden cask of rum that's been set up in the camp. Empty bottles
+    litter the ground beneath it.
   hoverInfo: 
   inspectConv: SwirlingIsle.PirateCamp.Cask
 --- !u!4 &2066127590
@@ -4936,7 +4937,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95728c884db1556488f2aa86436087c4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inspectable
-  description: 
+  description: A beached rowboat used to reach the sloop anchored just offshore.
   hoverInfo: 
   inspectConv: SwirlingIsle.PirateCamp.Rowboat
 --- !u!4 &2121391357

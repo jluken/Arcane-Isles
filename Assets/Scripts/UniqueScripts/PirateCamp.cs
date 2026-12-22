@@ -61,7 +61,7 @@ public class PirateCamp : MonoBehaviour
 
     public void PirateCampFight(string eventTag)
     {
-        if (eventTag != "pirateCampFight") return;
+        if (eventTag != "PirateCampFight") return;
 
         lucy.FightMe();
         capn.FightMe();

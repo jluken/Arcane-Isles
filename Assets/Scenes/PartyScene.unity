@@ -6497,7 +6497,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   description: 
-  hoverInfo: 'Main '
+  hoverInfo: 
   renderBody: {fileID: 1823615816247700}
   animator: {fileID: 95664576356707734}
   interactRad: {fileID: 2394911103204674550}
@@ -6558,8 +6558,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8aad09d27fcae548b4f8652b21691a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharSigils
-  initEtchedSigils:
-  - {fileID: 11400000, guid: fd4c8fae02b498142b456c5971277914, type: 2}
+  initEtchedSigils: []
   etchedSigils: []
 --- !u!114 &9053108686238225129
 MonoBehaviour:

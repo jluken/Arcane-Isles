@@ -517,7 +517,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8a7b290dc52eca41ba31fe837a95d27, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Container
-  description: 
+  description: A box of supplies
   hoverInfo: 
 --- !u!1001 &139621523
 PrefabInstance:
@@ -4236,7 +4236,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c8094ff1d3bf6184e8425c143869d80a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Character
-  description: A woman works diligently on a damaged longboat
+  description: The woman works diligently on a damaged boat
   hoverInfo: 
   renderBody: {fileID: 852558577}
   animator: {fileID: 852558578}
@@ -5442,8 +5442,8 @@ MonoBehaviour:
   containerId: 
   maxInv: 42
   initInv:
-  - {fileID: 11400000, guid: 2e0b62b6ec1b3c149951cb55181f4eac, type: 2}
-  initInvStacks: 02000000
+  - {fileID: 11400000, guid: 7508d9cc246e5ea44b46c6f8506cc2e3, type: 2}
+  initInvStacks: 01000000
   initHoldMainHand: {fileID: 0}
   initHoldOffHand: {fileID: 0}
   initTorso: {fileID: 0}
@@ -5465,7 +5465,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8a7b290dc52eca41ba31fe837a95d27, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Container
-  description: 
+  description: A small container for holding supplies
   hoverInfo: 
 --- !u!1 &1649081970
 GameObject:

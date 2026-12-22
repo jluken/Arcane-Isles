@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Rope
   m_EditorClassIdentifier: Assembly-CSharp::InventoryData
   itemName: Rope
-  description: '100ft of hempen rope '
+  description: '100 feet of hempen rope '
   sprite: {fileID: 21300000, guid: ffd1f92120ca4f64c91be121bf22547c, type: 3}
   itemPrefab: {fileID: 159636, guid: 2517edab04218034f93896fdb78af04d, type: 3}
   price: 4

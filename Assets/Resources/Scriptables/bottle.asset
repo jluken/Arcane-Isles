@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: bottle
   m_EditorClassIdentifier: Assembly-CSharp::InventoryData
   itemName: Bottle
-  description: 
+  description: An empty bottle.
   sprite: {fileID: 21300000, guid: c8e948781ae9b6e4d96744f00129604f, type: 3}
   itemPrefab: {fileID: 903877647940535486, guid: 83c715273f58a9540acf446bb2c69d34, type: 3}
   price: 0

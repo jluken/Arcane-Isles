@@ -141,9 +141,9 @@ public class DefaultUI : MenuScreen
                 if (selectedNPC != PartyController.Instance.activePartyMember || CombatManager.Instance.InAction()) actionButtons[i].GetComponent<Button>().interactable = false;
                 else actionButtons[i].GetComponent<Button>().interactable = true;
                 //buttonActions.Add(action);
-                if(i == CombatManager.Instance.ActionIdx) actionButtons[i].GetComponent<Button>().image.color = Color.red; // TODO: temp effect
+                if(i == CombatManager.Instance.ActionIdx) actionButtons[i].GetComponent<Button>().image.color = Color.orange; // TODO: temp effect
                 else actionButtons[i].GetComponent<Button>().image.color = Color.white;
-                actionButtons[i].SetActive(true);
+                actionButtons[i].SetActive(actions[i] != null);  // TODO: refactor for brevity
             }
         }
     }

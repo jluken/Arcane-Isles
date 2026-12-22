@@ -57,6 +57,6 @@ public class HealAction : InteractionAction
 
     public override string ActionInfo()
     {
-        return "Heal top " + actor.charStats.GetCurrStat(StatVal.physick) + "D of " + healthSlots;
+        return "Heal top " + actor.charStats.GetCurrStat(StatVal.physick) + " of " + healthSlots + "D";
     }
 }

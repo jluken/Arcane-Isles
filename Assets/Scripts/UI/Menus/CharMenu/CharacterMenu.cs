@@ -63,6 +63,7 @@ public class CharacterMenu : MenuScreen
 
     public GameObject etchedSigils;
     public List<GameObject> etchedSigilObjs;
+    public GameObject sigilText;
     public GameObject preparedSigils;
     public List<GameObject> preparedSigilObjs;
     public TMP_Text magickCost;
@@ -225,6 +226,7 @@ public class CharacterMenu : MenuScreen
             sigil.SetActive(false);
         }
         //etchedSigilObjs.Clear();
+        sigilText.SetActive(currChar.sigils.etchedSigils.Count > 0);  // TODO: have this turn on for everyone after flag
         for(int i = 0; i < currChar.sigils.etchedSigils.Count; i++)
         {
             var charSigil = currChar.sigils.etchedSigils[0];

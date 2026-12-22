@@ -353,7 +353,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 70053ebef81f6674eb5cebcc66eeed14, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  description: 
+  description: A crab which has made its home in the remains of some poor soul
   hoverInfo: 
   renderBody: {fileID: 1923538821}
   animator: {fileID: 1923538820}
@@ -367,10 +367,10 @@ MonoBehaviour:
   onSight: 0
   SideToJoin: 2
   CombatBehavior: {fileID: 11400000, guid: c7642238240f56d46a5fefc7c55f6c1e, type: 2}
-  PathMarkers: []
+  AwarePlayers: []
   AggroRad: {fileID: 733637402}
   AwareRad: {fileID: 82691649}
-  AwarePlayers: []
+  PathMarkers: []
 --- !u!1 &82691647
 GameObject:
   m_ObjectHideFlags: 0
@@ -694,7 +694,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95728c884db1556488f2aa86436087c4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inspectable
-  description: 
+  description: A corpse half eaten by beach crabs
   hoverInfo: 
   inspectConv: SwirlingIsle.Beach.Corpse
 --- !u!65 &143779675
@@ -1563,7 +1563,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 70053ebef81f6674eb5cebcc66eeed14, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  description: 
+  description: A crab which now feasts on the remains of some poor soul
   hoverInfo: 
   renderBody: {fileID: 1414178225}
   animator: {fileID: 1414178227}
@@ -1577,10 +1577,10 @@ MonoBehaviour:
   onSight: 0
   SideToJoin: 2
   CombatBehavior: {fileID: 11400000, guid: c7642238240f56d46a5fefc7c55f6c1e, type: 2}
-  PathMarkers: []
+  AwarePlayers: []
   AggroRad: {fileID: 1326445204}
   AwareRad: {fileID: 1435389470}
-  AwarePlayers: []
+  PathMarkers: []
 --- !u!1 &733637400
 GameObject:
   m_ObjectHideFlags: 0
@@ -3159,7 +3159,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95728c884db1556488f2aa86436087c4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inspectable
-  description: 
+  description: The shattered remains of The Albatross
   hoverInfo: 
   inspectConv: SwirlingIsle.Beach.Wreck
 --- !u!4 &1234414353
@@ -4447,7 +4447,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 70053ebef81f6674eb5cebcc66eeed14, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  description: 
+  description: A crab which has made its home in the remains of some poor soul
   hoverInfo: 
   renderBody: {fileID: 1958014977}
   animator: {fileID: 1958014980}
@@ -4461,10 +4461,10 @@ MonoBehaviour:
   onSight: 0
   SideToJoin: 2
   CombatBehavior: {fileID: 11400000, guid: c7642238240f56d46a5fefc7c55f6c1e, type: 2}
-  PathMarkers: []
+  AwarePlayers: []
   AggroRad: {fileID: 548454536}
   AwareRad: {fileID: 1344895313}
-  AwarePlayers: []
+  PathMarkers: []
 --- !u!114 &1750135895
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5301,10 +5301,8 @@ MonoBehaviour:
   maxInv: 42
   initInv:
   - {fileID: 11400000, guid: 4612aa7d4479ba84c84b4fabe8c52b8b, type: 2}
-  - {fileID: 11400000, guid: 86f41e52bb03c9444972234330969c48, type: 2}
   - {fileID: 11400000, guid: 008e9bd91c79770409a22f8c7aa8ab3e, type: 2}
-  - {fileID: 11400000, guid: 008e9bd91c79770409a22f8c7aa8ab3e, type: 2}
-  initInvStacks: 01000000010000000100000001000000
+  initInvStacks: 0200000001000000
   initHoldMainHand: {fileID: 0}
   initHoldOffHand: {fileID: 0}
   initTorso: {fileID: 0}
@@ -5326,7 +5324,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8a7b290dc52eca41ba31fe837a95d27, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Container
-  description: 
+  description: A ship's supply crate
   hoverInfo: 
 --- !u!1 &1932003448
 GameObject:

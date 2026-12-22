@@ -20,6 +20,7 @@ public class NavMapScript : MenuScreen
     public RectTransform worldMapContent;
 
     public TMP_Text miles;
+    public TMP_Text date;
 
     //public GameObject ui;
     public bool traveling;
@@ -79,18 +80,25 @@ public class NavMapScript : MenuScreen
         mapOpen = false;
     }
 
-    public override void ActivateMenu()
+    public override void ActivateMenu()  // TODO: (maybe) make list of discovered settlements appear in map key
     {
         
         ActivateWorldMap();
         mapOpen = true;
         pageInteraction.enabled = traveling;
+        miles.text = (1 / worldMapContent.localScale.y).ToString("0.00") + " mi";
+        UpdateDate();
         exitButton.SetActive(!traveling);
     }
 
     public override bool IsActive()
     {
         return mapOpen;
+    }
+
+    public void UpdateDate()
+    {
+        date.text = GameData.DateString((float)GameData.Instance.gameTime);
     }
 
     public void CenterMapOnPoint(Vector2 anchoredPos)

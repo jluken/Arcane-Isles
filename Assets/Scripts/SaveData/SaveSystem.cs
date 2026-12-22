@@ -141,6 +141,7 @@ public static class SaveSystem
         {
             File.Copy(tempImgPath, savePath, true);
         }
+        else if (File.Exists(savePath)) File.Delete(savePath);
     }
 
     public static void DeleteSave(string saveName)

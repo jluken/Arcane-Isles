@@ -1109,7 +1109,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95728c884db1556488f2aa86436087c4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inspectable
-  description: 
+  description: An enigmatic altar with arcane energy flowing from it
   hoverInfo: 
   inspectConv: SwirlingIsle.Temple.Idol
 --- !u!4 &390123649
@@ -1200,7 +1200,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 70053ebef81f6674eb5cebcc66eeed14, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  description: 
+  description: A hungry creature scouring the floor for its next meal
   hoverInfo: 
   renderBody: {fileID: 1116537748}
   animator: {fileID: 1116537751}
@@ -1836,7 +1836,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8a7b290dc52eca41ba31fe837a95d27, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Container
-  description: 
+  description: The bloody corpse of a man you've not seen before
   hoverInfo: 
 --- !u!65 &684916975
 BoxCollider:
@@ -1969,7 +1969,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8a7b290dc52eca41ba31fe837a95d27, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Container
-  description: 
+  description: The bloody corpse of a man you've not seen before
   hoverInfo: 
 --- !u!65 &735451509
 BoxCollider:
@@ -2240,7 +2240,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95728c884db1556488f2aa86436087c4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inspectable
-  description: 
+  description: A glowing sigil carved into the temple wall
   hoverInfo: 
   inspectConv: SwirlingIsle.Temple.Teleport1
 --- !u!4 &817487188
@@ -2737,7 +2737,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 70053ebef81f6674eb5cebcc66eeed14, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  description: 
+  description: A hungry creature scouring the floor for its next meal
   hoverInfo: 
   renderBody: {fileID: 1633595399}
   animator: {fileID: 1633595402}
@@ -4304,7 +4304,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95728c884db1556488f2aa86436087c4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inspectable
-  description: 
+  description: A glowing sigil carved into the temple floor
   hoverInfo: 
   inspectConv: SwirlingIsle.Temple.Teleport2
 --- !u!4 &1216761247
@@ -5479,7 +5479,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95728c884db1556488f2aa86436087c4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inspectable
-  description: 
+  description: An elaborate relief depicting religious scenes carved into the temple
+    wall
   hoverInfo: 
   inspectConv: SwirlingIsle.Temple.MagicText
 --- !u!4 &1641980410
@@ -5629,7 +5630,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8a7b290dc52eca41ba31fe837a95d27, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Container
-  description: 
+  description: The remains of one of the midshipmen from The Albatross
   hoverInfo: 
 --- !u!1 &1742347474
 GameObject:
@@ -6847,7 +6848,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95728c884db1556488f2aa86436087c4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inspectable
-  description: 
+  description: The body of Joseph Taylor, former Captain of The Albatross
   hoverInfo: 
   inspectConv: SwirlingIsle.Temple.Captain
 --- !u!4 &2066127590
