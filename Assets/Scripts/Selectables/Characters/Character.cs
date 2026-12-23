@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
+using UnityEngine.TextCore.Text;
 using UnityEngine.Windows;
 using static PartyData;
 
@@ -46,6 +47,8 @@ public class Character : Selectable
     public AggroRad AggroRad;
     public AwareRad AwareRad;
 
+    public bool disturbed; // Used to keep track of whether need to bump out of custom animation TODO: maybe revisit with better state idea
+
     public override void Awake()
     {
         talk = new SelectionData(this)
@@ -88,9 +91,9 @@ public class Character : Selectable
 
         CombatManager.Instance.callToArms += SetToCombat;
         CombatManager.Instance.setPeace += EndCombat;
+        animator.SetBool("Disturbed", disturbed);
         base.Start();
 
-        
     }
 
     public override void Update()
@@ -128,6 +131,8 @@ public class Character : Selectable
         transform.rotation = Quaternion.identity * Quaternion.Euler(charSaveData.rot[0], charSaveData.rot[1], charSaveData.rot[2]);
         if (!Enum.TryParse(charSaveData.combatantType, out combatantType)) combatantType = CombatManager.CombatantType.Bystander;
         LoadState(charSaveData.stateName);
+        disturbed = charSaveData.disturbed;
+        animator.SetBool("Disturbed", disturbed);
     }
 
 
@@ -262,6 +267,7 @@ public class Character : Selectable
 
     public virtual void SetActiveChar()
     {
+        CombatManager.Instance.selectedIdx = -1;
         SetCharacterActions();
         StateMachine.CurrentPlayerState.SetActiveChar();
     }

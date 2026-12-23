@@ -18,6 +18,7 @@ public class DeadState : CharState
     {
         character.mover.StopMoving();
         character.combatantType = CombatManager.CombatantType.Dead;
+        character.mover.GetDown();
         //character.mover.PlantFeet();
         base.EnterState();
     }

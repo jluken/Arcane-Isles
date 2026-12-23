@@ -73,7 +73,7 @@ public class MoveToClick : MonoBehaviour
 
         if (!agent.pathPending)
         {
-            if (!startedMoving && agent.velocity.sqrMagnitude > movingThreshold) { startedMoving = true; stopCount = 0;}
+            if (!startedMoving && agent.velocity.sqrMagnitude > movingThreshold) { startedMoving = true; character.disturbed = true; stopCount = 0;}
             if (agent.hasPath && agent.velocity.sqrMagnitude <= movingThreshold) //stuck //TODO: also stop if never got to start moving after some amount of time
             {
                 stopCount++;
@@ -318,9 +318,9 @@ public class MoveToClick : MonoBehaviour
         gettingUp=false;
     }
 
-    public void GetDown()
+    public void GetDown(bool forceFall = false)
     {
         prone = true;
-        animationOverride = "Prone";
+        if(forceFall) animationOverride = "Prone";
     }
 }

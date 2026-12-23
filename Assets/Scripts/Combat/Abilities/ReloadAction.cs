@@ -21,7 +21,11 @@ public class ReloadAction : AbilityAction
     public override IEnumerator UseAbility()
     {
         var currentEmptyWeapon = actor.inventory.GetEquipment(itemSource) as EmptyWeapon;
+        Debug.Log("itemSource: " + itemSource);
+        Debug.Log("equipment: " + actor.inventory.GetEquipment(itemSource));
+        Debug.Log("empty weapon: " + currentEmptyWeapon);
         actor.inventory.SetEquipment(itemSource, currentEmptyWeapon.loaded);
+        CombatManager.Instance.FinishAction(); // TODO: enforce this being present
         yield return null;
     }
 

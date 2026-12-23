@@ -19,12 +19,12 @@ public class EmptyWeapon : WeaponItem
 
     public override AbilityAction DefaultAttack()
     {
-        return new ReloadAction(name: "Shoot", icon: actionIcon, range: range, attackCost: attackAp, damageDice: damageDie, modifier: modifier, animation: "pistol", powerAttack: power, precisionAttack: precision);
+        return new ReloadAction(name: "Shoot", icon: actionIcon, range: range, attackCost: attackAp, damageDice: damageDie, modifier: modifier, animation: "pistol", powerAttack: power, precisionAttack: precision, itemSource: EntityInventory.EquipmentInvType.holdMainHand);
     }
 
     public override List<AbilityAction> ItemActions(EntityInventory.EquipmentInvType sourceItem)
     {
-        return new List<AbilityAction>() { new ReloadAction(name: "Shoot", icon: actionIcon, range: range, attackCost: attackAp, damageDice: damageDie, modifier: modifier, animation: "pistol", powerAttack: power, precisionAttack: precision) };
+        return new List<AbilityAction>() { new ReloadAction(name: "Shoot", icon: actionIcon, range: range, attackCost: attackAp, damageDice: damageDie, modifier: modifier, animation: "pistol", powerAttack: power, precisionAttack: precision, itemSource: sourceItem) };
         // TODO: steal ideas from 5e24's knick/etc; have minor action can take even if not proper attack
     }
 }

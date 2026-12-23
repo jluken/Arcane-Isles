@@ -11,7 +11,8 @@ public class AttackAction : InteractionAction
     public bool precisionAttack;
     public bool powerAttack;
 
-    public AttackAction(int attackCost, int damageDice, int modifier, bool precisionAttack = false, bool powerAttack = false, string name = "", Sprite icon = null, float range = 0f, Character actor = null, Selectable target = null, string animation = null, EntityInventory.EquipmentInvType itemSource = EntityInventory.EquipmentInvType.na) : base(name: name, actionCost: attackCost, icon: icon, range: range, actor: actor, target: target, animation: animation, itemSource: itemSource)
+    public AttackAction(int attackCost, int damageDice, int modifier, bool precisionAttack = false, bool powerAttack = false, string name = "", Sprite icon = null, float range = 0f, Character actor = null, Selectable target = null, string animation = null, EntityInventory.EquipmentInvType itemSource = EntityInventory.EquipmentInvType.na) : 
+        base(name: name, actionCost: attackCost, icon: icon, range: range, actor: actor, target: target, animation: animation, itemSource: itemSource)
     {
         this.damageDice = damageDice;
         this.modifier = modifier;
@@ -38,7 +39,7 @@ public class AttackAction : InteractionAction
         damage = (damage > 0 ? Math.Max(damage + modifier, 1) : 0) + (powerAttack ? actor.charStats.GetCurrStat(StatVal.vigor) / 2 : 0);
         if (CombatManager.Instance.sneaking) CombatManager.Instance.ToggleSneak();
         
-        if (actor.animator != null) actor.animator.CrossFade(animation, 0.25f);  // TODO: generalize this
+        if (actor.animator != null) actor.animator.CrossFade(animation, 0.1f);  // TODO: generalize this
 
         CombatManager.Instance.LockAction(this);
         CombatManager.Instance.SpendActionPoints(actionCost); // account for floating point and wiggle room
@@ -46,7 +47,13 @@ public class AttackAction : InteractionAction
 
         actor.mover.RotateTowards(target.gameObject);
 
-        yield return new WaitForSeconds(1.0f);
+        var animationTime = 1.0f;
+        if (animation == "sword") animationTime = 2.0f;
+        else if (animation == "attack1") animationTime = 1.0f;
+        else if (animation == "punch") animationTime = 1.0f;
+        else if (animation == "shoot") animationTime = 0.5f;
+
+        yield return new WaitForSeconds(animationTime);  // Based off animation time. TODO: tie them together
 
         var diceRoll = Dice.RollDie(6) + Dice.RollDie(6);
         var hitCalc = (precisionAttack ? actor.charStats.GetCurrStat(StatVal.precision) : actor.charStats.GetCurrStat(StatVal.finesse)) + diceRoll - (victim.charStats.GetCurrStat(StatVal.finesse) + 6);

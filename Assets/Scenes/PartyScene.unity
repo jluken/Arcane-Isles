@@ -612,7 +612,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 4458428408063388}
+    m_TransformParent: {fileID: 4910135585214128}
     m_Modifications:
     - target: {fileID: 153342, guid: 7b27eab680b1fbb449f08de89301c2de, type: 3}
       propertyPath: m_Name
@@ -624,43 +624,43 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 438920, guid: 7b27eab680b1fbb449f08de89301c2de, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.05
+      value: 0.129
       objectReference: {fileID: 0}
     - target: {fileID: 438920, guid: 7b27eab680b1fbb449f08de89301c2de, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.042
       objectReference: {fileID: 0}
     - target: {fileID: 438920, guid: 7b27eab680b1fbb449f08de89301c2de, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.1
+      value: -0.063
       objectReference: {fileID: 0}
     - target: {fileID: 438920, guid: 7b27eab680b1fbb449f08de89301c2de, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.5
+      value: 0.36759236
       objectReference: {fileID: 0}
     - target: {fileID: 438920, guid: 7b27eab680b1fbb449f08de89301c2de, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.5
+      value: -0.6477162
       objectReference: {fileID: 0}
     - target: {fileID: 438920, guid: 7b27eab680b1fbb449f08de89301c2de, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.5
+      value: 0.57070756
       objectReference: {fileID: 0}
     - target: {fileID: 438920, guid: 7b27eab680b1fbb449f08de89301c2de, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.5
+      value: -0.34587932
       objectReference: {fileID: 0}
     - target: {fileID: 438920, guid: 7b27eab680b1fbb449f08de89301c2de, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
+      value: -4.669
       objectReference: {fileID: 0}
     - target: {fileID: 438920, guid: 7b27eab680b1fbb449f08de89301c2de, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 90
+      value: 119.48
       objectReference: {fileID: 0}
     - target: {fileID: 438920, guid: 7b27eab680b1fbb449f08de89301c2de, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: -90
+      value: -94.508
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1023,7 +1023,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 4458428408063388}
+    m_TransformParent: {fileID: 4910135585214128}
     m_Modifications:
     - target: {fileID: 196164, guid: 6e20f0d3eb67ca04c86f350bf30bc93b, type: 3}
       propertyPath: m_Name
@@ -1035,31 +1035,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 497824, guid: 6e20f0d3eb67ca04c86f350bf30bc93b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 0.09982555
       objectReference: {fileID: 0}
     - target: {fileID: 497824, guid: 6e20f0d3eb67ca04c86f350bf30bc93b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.0011599296
       objectReference: {fileID: 0}
     - target: {fileID: 497824, guid: 6e20f0d3eb67ca04c86f350bf30bc93b, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: 0.03283333
       objectReference: {fileID: 0}
     - target: {fileID: 497824, guid: 6e20f0d3eb67ca04c86f350bf30bc93b, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0
+      value: 0.0709928
       objectReference: {fileID: 0}
     - target: {fileID: 497824, guid: 6e20f0d3eb67ca04c86f350bf30bc93b, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0.008937505
       objectReference: {fileID: 0}
     - target: {fileID: 497824, guid: 6e20f0d3eb67ca04c86f350bf30bc93b, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.7071068
+      value: 0.70353395
       objectReference: {fileID: 0}
     - target: {fileID: 497824, guid: 6e20f0d3eb67ca04c86f350bf30bc93b, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.7071068
+      value: -0.7070503
       objectReference: {fileID: 0}
     - target: {fileID: 497824, guid: 6e20f0d3eb67ca04c86f350bf30bc93b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -1145,7 +1145,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 4458428408063388}
+    m_TransformParent: {fileID: 4910135585214128}
     m_Modifications:
     - target: {fileID: 182920, guid: 35eb5f7f35ca8e54889c663db5ee4520, type: 3}
       propertyPath: m_Name
@@ -1157,31 +1157,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 439242, guid: 35eb5f7f35ca8e54889c663db5ee4520, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 0.10421628
       objectReference: {fileID: 0}
     - target: {fileID: 439242, guid: 35eb5f7f35ca8e54889c663db5ee4520, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.0011599675
       objectReference: {fileID: 0}
     - target: {fileID: 439242, guid: 35eb5f7f35ca8e54889c663db5ee4520, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.05
+      value: -0.016973615
       objectReference: {fileID: 0}
     - target: {fileID: 439242, guid: 35eb5f7f35ca8e54889c663db5ee4520, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0
+      value: -0.0709928
       objectReference: {fileID: 0}
     - target: {fileID: 439242, guid: 35eb5f7f35ca8e54889c663db5ee4520, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: 0.008937505
       objectReference: {fileID: 0}
     - target: {fileID: 439242, guid: 35eb5f7f35ca8e54889c663db5ee4520, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.7071068
+      value: -0.70353395
       objectReference: {fileID: 0}
     - target: {fileID: 439242, guid: 35eb5f7f35ca8e54889c663db5ee4520, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.7071068
+      value: 0.7070503
       objectReference: {fileID: 0}
     - target: {fileID: 439242, guid: 35eb5f7f35ca8e54889c663db5ee4520, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -3385,9 +3385,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4278852480166596}
-  - {fileID: 1679525369}
-  - {fileID: 1598186047}
-  - {fileID: 795175051}
   m_Father: {fileID: 4910135585214128}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &4465985761462526
@@ -3895,6 +3892,9 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1679525369}
+  - {fileID: 1598186047}
+  - {fileID: 795175051}
   - {fileID: 4458428408063388}
   - {fileID: 4465985761462526}
   - {fileID: 4030336405148324}
@@ -6208,7 +6208,6 @@ GameObject:
   - component: {fileID: 9053108686238225127}
   - component: {fileID: 9053108686238225126}
   - component: {fileID: 9053108686238225125}
-  - component: {fileID: 9053108686238225124}
   - component: {fileID: 9053108686238225123}
   - component: {fileID: 9053108686238225122}
   - component: {fileID: 9053108686238225128}
@@ -6435,39 +6434,6 @@ MonoBehaviour:
   hasEquip: 1
   money: 10
   merchant: 0
---- !u!114 &9053108686238225124
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7604127806412255885}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 54d155ca90d88f64c89c0d325182c724, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  charImage: {fileID: 21300000, guid: a9b61840c87d6c440b54d834c4ff4cd3, type: 3}
-  charName: Dread Pirate Roberts
-  gender: M
-  age: 20
-  level: 1
-  naturalArmor: 0
-  vigor: 3
-  finesse: 1
-  psyche: 2
-  intimidation: 0
-  athletics: 0
-  survival: 0
-  endurance: 0
-  guile: 0
-  precision: 0
-  sleightOfHand: 0
-  stealth: 0
-  persuasion: 0
-  physick: 0
-  insight: 0
-  arcana: 0
 --- !u!114 &9053108686238225125
 MonoBehaviour:
   m_ObjectHideFlags: 0

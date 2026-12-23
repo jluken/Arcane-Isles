@@ -39,6 +39,7 @@ public class CharState
 
     public virtual void EnterCombat() {
         Debug.Log(character.charStats.charName + "entering combat");
+        character.disturbed = true;
         charStateMachine.ChangeState(character.IdleCombatState);
         character.mover.StopMoving();
         CombatManager.Instance.insertIntoInitiative(character, character.combatantType);

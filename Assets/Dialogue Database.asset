@@ -4330,8 +4330,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 4914.5303
-        y: 825.9198
+        x: 4916.704
+        y: 828.09375
         width: 160
         height: 30
     - id: 2
@@ -4921,7 +4921,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 5315.38
+        x: 5317.554
         y: 1072.8374
         width: 160
         height: 30
@@ -4982,7 +4982,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 5437.828
+        x: 5440.002
         y: 897.32764
         width: 160
         height: 30
@@ -6475,7 +6475,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 4562.373
+        x: 4564.547
         y: 2641.6523
         width: 160
         height: 30
@@ -8189,7 +8189,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 3470.1313
+        x: 3467.1902
         y: 4262.879
         width: 160
         height: 30
@@ -9638,13 +9638,13 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 7413.6914
+        x: 7415.865
         y: 1168.7981
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 5644.085, y: 682.39246}
-    canvasZoom: 0.45999998
+    canvasScrollPosition: {x: 2978.8884, y: 3219.768}
+    canvasZoom: 0.33999997
   - id: 7
     fields:
     - title: Title
@@ -9820,7 +9820,7 @@ MonoBehaviour:
       canvasRect:
         serializedVersion: 2
         x: 1814.8505
-        y: 825.3313
+        y: 827.37213
         width: 160
         height: 30
     - id: 3
@@ -11545,8 +11545,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: 'This young [var=PlayerFormal]''s name is [var=PlayerFirstName]. [var=PlayerThey]
-          assisted me in reviving Mr Cobb. '
+        value: 'This young [Variable=PlayerFormal]''s name is [Variable=PlayerFirstName].
+          [Variable=PlayerThey] assisted me in reviving Mr Cobb. '
         type: 0
         typeString: 
       - title: Sequence
@@ -11829,10 +11829,10 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: 'Hah! A [var=PlayerFormal] and a scholar after my own heart, and an
-          asset to the crew. With a few more like you, we''ll soon be off this island
-          and headed for home. When the captain returns I''ll be sure to tell him
-          of your resourcefulness. '
+        value: 'Hah! A [Variable=PlayerFormal] and a scholar after my own heart,
+          and an asset to the crew. With a few more like you, we''ll soon be off
+          this island and headed for home. When the captain returns I''ll be sure
+          to tell him of your resourcefulness. '
         type: 0
         typeString: 
       - title: Sequence
@@ -11887,7 +11887,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: '[var=PlayerFirstName], I hardly think that''s appropriate.'
+        value: '[Variable=PlayerFirstName], I hardly think that''s appropriate.'
         type: 0
         typeString: 
       - title: Sequence
@@ -12282,9 +12282,9 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: This is [var=PlayerFirstName]. [var=PlayerTheyre] another one of the
-          Albatross crew that washed ashore. [var=PlayerThey] offered to help me
-          look for more survivors.
+        value: This is [Variable=PlayerFirstName]. [Variable=PlayerTheyre] another
+          one of the Albatross crew that washed ashore. [Variable=PlayerThey] offered
+          to help me look for more survivors.
         type: 0
         typeString: 
       - title: Sequence
@@ -12507,7 +12507,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: 'My dear Variable["PlayerTitle"]) Variable["PlayerLastName"]), voyages
+        value: 'My dear [Variable=PlayerTitle] [Variable=PlayerLastName], voyages
           such as this are are the lifeblood of all the kingdoms of Kosema. '
         type: 0
         typeString: 
@@ -13169,7 +13169,7 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 1099.2219, y: 922.5752}
+    canvasScrollPosition: {x: 550.2422, y: 2169.5122}
     canvasZoom: 0.48999998
   - id: 8
     fields:
@@ -19408,7 +19408,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: Aye, Variable["PlayerInformal"]. We're from The Albatross and simply
+        value: Aye, [Variable=PlayerInformal]. We're from The Albatross and simply
           want to get home. Where's the rest of our crew? We'll make our way over
           and join up with the others.
         type: 0
@@ -19947,7 +19947,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: (Variable["PlayerFirstName"] these two are <i>lying</i>. I don't know
+        value: ([Variable=PlayerFirstName] these two are <i>lying</i>. I don't know
           what you have planned but we shouldn't do anything that might endanger
           the others.)
         type: 0
@@ -20308,7 +20308,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: Variable["PlayerInformal"], you just signed your death warrant
+        value: '[Variable=PlayerInformal], you just signed your death warrant'
         type: 0
         typeString: 
       - title: Sequence
@@ -21116,7 +21116,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: Good Variable["PlayerInformal"]! Let's head back to the ship and be
+        value: Good [Variable=PlayerInformal]! Let's head back to the ship and be
           away. We can drop you off at Sabre's Point.
         type: 0
         typeString: 
@@ -23035,7 +23035,7 @@ MonoBehaviour:
       canvasRect:
         serializedVersion: 2
         x: 3198.9607
-        y: 2054.7754
+        y: 2052.4497
         width: 160
         height: 30
     - id: 72
@@ -23083,7 +23083,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 3208.8906
+        x: 3211.2163
         y: 2112.153
         width: 160
         height: 30
@@ -23110,7 +23110,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: The Variable["PlayerInformal"] has a point. There's no need for any
+        value: The [Variable=PlayerInformal] has a point. There's no need for any
           further conflict. Right, Lucy?
         type: 0
         typeString: 
@@ -23664,8 +23664,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: <uppercase>Variable["PlayerTheyWere"]</uppercase> talking to me, and
-          Variable["PlayerThey"] make a good point. You're only captain because we
+        value: <uppercase>[Variable=PlayerTheyWere]</uppercase> talking to me, and
+          [Variable=PlayerThey] make a good point. You're only captain because we
           said you could be. Given the circumstances, it seems time to reevaluate.
         type: 0
         typeString: 
@@ -23911,7 +23911,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 2371.071
+        x: 2373.3965
         y: 1989.796
         width: 160
         height: 30
@@ -24095,7 +24095,7 @@ MonoBehaviour:
       canvasRect:
         serializedVersion: 2
         x: 3163.3376
-        y: 657.3991
+        y: 659.7247
         width: 160
         height: 30
     - id: 91
@@ -24231,7 +24231,7 @@ MonoBehaviour:
       canvasRect:
         serializedVersion: 2
         x: 735.1429
-        y: 1001.4005
+        y: 999.07495
         width: 160
         height: 30
     - id: 93
@@ -25412,8 +25412,8 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 2333.0151, y: 196.86359}
-    canvasZoom: 0.43000045
+    canvasScrollPosition: {x: 1857.3918, y: 1436.3945}
+    canvasZoom: 0.25000045
   - id: 12
     fields:
     - title: Title
@@ -30181,8 +30181,8 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 723.04645, y: 0}
-    canvasZoom: 0.64000046
+    canvasScrollPosition: {x: 0, y: 1541.7402}
+    canvasZoom: 0.49000058
   - id: 18
     fields:
     - title: Title
@@ -30371,8 +30371,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: Variable["PlayerFirstName"], I'd be careful if we go in there. How
-          nimble are you? Maybe we could sneak by.
+        value: '[Variable=PlayerFirstName], I''d be careful if we go in there. How
+          nimble are you? Maybe we could sneak by.'
         type: 0
         typeString: 
       - title: Sequence
@@ -31089,10 +31089,9 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: It looks like the pool is infused with Arcane energy. Many of the
-          islands here contain arcane magick within their soil and even fauna, it's
-          what funds most of the expeditions, but to see it so concentrated in one
-          place is most unusual.
+        value: It's not uncommon for raw, arcane energy to be found in some of the
+          isles, but a massive pool like this is something to behold. I'm sure there
+          are plenty of people who would love to get ahold of it.
         type: 0
         typeString: 
       - title: Sequence
@@ -31126,7 +31125,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1280.13
+        x: 1278.207
         y: 599.6214
         width: 160
         height: 30
@@ -31154,7 +31153,7 @@ MonoBehaviour:
         typeString: 
       - title: Dialogue Text
         value: You reach your arm into the liquid and a warm sensation travels up
-          through your shoulder deep into your chest. You feel it inside, courising
+          through your shoulder deep into your chest. You feel it inside, coursing
           through your newly acquired sigil.
         type: 0
         typeString: 
@@ -31183,8 +31182,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1066.9724
-        y: 939.09515
+        x: 1068.8955
+        y: 937.17206
         width: 160
         height: 30
     - id: 12
@@ -31255,7 +31254,7 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 482.69186, y: 0}
+    canvasScrollPosition: {x: 617.307, y: 186.53833}
     canvasZoom: 0.52000046
   - id: 20
     fields:
@@ -34017,7 +34016,7 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 0, y: 382.29724}
+    canvasScrollPosition: {x: 132.55798, y: 0}
     canvasZoom: 0.43000045
   syncInfo:
     syncActors: 0

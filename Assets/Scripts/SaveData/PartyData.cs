@@ -55,6 +55,7 @@ public class PartyData
         public EntityInventorySaveData inventory;
         public SigilSaveData charSigils;
         public string stateName;
+        public bool disturbed;
         public string combatantType;
 
         public string[] charMaterials;
@@ -89,6 +90,7 @@ public class PartyData
         charSaveData.inventory = new EntityInventorySaveData(inv);
         charSaveData.charSigils = new SigilSaveData(charSigils);
         charSaveData.stateName = npc.StateName();
+        charSaveData.disturbed = npc.disturbed;
         charSaveData.combatantType = npc.combatantType.ToString();
 
         Debug.Log("Material: " + npc.renderBody.GetComponent<SkinnedMeshRenderer>().sharedMaterials[0]);

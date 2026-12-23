@@ -241,6 +241,10 @@ public class CombatManager : MonoBehaviour
     {
         Debug.Log("End Combat");
         ResetCombat();
+        if (!Allies.Any(ally => ally.character.GetComponent<PartyMember>() != null && ally.character.StateName() == "ActiveCombatState")) { 
+            PartyController.Instance.playerChar.SetActiveChar();
+            PartyController.Instance.playerChar.mover.unfreezeCaller();
+        }
         setPeace.Invoke();
         combatActive = false;
         SelectionController.Instance.playerUnderControl = true;
@@ -273,8 +277,10 @@ public class CombatManager : MonoBehaviour
         {
             yield return plant;
         }
-        if (!combatActive) yield break;  // double check to see if combat ended dueing yields (eg player death)
         while(InAction()) yield return null; // account for if waiting for surprise attack to finish
+        if (!combatActive) yield break;  // double check to see if combat ended dueing yields (eg player death)
+        Debug.Log("Initiative size: " + combatantInitiative);
+        Debug.Log("turn num: " + turn);
         activeCombatant = combatantInitiative[turn].character;
         activeCombatant.SetActiveChar();
         // Set active combatant into navmesh agent

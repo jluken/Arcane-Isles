@@ -19,11 +19,11 @@ public class AmmoWeapon : WeaponItem
 
     public override AbilityAction DefaultAttack()
     {
-        return new FireAction(name: "Shoot", icon: actionIcon, range: range, attackCost: attackAp, damageDice: damageDie, modifier: modifier, animation: "pistol", powerAttack: power, precisionAttack: precision, itemSource: EntityInventory.EquipmentInvType.holdMainHand);
+        return new FireAction(name: "Shoot", icon: actionIcon, range: range, attackCost: attackAp, damageDice: damageDie, modifier: modifier, animation: "shoot", powerAttack: power, precisionAttack: precision, itemSource: EntityInventory.EquipmentInvType.holdMainHand);
     }
 
     public override List<AbilityAction> ItemActions(EntityInventory.EquipmentInvType sourceItem)
     {
-        return new List<AbilityAction>() { new FireAction(name: "Shoot", icon: actionIcon, range: range, attackCost: attackAp, damageDice: damageDie, modifier: modifier, animation: "pistol", powerAttack: power, precisionAttack: precision, itemSource: sourceItem) };
+        return new List<AbilityAction>() { new FireAction(name: "Shoot", icon: actionIcon, range: range, attackCost: attackAp, damageDice: damageDie, modifier: modifier, animation: "shoot", powerAttack: power, precisionAttack: precision, itemSource: sourceItem) };
     }
 }

@@ -16,8 +16,8 @@ public class Teleport : PointAction
 
     public float TeleportRange()
     {
-        range = 5;
-        return 5; actor.charStats.GetCurrStat(CharStats.StatVal.arcana);
+        range = actor.charStats.GetCurrStat(CharStats.StatVal.arcana);
+        return range;
     }
 
     public override bool CheckValidTarget(Vector3 target)

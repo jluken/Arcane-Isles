@@ -46,7 +46,7 @@ public class SceneLoader : MonoBehaviour
     {
         Slides.Instance.slidesEnd -= InitSpawn;
         SetToLevelSpawn("BeachManager", spawnLoc: 0);
-        PartyController.Instance.playerChar.mover.GetDown();
+        PartyController.Instance.playerChar.mover.GetDown(true);  // TODO: need better way
     }
 
 
