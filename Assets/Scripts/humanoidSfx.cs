@@ -6,6 +6,26 @@ public class HumanoidSfx : MonoBehaviour
 
     public void Step()
     {
-        charAudio.PlaySandStep();
+        charAudio.PlayStep();
+    }
+
+    public void Punch()
+    {
+        charAudio.PlayPunch();
+    }
+
+    public void Cut()
+    {
+        charAudio.PlayBlade();
+    }
+
+    public void Shoot()
+    {
+        charAudio.PlayGun();
+    }
+
+    public void Snip()
+    {
+        charAudio.PlaySnip();
     }
 }

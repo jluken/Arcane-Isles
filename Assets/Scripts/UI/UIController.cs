@@ -3,6 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.TextCore.Text;
@@ -139,8 +140,10 @@ public class UIController : MonoBehaviour
         DialogueManager.instance.conversationStarted += (sender) => ToggleConversationUI(true);
         DialogueManager.instance.conversationEnded += (sender) => ToggleConversationUI(false);
 
-        foreach(string key in screenKeyCodes.Keys) uiActions.FindAction(key).performed += (sender) => HandleJournalKey(key);
+        foreach (string key in screenKeyCodes.Keys) uiActions.FindAction(key).performed += (sender) => HandleJournalKey(key);
         uiActions.FindAction("Cancel").performed += (sender) => HandleCancel();
+
+        audioSource = GetComponent<AudioSource>();
     }
 
     public bool PauseAll()
@@ -189,6 +192,7 @@ public class UIController : MonoBehaviour
             if (!currOpen)
             {
                 defaultUI.DeactivateMenu();
+                PlaySound(paperOpen);
                 screenKeyCodes[key].ActivateMenu();
             }
         }
@@ -219,7 +223,8 @@ public class UIController : MonoBehaviour
     public void ActivateCharacterCreation(bool reset = false)
     {
         DeactivateAllMenus();
-        if(reset) charCreateMenu.ResetStats();
+        if (reset) charCreateMenu.ResetStats();
+        PlaySound(paperOpen);
         charCreateMenu.ActivateMenu();
     }
 
@@ -228,6 +233,7 @@ public class UIController : MonoBehaviour
         DeactivateAllMenus();
         intro = true;
         characterMenu.SetInitLevel(true);
+        PlaySound(paperOpen);
         characterMenu.ActivateMenu();
     }
 
@@ -271,6 +277,7 @@ public class UIController : MonoBehaviour
         CloseOverlays();
         defaultUI.DeactivateMenu();
         containerScreenScript.SetInventory(inventory);
+        PlaySound(chestOpen);
         containerScreenScript.ActivateMenu();
     }
 
@@ -315,7 +322,7 @@ public class UIController : MonoBehaviour
     public void ActivateLoadMenu()
     {
         CloseOverlays();
-       // defaultUI.DeactivateMenu();
+        // defaultUI.DeactivateMenu();
         savesMenu.SetLoadMode();
         savesMenu.ActivateMenu();
     }
@@ -336,6 +343,7 @@ public class UIController : MonoBehaviour
     {
         DeactivateAllMenus();
         NavMap.traveling = true;
+        PlaySound(paperOpen);
         NavMap.ActivateMenu();
     }
 
@@ -363,4 +371,21 @@ public class UIController : MonoBehaviour
         loadShadow.LoadImage(mapData["worldShadow"]);
         NavMap.worldMapContent.GetComponent<NavMapPage>().mapShadow.texture = loadShadow;
     }
+
+    // UI Sounds
+    private AudioSource audioSource;
+
+    public AudioClip paperOpen;  // TODO: put these in a single place
+    public AudioClip chestOpen;
+    public AudioClip scribble;
+
+    public void PlaySound(AudioClip clip, float vol = 0.5f)
+    {
+        audioSource.clip = clip;
+        audioSource.volume = vol;
+        audioSource.Play();
+    }
+
+    public void ButtonClickSound() { PlaySound(scribble, 0.1f); }
+
 }

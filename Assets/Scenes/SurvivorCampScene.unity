@@ -1490,6 +1490,7 @@ MonoBehaviour:
   AwarePlayers: []
   AggroRad: {fileID: 704512418}
   AwareRad: {fileID: 39898025}
+  disturbed: 0
 --- !u!114 &597588053
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1502,7 +1503,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02c3a549338557b41925606fc63b4792, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  sandStep: {fileID: 0}
+  sandStep: {fileID: 8300000, guid: ddcac52a793076149a2753ae4abee574, type: 3}
+  punch: {fileID: 8300000, guid: 21614e55598f661408dbbf6ba841da39, type: 3}
+  blade: {fileID: 0}
+  gun: {fileID: 0}
 --- !u!82 &597588054
 AudioSource:
   m_ObjectHideFlags: 0
@@ -4166,6 +4170,7 @@ MonoBehaviour:
   AwarePlayers: []
   AggroRad: {fileID: 1083414397}
   AwareRad: {fileID: 1752502031}
+  disturbed: 0
 --- !u!114 &1418875988
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4602,7 +4607,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02c3a549338557b41925606fc63b4792, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  sandStep: {fileID: 0}
+  sandStep: {fileID: 8300000, guid: ddcac52a793076149a2753ae4abee574, type: 3}
+  punch: {fileID: 8300000, guid: 21614e55598f661408dbbf6ba841da39, type: 3}
+  blade: {fileID: 8300000, guid: 88faff31bd7f7d947ac1a4db77e8d41e, type: 3}
+  gun: {fileID: 0}
 --- !u!114 &1418876001
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5600,6 +5608,7 @@ MonoBehaviour:
   AwarePlayers: []
   AggroRad: {fileID: 1578411859}
   AwareRad: {fileID: 726995504}
+  disturbed: 0
 --- !u!114 &1660249516
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6036,7 +6045,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02c3a549338557b41925606fc63b4792, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  sandStep: {fileID: 0}
+  sandStep: {fileID: 8300000, guid: ddcac52a793076149a2753ae4abee574, type: 3}
+  punch: {fileID: 8300000, guid: 21614e55598f661408dbbf6ba841da39, type: 3}
+  blade: {fileID: 0}
+  gun: {fileID: 0}
 --- !u!114 &1660249529
 MonoBehaviour:
   m_ObjectHideFlags: 0

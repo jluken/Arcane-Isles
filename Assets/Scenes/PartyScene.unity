@@ -6479,6 +6479,7 @@ MonoBehaviour:
   AwarePlayers: []
   AggroRad: {fileID: 1042328348}
   AwareRad: {fileID: 1935748394}
+  disturbed: 0
 --- !u!114 &9053108686238225127
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6651,6 +6652,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   sandStep: {fileID: 8300000, guid: 9392eda36c8312948af7c82715ac9ca2, type: 3}
+  stoneStep: {fileID: 8300000, guid: a09c4b5b820189f4aad13749b377ad91, type: 3}
+  punch: {fileID: 8300000, guid: 21614e55598f661408dbbf6ba841da39, type: 3}
+  blade: {fileID: 8300000, guid: 88faff31bd7f7d947ac1a4db77e8d41e, type: 3}
+  gun: {fileID: 8300000, guid: ed8eabea80509bc489f8e4c4a673e663, type: 3}
+  snip: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

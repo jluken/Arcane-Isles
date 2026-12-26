@@ -1154,7 +1154,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4235765791983192, guid: bfd6245ace6a1694d94da31f8f037213, type: 3}
       insertIndex: -1
       addedObject: {fileID: 285842536}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1622535323417420, guid: bfd6245ace6a1694d94da31f8f037213, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 570109434}
   m_SourcePrefab: {fileID: 100100000, guid: bfd6245ace6a1694d94da31f8f037213, type: 3}
 --- !u!4 &570109429 stripped
 Transform:
@@ -1176,6 +1179,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4235765791983192, guid: bfd6245ace6a1694d94da31f8f037213, type: 3}
   m_PrefabInstance: {fileID: 570109428}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &570109433 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1622535323417420, guid: bfd6245ace6a1694d94da31f8f037213, type: 3}
+  m_PrefabInstance: {fileID: 570109428}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &570109434
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 570109433}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2ec59b5ea722304198a7f73e8deae37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HumanoidSfx
+  charAudio: {fileID: 597588056}
 --- !u!1 &597588027
 GameObject:
   m_ObjectHideFlags: 0
@@ -1201,6 +1222,8 @@ GameObject:
   - component: {fileID: 597588045}
   - component: {fileID: 597588053}
   - component: {fileID: 597588054}
+  - component: {fileID: 597588056}
+  - component: {fileID: 597588057}
   m_Layer: 13
   m_Name: Captain Rous
   m_TagString: Player
@@ -1646,6 +1669,7 @@ MonoBehaviour:
   AwarePlayers: []
   AggroRad: {fileID: 1472764683}
   AwareRad: {fileID: 1800763445}
+  disturbed: 0
 --- !u!114 &597588053
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1673,6 +1697,120 @@ MonoBehaviour:
   sword: {fileID: 226426132}
   knife: {fileID: 1601618948}
   gun: {fileID: 285842537}
+--- !u!114 &597588056
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 597588027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02c3a549338557b41925606fc63b4792, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+  sandStep: {fileID: 8300000, guid: ddcac52a793076149a2753ae4abee574, type: 3}
+  punch: {fileID: 8300000, guid: 21614e55598f661408dbbf6ba841da39, type: 3}
+  blade: {fileID: 8300000, guid: 88faff31bd7f7d947ac1a4db77e8d41e, type: 3}
+  gun: {fileID: 8300000, guid: ed8eabea80509bc489f8e4c4a673e663, type: 3}
+  snip: {fileID: 0}
+--- !u!82 &597588057
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 597588027}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &839243776
 GameObject:
   m_ObjectHideFlags: 0
@@ -2287,7 +2425,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4675849870623474, guid: df040957e58c052478a7b75a7edc3a4d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 543315993}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1048917907515924, guid: df040957e58c052478a7b75a7edc3a4d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 852558581}
   m_SourcePrefab: {fileID: 100100000, guid: df040957e58c052478a7b75a7edc3a4d, type: 3}
 --- !u!4 &852558576 stripped
 Transform:
@@ -2309,6 +2450,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4675849870623474, guid: df040957e58c052478a7b75a7edc3a4d, type: 3}
   m_PrefabInstance: {fileID: 852558575}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &852558580 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1048917907515924, guid: df040957e58c052478a7b75a7edc3a4d, type: 3}
+  m_PrefabInstance: {fileID: 852558575}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &852558581
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 852558580}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2ec59b5ea722304198a7f73e8deae37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HumanoidSfx
+  charAudio: {fileID: 1418876002}
 --- !u!1 &866718117
 GameObject:
   m_ObjectHideFlags: 0
@@ -3359,6 +3518,8 @@ GameObject:
   - component: {fileID: 1418875985}
   - component: {fileID: 1418875999}
   - component: {fileID: 1418876000}
+  - component: {fileID: 1418876002}
+  - component: {fileID: 1418876003}
   m_Layer: 13
   m_Name: Lucy
   m_TagString: Player
@@ -3477,6 +3638,7 @@ MonoBehaviour:
   AwarePlayers: []
   AggroRad: {fileID: 1506874893}
   AwareRad: {fileID: 2023146163}
+  disturbed: 0
 --- !u!114 &1418875988
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3831,6 +3993,120 @@ MonoBehaviour:
   sword: {fileID: 1210079853}
   knife: {fileID: 1210079853}
   gun: {fileID: 543315994}
+--- !u!114 &1418876002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1418875983}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02c3a549338557b41925606fc63b4792, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+  sandStep: {fileID: 8300000, guid: ddcac52a793076149a2753ae4abee574, type: 3}
+  punch: {fileID: 8300000, guid: 21614e55598f661408dbbf6ba841da39, type: 3}
+  blade: {fileID: 8300000, guid: 88faff31bd7f7d947ac1a4db77e8d41e, type: 3}
+  gun: {fileID: 8300000, guid: ed8eabea80509bc489f8e4c4a673e663, type: 3}
+  snip: {fileID: 0}
+--- !u!82 &1418876003
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1418875983}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1001 &1421983468
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4359,6 +4635,7 @@ MonoBehaviour:
   AwarePlayers: []
   AggroRad: {fileID: 0}
   AwareRad: {fileID: 0}
+  disturbed: 0
 --- !u!114 &1660249516
 MonoBehaviour:
   m_ObjectHideFlags: 0

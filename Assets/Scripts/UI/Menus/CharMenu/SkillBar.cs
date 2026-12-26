@@ -69,6 +69,7 @@ public class SkillBar : MonoBehaviour
         bool anotherBox = boxId < MaxSkillVal;
         //if (boxId != lastMarked && boxId != lastMarked + 1) return;
         int spendPoints = SkillBoxes[boxId].SetClickedBox(CharacterMenu.Instance.availPoints > 0);
+        if (spendPoints != 0) UIController.Instance.ButtonClickSound();
         bool relinquishedBox = SkillBoxes[boxId].boxState == SkillBox.BoxState.available || SkillBoxes[boxId].boxState == SkillBox.BoxState.newBoxAvailable;
         lastMarked = relinquishedBox ? boxId - 1 : boxId;
         CharacterMenu.Instance.SpendPoints(stat, spendPoints);
