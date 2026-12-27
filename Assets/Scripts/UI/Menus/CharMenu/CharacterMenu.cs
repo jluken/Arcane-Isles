@@ -103,6 +103,7 @@ public class CharacterMenu : MenuScreen
     {
         UIActive = true;
         currChar = PartyController.Instance.selectedPartyMember;
+        Debug.Log("Currently selected: " + currChar);
         //SetInitLevel(false);
 
         int xpLevel = PartyController.Instance.GetLevelByXP();

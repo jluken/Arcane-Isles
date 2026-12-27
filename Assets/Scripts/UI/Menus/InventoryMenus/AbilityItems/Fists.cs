@@ -17,4 +17,11 @@ public class Fists : WeaponItem
     {
         return new List<AbilityAction>() { new AttackAction(name: "Punch", icon: punchIcon, animation: "punch", range: 1.5f, damageDice: 1, attackCost: 5, modifier: -5, powerAttack: true) };
     }
+
+    public override string FullDescription()
+    {
+        var tagLine = "\nTags: power";
+
+        return description + "\nDamage: 0D" + "\nAP: 5" + tagLine;
+    }
 }

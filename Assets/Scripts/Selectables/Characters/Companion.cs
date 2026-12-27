@@ -44,7 +44,6 @@ public class Companion : PartyMember
 
     public void Recruit()
     {
-        DialogueInterface.Instance.ActivateQuestEntry("Stranded", 4);  // TODO: put in custom dialogue trigger
         ActivateCompanion();
         SetIdle();
         StartCoroutine(mover.DefaultAvoidanceAsync());

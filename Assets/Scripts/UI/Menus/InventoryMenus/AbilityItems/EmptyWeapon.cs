@@ -27,4 +27,9 @@ public class EmptyWeapon : WeaponItem
         return new List<AbilityAction>() { new ReloadAction(name: "Shoot", icon: actionIcon, range: range, attackCost: attackAp, damageDice: damageDie, modifier: modifier, animation: "pistol", powerAttack: power, precisionAttack: precision, itemSource: sourceItem) };
         // TODO: steal ideas from 5e24's knick/etc; have minor action can take even if not proper attack
     }
+
+    public override string FullDescription()
+    {
+        return loaded.FullDescription();
+    }
 }

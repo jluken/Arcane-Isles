@@ -118,8 +118,8 @@ public class CharStats : MonoBehaviour
     public static List<StatVal> Skills => SkillAttrMap.Keys.ToList();
     public static bool IsSkill(StatVal stat) => SkillAttrMap.Keys.Contains(stat);
 
-    private Dictionary<int, (StatVal, int)> modifiers = new Dictionary<int, (StatVal, int)>(); // id: (stat, amount)
-    private Dictionary<int, double> modifierTimeouts = new Dictionary<int, double>(); // id: (stat, endTime)
+    public Dictionary<int, (StatVal, int)> modifiers = new Dictionary<int, (StatVal, int)>(); // id: (stat, amount)
+    public Dictionary<int, double> modifierTimeouts = new Dictionary<int, double>(); // id: (stat, endTime)
 
     private Random rnd;
 
@@ -181,6 +181,17 @@ public class CharStats : MonoBehaviour
         skillBoxMap[StatVal.arcana] = statData.arcanaBoxes;
         skillBoxMap[StatVal.persuasion] = statData.persuasionBoxes;
 
+        try // TODO: temporary stopgap
+        {
+            foreach (var mod in statData.modifiers)
+            {
+                if (Enum.TryParse(mod.stat, true, out StatVal enumStat)) modifiers[mod.id] = (enumStat, mod.amount);
+            }
+            foreach (var modTimer in statData.modTimers) modifierTimeouts[modTimer.Key] = modTimer.Value;
+        }
+        catch { }
+        
+
         setDerivedStats();
 
         statMap[StatVal.health] = statData.health;
@@ -197,7 +208,7 @@ public class CharStats : MonoBehaviour
     private int evade => GetCurrStat(StatVal.finesse) + 6;  // TODO: make it easier to hit? Is this used?
     public int strengthBonus => GetCurrStat(StatVal.vigor) / 2;
 
-    public float RunModCalc(int athletics) { return athletics / 3f; }
+    public float RunModCalc(int athletics) { return 1 + (athletics / 6f); }
     public float runModifier => RunModCalc(GetCurrStat(StatVal.athletics));
     public float barterModifier => GetCurrStat(StatVal.persuasion) / 6.0f;
 
@@ -298,7 +309,7 @@ public class CharStats : MonoBehaviour
             modifiers.Remove(modId);
             modifierTimeouts.Remove(modId);
         }
-        setDerivedStats();
+        if(expired.Count() > 0) setDerivedStats();
     }
 
     public void removeModifier(int id)

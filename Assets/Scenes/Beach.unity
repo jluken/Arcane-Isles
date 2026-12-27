@@ -388,6 +388,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   sandStep: {fileID: 0}
+  stoneStep: {fileID: 0}
   punch: {fileID: 0}
   blade: {fileID: 0}
   gun: {fileID: 0}
@@ -1727,6 +1728,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   sandStep: {fileID: 0}
+  stoneStep: {fileID: 0}
   punch: {fileID: 0}
   blade: {fileID: 0}
   gun: {fileID: 0}
@@ -4512,7 +4514,8 @@ MonoBehaviour:
   initInv:
   - {fileID: 11400000, guid: d8ff3a2da063d0e41925aabc1e985efa, type: 2}
   - {fileID: 11400000, guid: 7508d9cc246e5ea44b46c6f8506cc2e3, type: 2}
-  initInvStacks: 0700000001000000
+  - {fileID: 11400000, guid: 39b6c72e07d1bb347beded481bdb91f4, type: 2}
+  initInvStacks: 070000000100000001000000
   initHoldMainHand: {fileID: 0}
   initHoldOffHand: {fileID: 0}
   initTorso: {fileID: 0}
@@ -4825,6 +4828,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   sandStep: {fileID: 0}
+  stoneStep: {fileID: 0}
   punch: {fileID: 0}
   blade: {fileID: 0}
   gun: {fileID: 0}

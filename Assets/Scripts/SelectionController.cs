@@ -74,7 +74,8 @@ public class SelectionController : MonoBehaviour
 
     private void HandleClick(bool leftClick)
     {
-        if (UIController.Instance.PauseAll() || (SceneLoader.Instance.GetLevel() != null && SceneLoader.Instance.GetLevel().InsideBlockedRegion(pointSpot))) return;
+        bool inBounds = MousePosition().y >= 0 && MousePosition().y <= Screen.height && MousePosition().x >= 0 && MousePosition().x <= Screen.width;
+        if (!inBounds || UIController.Instance.PauseAll() || (SceneLoader.Instance.GetLevel() != null && SceneLoader.Instance.GetLevel().InsideBlockedRegion(pointSpot))) return;
         if (pointedObject != null && pointedObject.GetComponent<groundScript>() != null)
         {
             if (leftClick && PartyController.Instance.selectedPartyMember == PartyController.Instance.activePartyMember)

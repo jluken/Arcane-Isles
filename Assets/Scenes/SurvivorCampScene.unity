@@ -1431,8 +1431,8 @@ MonoBehaviour:
   level: 1
   naturalArmor: 0
   vigor: 2
-  finesse: 3
-  psyche: 5
+  finesse: 2
+  psyche: 4
   intimidation: 0
   athletics: 0
   survival: 0
@@ -1504,9 +1504,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   sandStep: {fileID: 8300000, guid: ddcac52a793076149a2753ae4abee574, type: 3}
+  stoneStep: {fileID: 0}
   punch: {fileID: 8300000, guid: 21614e55598f661408dbbf6ba841da39, type: 3}
   blade: {fileID: 0}
   gun: {fileID: 0}
+  snip: {fileID: 0}
 --- !u!82 &597588054
 AudioSource:
   m_ObjectHideFlags: 0
@@ -4207,9 +4209,9 @@ MonoBehaviour:
   age: 20
   level: 1
   naturalArmor: 0
-  vigor: 4
+  vigor: 3
   finesse: 3
-  psyche: 3
+  psyche: 2
   intimidation: 0
   athletics: 0
   survival: 0
@@ -4608,9 +4610,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   sandStep: {fileID: 8300000, guid: ddcac52a793076149a2753ae4abee574, type: 3}
+  stoneStep: {fileID: 0}
   punch: {fileID: 8300000, guid: 21614e55598f661408dbbf6ba841da39, type: 3}
   blade: {fileID: 8300000, guid: 88faff31bd7f7d947ac1a4db77e8d41e, type: 3}
   gun: {fileID: 0}
+  snip: {fileID: 0}
 --- !u!114 &1418876001
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5645,9 +5649,9 @@ MonoBehaviour:
   age: 20
   level: 1
   naturalArmor: 0
-  vigor: 2
-  finesse: 3
-  psyche: 5
+  vigor: 1
+  finesse: 2
+  psyche: 2
   intimidation: 0
   athletics: 0
   survival: 0
@@ -6046,9 +6050,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   sandStep: {fileID: 8300000, guid: ddcac52a793076149a2753ae4abee574, type: 3}
+  stoneStep: {fileID: 0}
   punch: {fileID: 8300000, guid: 21614e55598f661408dbbf6ba841da39, type: 3}
   blade: {fileID: 0}
   gun: {fileID: 0}
+  snip: {fileID: 0}
 --- !u!114 &1660249529
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6608,6 +6614,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5020189215640595335, guid: 220074c723ba1fd4ab1b78cd22b8ebdc, type: 3}
+      propertyPath: age
+      value: 28
+      objectReference: {fileID: 0}
     - target: {fileID: 5646883598692536439, guid: 220074c723ba1fd4ab1b78cd22b8ebdc, type: 3}
       propertyPath: m_Name
       value: Charles

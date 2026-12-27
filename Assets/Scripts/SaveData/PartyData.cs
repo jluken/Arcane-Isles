@@ -1,11 +1,20 @@
 
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
 [System.Serializable]
 public class PartyData
 {
+    [System.Serializable]
+    public struct StatModifierData
+    {
+        public int id;
+        public string stat;
+        public int amount;
+    }
+
     [System.Serializable]
     public struct CharStatData
     {
@@ -41,6 +50,8 @@ public class PartyData
         public int perceptionBoxes;
         public int arcana;
         public int arcanaBoxes;
+        public StatModifierData[] modifiers;
+        public Dictionary<int, double> modTimers;
     }
 
     [System.Serializable]
@@ -138,6 +149,11 @@ public class PartyData
         charStatData.perceptionBoxes = charStats.GetStatBoxes(CharStats.StatVal.insight);
         charStatData.arcana = charStats.GetRawStat(CharStats.StatVal.arcana);
         charStatData.arcanaBoxes = charStats.GetStatBoxes(CharStats.StatVal.arcana);
+
+        var mods = new List<StatModifierData>();
+        foreach(var mod in charStats.modifiers) mods.Add(new StatModifierData() { id = mod.Key, amount = mod.Value.Item2, stat = mod.Value.Item1.ToString() });
+        charStatData.modifiers = mods.ToArray();
+        charStatData.modTimers = charStats.modifierTimeouts;
 
         return charStatData;
     }

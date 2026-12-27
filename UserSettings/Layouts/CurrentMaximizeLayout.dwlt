@@ -24,7 +24,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 38096
+  controlID: 62958
   draggingID: 0
 --- !u!114 &2
 MonoBehaviour:
@@ -153,7 +153,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 38097
+  controlID: 62959
   draggingID: 0
 --- !u!114 &4
 MonoBehaviour:
@@ -179,7 +179,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 38098
+  controlID: 62960
   draggingID: 0
 --- !u!114 &5
 MonoBehaviour:
@@ -200,8 +200,8 @@ MonoBehaviour:
     y: 0
     width: 407
     height: 538
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 201, y: 226}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 6}
   m_Panes:
   - {fileID: 6}
@@ -250,10 +250,11 @@ MonoBehaviour:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
       m_SelectedIDs:
-      - m_Data: 1446128
+      - m_Data: 55324
       m_LastClickedID:
-        m_Data: 0
+        m_Data: 55324
       m_ExpandedIDs:
+      - m_Data: -1173096
       - m_Data: -967352
       - m_Data: -850942
       - m_Data: -837228
@@ -363,10 +364,13 @@ MonoBehaviour:
       - m_Data: 1623400
       - m_Data: 1641968
       - m_Data: 1644150
+      - m_Data: 2239902
+      - m_Data: 2239926
+      - m_Data: 2240292
       m_RenameOverlay:
         m_UserAcceptedRename: 0
-        m_Name: PlayerObj
-        m_OriginalName: PlayerObj
+        m_Name: 
+        m_OriginalName: 
         m_EditFieldRect:
           serializedVersion: 2
           x: 0
@@ -374,10 +378,10 @@ MonoBehaviour:
           width: 0
           height: 0
         m_UserData:
-          m_Data: 56038
+          m_Data: 0
         m_IsWaitingForDelay: 0
         m_IsRenaming: 0
-        m_OriginalEventType: 0
+        m_OriginalEventType: 11
         m_IsRenamingFilename: 0
         m_TrimLeadingAndTrailingWhitespace: 0
         m_ClientGUIView: {fileID: 5}
@@ -506,8 +510,8 @@ MonoBehaviour:
     y: 0
     width: 989
     height: 538
-  m_MinSize: {x: 202, y: 226}
-  m_MaxSize: {x: 4002, y: 4026}
+  m_MinSize: {x: 200, y: 200}
+  m_MaxSize: {x: 4000, y: 4000}
   m_ActualView: {fileID: 2}
   m_Panes:
   - {fileID: 9}
@@ -515,7 +519,7 @@ MonoBehaviour:
   - {fileID: 10}
   - {fileID: 11}
   m_Selected: 1
-  m_LastSelected: 0
+  m_LastSelected: 2
 --- !u!114 &9
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1235,7 +1239,7 @@ MonoBehaviour:
   actorTexturesFoldout: 1
   actorSpritesFoldout: 1
   showNodeEditor: 1
-  currentConversationID: 7
+  currentConversationID: 6
   globalSearchText: 
   globalReplaceText: 
   globalSearchSpecificConversation: 0
@@ -1275,7 +1279,7 @@ MonoBehaviour:
   isSearchBarOpen: 0
   searchString: 
   searchCaseSensitive: 0
-  currentEntryID: 54
+  currentEntryID: 79
   itemFoldouts:
     propertiesKeys: 
     propertiesValues: 
@@ -1332,7 +1336,7 @@ MonoBehaviour:
   watches: []
   autoUpdateWatches: 0
   watchUpdateFrequency: 1
-  nextWatchUpdateTime: 352422.5776642
+  nextWatchUpdateTime: 418689.82414259994
   watchableVariableNames:
   - Alert
   - Beach_Corpse_Crab
@@ -1366,6 +1370,7 @@ MonoBehaviour:
   - SwirlingIsle.PirateCamp.Allies
   - SwirlingIsle.PirateCamp.Arrived
   - SwirlingIsle.PirateCamp.CaskContents
+  - SwirlingIsle.PirateCamp.MoneyOffer
   - SwirlingIsle.PirateCamp.Mutiny
   - SwirlingIsle.PirateCamp.OnBoat
   - SwirlingIsle.PirateCamp.PiratesAvailable
@@ -1378,16 +1383,18 @@ MonoBehaviour:
   - TestVar.One
   - TestVar.Two.four
   - TestVar.Two.three
+  - Variable[_SwirlingIsle.PirateCamp.MoneyOffer_]_=_tru
+  - Variable[_SwirlingIsle.PirateCamp.MoneyOffer_]_=_true
   watchableQuestNames:
   - A Lost Treasure
   - Kill the bug
   - Stranded
   luaCommand: 
   zoomLocked: 0
-  _zoom: 0.48999998
+  _zoom: 0.54999995
   canvasRectWidthMultiplier: 1
   canvasScrollView: {x: 100000, y: 100000}
-  canvasScrollPosition: {x: 550.2422, y: 2169.5122}
+  canvasScrollPosition: {x: 3502.125, y: 3525.6194}
   conversationTitles:
   - TestConvo1
   - DescriptionBark
@@ -1434,7 +1441,7 @@ MonoBehaviour:
   - SwirlingIsle.Temple.Teleport1
   - SwirlingIsle.Temple.Teleport2
   - SwirlingIsle.Temple.Idol
-  conversationIndex: 6
+  conversationIndex: 5
   confirmDelete: 1
   trimWhitespaceAroundPipes: 1
   conversationTitleFilter: 
@@ -1706,6 +1713,18 @@ MonoBehaviour:
   - SwirlingIsle.PirateCamp.Rowboat
   - SwirlingIsle.PirateCamp.Captain
   - SwirlingIsle.SurvivorCamp.Charles
+  - SwirlingIsle.SurvivorCamp.Triggs
+  - SwirlingIsle.SurvivorCamp.Charles
+  - SwirlingIsle.SurvivorCamp.Triggs
+  - SwirlingIsle.SurvivorCamp.Diane
+  - SwirlingIsle.SurvivorCamp.Will
+  - SwirlingIsle.SurvivorCamp.Diane
+  - SwirlingIsle.Temple.Captain
+  - SwirlingIsle.SurvivorCamp.Diane
+  - SwirlingIsle.PirateCamp.Captain
+  - SwirlingIsle.Temple.Captain
+  - SwirlingIsle.PirateCamp.Sloop
+  - SwirlingIsle.PirateCamp.Captain
   nextConversationStack: []
 --- !u!114 &11
 MonoBehaviour:
@@ -1892,7 +1911,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Audio/clips
+    - Assets/Resources/Scriptables
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1902,18 +1921,18 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 65
   m_LastFolders:
-  - Assets/Audio/clips
+  - Assets/Resources/Scriptables
   m_LastFoldersGridSize: 65
   m_LastProjectPath: C:\Users\Jackson\Arcane Isles
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 0}
+    scrollPos: {x: 0, y: 216}
     m_SelectedIDs:
-    - m_Data: 1446118
+    - m_Data: 117654
     m_LastClickedID:
-      m_Data: 1446118
+      m_Data: 117654
     m_ExpandedIDs:
     - m_Data: 0
     - m_Data: 71630
@@ -1952,9 +1971,7 @@ MonoBehaviour:
     - m_Data: 71696
     - m_Data: 71698
     - m_Data: 71702
-    - m_Data: 71704
     - m_Data: 71706
-    - m_Data: 71708
     - m_Data: 71710
     - m_Data: 71712
     - m_Data: 71714
@@ -2075,10 +2092,10 @@ MonoBehaviour:
       m_ResourceFile: 
   m_ListAreaState:
     m_SelectedInstanceIDs:
-    - m_Data: 1446128
+    - m_Data: 53972
     m_LastClickedEntityId:
-      m_Data: 1446128
-    m_HadKeyboardFocusLastEvent: 1
+      m_Data: 53972
+    m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs:
     - m_Data: 337272
     - m_Data: 21026

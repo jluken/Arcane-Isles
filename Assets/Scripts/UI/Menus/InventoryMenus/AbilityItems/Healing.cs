@@ -14,4 +14,9 @@ public class Healing : WeaponItem
     {
         return new List<AbilityAction>() { new HealAction(name: "Heal", icon: healingIcon, range: 1.5f, healCost: healAp, slots: healingSlots, modifier: StatVal.physick, itemSource: itemSource) };
     }
+
+    public override string FullDescription()
+    {
+        return description + "\nHeals top [Physick] of " + healingSlots + "D health";
+    }
 }

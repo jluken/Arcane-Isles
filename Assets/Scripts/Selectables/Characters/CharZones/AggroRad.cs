@@ -13,7 +13,7 @@ public class AggroRad : MonoBehaviour
     }
     public void Update()
     {
-        visRange.enabled = CombatManager.Instance.sneaking;
+        visRange.enabled = CombatManager.Instance.sneaking && (enemy.GetComponent<PartyMember>() == null || !PartyController.Instance.party.Contains(enemy.GetComponent<PartyMember>()));
     }
 
     void OnTriggerStay(Collider other)

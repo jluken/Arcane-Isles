@@ -26,4 +26,15 @@ public class AmmoWeapon : WeaponItem
     {
         return new List<AbilityAction>() { new FireAction(name: "Shoot", icon: actionIcon, range: range, attackCost: attackAp, damageDice: damageDie, modifier: modifier, animation: "shoot", powerAttack: power, precisionAttack: precision, itemSource: sourceItem) };
     }
+
+    public override string FullDescription()
+    {
+        var tags = new List<string>();
+        if (power) tags.Add("power");
+        if (precision) tags.Add("precision");
+        var tagLine = "";
+        if (tags.Count > 0) tagLine = "\nTags: " + string.Join(", ", tags);
+
+        return description + "\nDamage: " + damageDie + "D" + (modifier != 0 ? "+" + modifier : "") + "\nAP: " + attackAp + "\nRange: " + range + tagLine;
+    }
 }

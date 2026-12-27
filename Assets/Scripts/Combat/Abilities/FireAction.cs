@@ -14,7 +14,7 @@ public class FireAction : AttackAction
         
     }
 
-    public override IEnumerator UseAbility()
+    public override IEnumerator UseAbility()  // TODO: possibly a to-hit penalty for ranged
     {
         yield return base.UseAbility();
         var currentAmmoWeapon = actor.inventory.GetEquipment(itemSource) as AmmoWeapon;

@@ -25,7 +25,8 @@ public class SkillBar : MonoBehaviour
         int currStat = character.charStats.GetRawStat(stat);
         for (int i = 0; i < currStat; i++) { SkillBoxes[i].Populate(SkillBox.BoxState.filled); }
         int currBoxes = character.charStats.GetStatBoxes(stat);
-        for (int i = currStat; i < currBoxes; i++) { SkillBoxes[i].Populate(SkillBox.BoxState.empty); }
+        Debug.Log("currBoxes: " + currBoxes);
+        for (int i = currStat; i < currBoxes; i++) { Debug.Log("filling i " + i + " for skillbox " + stat);  SkillBoxes[i].Populate(SkillBox.BoxState.empty); }
 
         lastMarked = currStat - 1;
 
@@ -36,13 +37,14 @@ public class SkillBar : MonoBehaviour
         }
         if (modifiers)
         {
-            int moddedStat = character.charStats.currStatMods(stat);
-            if (moddedStat > currStat) {
-                for (int i = currStat; i < moddedStat; i++) SkillBoxes[i].Populate(SkillBox.BoxState.bonus);
+            int statMods = character.charStats.currStatMods(stat);
+            if (statMods > 0) {
+                for (int i = currStat; i < currStat + statMods; i++) SkillBoxes[i].Populate(SkillBox.BoxState.bonus);
             }
-            else if (moddedStat < currStat)
+            else if (statMods < 0)
             {
-                for (int i = moddedStat; i < currStat; i++) SkillBoxes[i].Populate(SkillBox.BoxState.penalty);
+                Debug.Log("for stat " + stat + " the modded stat is " + statMods + " and currStat is " + currStat);
+                for (int i =  currStat - statMods; i < currStat; i++) SkillBoxes[i].Populate(SkillBox.BoxState.penalty);
             }
         }
     }

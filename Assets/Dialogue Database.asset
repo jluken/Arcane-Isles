@@ -1225,7 +1225,7 @@ MonoBehaviour:
       type: 0
       typeString: 
     - title: Initial Value
-      value: Mx
+      value: Mx.
       type: 0
       typeString: CustomFieldType_Text
     - title: Description
@@ -6901,7 +6901,7 @@ MonoBehaviour:
         destinationDialogueID: 61
         isConnector: 0
         priority: 2
-      conditionsString: ItemCheck("firstaid") == true
+      conditionsString: ItemCheck("FirstAid", 1) == true
       userScript: Variable["SwirlingIsle.Camp.FixedCobb"] = true; RemoveItem("firstaid");
         AddXP(10);
       onExecute:
@@ -9685,7 +9685,7 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 3658.4836, y: 3551.0674}
+    canvasScrollPosition: {x: 3502.125, y: 3525.6194}
     canvasZoom: 0.54999995
   - id: 7
     fields:
@@ -27046,8 +27046,8 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 2860.962, y: 307.51642}
-    canvasZoom: 0.49000046
+    canvasScrollPosition: {x: 981.57837, y: 2101.6448}
+    canvasZoom: 0.46000046
   - id: 12
     fields:
     - title: Title

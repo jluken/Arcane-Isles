@@ -213,10 +213,12 @@ public class Character : Selectable
         return attack;
     }
 
+    public int ArmorVal() { return charStats.naturalArmor + inventory.GetEquipmentArmor(); }
+
     public void takeDamage(int rawDamage, bool bypassArmor = false)
     {
         // TODO: alert
-        var totalArmor = bypassArmor ? 0 : (charStats.naturalArmor + inventory.GetEquipmentArmor());
+        var totalArmor = bypassArmor ? 0 : ArmorVal();
         var damage = Math.Max(rawDamage - totalArmor, 0);
         charStats.updateHealth(-1 * damage);
     }

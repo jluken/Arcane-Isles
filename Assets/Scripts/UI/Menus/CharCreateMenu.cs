@@ -237,6 +237,9 @@ public class CharCreateMenu : MenuScreen
             DialogueLua.SetVariable("PlayerThey're", "he's");
             DialogueLua.SetVariable("PlayerFormal", "gentleman");
             DialogueLua.SetVariable("PlayerInformal", "lad");
+            DialogueLua.SetVariable("PlayerTheyWere", "he was");
+            DialogueLua.SetVariable("PlayerTheyAre", "he is");
+            DialogueLua.SetVariable("PlayerTitle", "Mr.");
         }
         else if (gender == "F")
         {
@@ -247,6 +250,9 @@ public class CharCreateMenu : MenuScreen
             DialogueLua.SetVariable("PlayerThey're", "she's");
             DialogueLua.SetVariable("PlayerFormal", "lady");
             DialogueLua.SetVariable("PlayerInformal", "lass");
+            DialogueLua.SetVariable("PlayerTheyWere", "she was");
+            DialogueLua.SetVariable("PlayerTheyAre", "she is");
+            DialogueLua.SetVariable("PlayerTitle", "Ms.");
         }
         else if (gender == "X")
         {
@@ -257,6 +263,9 @@ public class CharCreateMenu : MenuScreen
             DialogueLua.SetVariable("PlayerThey're", "they're");
             DialogueLua.SetVariable("PlayerFormal", "gentleperson");
             DialogueLua.SetVariable("PlayerInformal", "kid");
+            DialogueLua.SetVariable("PlayerTheyWere", "they were");
+            DialogueLua.SetVariable("PlayerTheyAre", "they are");
+            DialogueLua.SetVariable("PlayerTitle", "Mx.");
         }
         DialogueLua.SetVariable("PlayerFirstName", mononym ?? firstNameField.text);
         DialogueLua.SetVariable("PlayerLastName", mononym ?? lastNameField.text);

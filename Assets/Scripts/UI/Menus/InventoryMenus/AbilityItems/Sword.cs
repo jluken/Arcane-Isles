@@ -24,4 +24,15 @@ public class Sword : WeaponItem
         return new List<AbilityAction>() { new AttackAction(name: "Swing", icon: swordIcon, range: 1.5f, attackCost: swingAp, damageDice: damageDie, modifier: modifier, animation: "sword", powerAttack: power, precisionAttack: precision, itemSource: itemSource) };
         // TODO: steal ideas from 5e24's knick/etc; have minor action can take even if not proper attack
     }
+
+    public override string FullDescription()  // TODO: may need to rethink with multiple attacks
+    {
+        var tags = new List<string>();
+        if (power) tags.Add("power");
+        if (precision) tags.Add("precision");
+        var tagLine = "";
+        if(tags.Count > 0) tagLine = "\nTags: " + string.Join(", ", tags);
+
+        return description + "\nDamage: " + damageDie + "D" + (modifier != 0 ? "+" + modifier : "") + "\nAP: " + swingAp + tagLine;
+    }
 }

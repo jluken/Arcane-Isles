@@ -56,8 +56,8 @@ public class CombatManager : MonoBehaviour
 
     public AbilityAction[] actions { get; private set; }
     public static int abilityCount = 12;
-    //public static int runIdx = 0;
-    public static int weaponIdx = 0;
+    public static int hideIdx = 0;
+    public static int weaponIdx = 1;
     public static int sigilIdx = 6;
     public int selectedIdx;
     public int previewIdx;
@@ -65,6 +65,8 @@ public class CombatManager : MonoBehaviour
 
     public Sprite runIcon;
     public AbilityAction defaultRun;
+    public Sprite hideIcon;
+    public AbilityAction hideAction;
     public Texture2D targetCursor;
     public Texture2D attackCursor;
     public Texture2D attackCursorNull;
@@ -86,6 +88,7 @@ public class CombatManager : MonoBehaviour
 
         actions = new AbilityAction[abilityCount];
         defaultRun = new MoveToPoint("run", runIcon); // TODO: do I need to dynamically switch between moveToPoint and MoveToObject? Combine actions with different behaviors based on target?
+        hideAction = new HideAction(icon: hideIcon);
 
         uiActions = InputSystem.actions.FindActionMap("UI");
         playerActions = InputSystem.actions.FindActionMap("Player");
@@ -240,6 +243,7 @@ public class CombatManager : MonoBehaviour
     public void EndCombat()
     {
         Debug.Log("End Combat");
+        if (!combatActive) return;
         ResetCombat();
         if (!Allies.Any(ally => ally.character.GetComponent<PartyMember>() != null && ally.character.StateName() == "ActiveCombatState")) { 
             PartyController.Instance.playerChar.SetActiveChar();
@@ -322,6 +326,9 @@ public class CombatManager : MonoBehaviour
     public void SetActions(Character actor, List<AbilityAction> weaponActions, List<AbilityAction> sigilActions)
     {
         defaultRun.SetActor(actor);
+        hideAction.SetActor(actor);
+        selectedIdx = -1;
+        actions[hideIdx] = hideAction;
         for (int i = weaponIdx; i < abilityCount; i++) actions[i] = null;
         for (int i = 0; i < weaponActions.Count; i++) actions[weaponIdx + i] = weaponActions[i];
         for (int i = 0; i < sigilActions.Count; i++) actions[sigilIdx + i] = sigilActions[i];

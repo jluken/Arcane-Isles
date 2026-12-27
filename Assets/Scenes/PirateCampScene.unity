@@ -1604,14 +1604,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   charImage: {fileID: 21300000, guid: 21e47bd350797b149a83247837da5c2f, type: 3}
-  charName: Mr Tunnels
+  charName: Captain Fletcher
   gender: M
   age: 20
   level: 1
   naturalArmor: 0
-  vigor: 2
-  finesse: 3
-  psyche: 5
+  vigor: 4
+  finesse: 2
+  psyche: 2
   intimidation: 0
   athletics: 0
   survival: 0
@@ -1710,6 +1710,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   sandStep: {fileID: 8300000, guid: ddcac52a793076149a2753ae4abee574, type: 3}
+  stoneStep: {fileID: 0}
   punch: {fileID: 8300000, guid: 21614e55598f661408dbbf6ba841da39, type: 3}
   blade: {fileID: 8300000, guid: 88faff31bd7f7d947ac1a4db77e8d41e, type: 3}
   gun: {fileID: 8300000, guid: ed8eabea80509bc489f8e4c4a673e663, type: 3}
@@ -3670,14 +3671,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   charImage: {fileID: 21300000, guid: 21e47bd350797b149a83247837da5c2f, type: 3}
-  charName: Diane
+  charName: Lucy
   gender: F
   age: 20
   level: 1
   naturalArmor: 0
-  vigor: 4
-  finesse: 3
-  psyche: 3
+  vigor: 3
+  finesse: 2
+  psyche: 2
   intimidation: 0
   athletics: 0
   survival: 0
@@ -4006,6 +4007,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   sandStep: {fileID: 8300000, guid: ddcac52a793076149a2753ae4abee574, type: 3}
+  stoneStep: {fileID: 0}
   punch: {fileID: 8300000, guid: 21614e55598f661408dbbf6ba841da39, type: 3}
   blade: {fileID: 8300000, guid: 88faff31bd7f7d947ac1a4db77e8d41e, type: 3}
   gun: {fileID: 8300000, guid: ed8eabea80509bc489f8e4c4a673e663, type: 3}

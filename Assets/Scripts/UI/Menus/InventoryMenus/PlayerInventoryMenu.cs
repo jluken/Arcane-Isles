@@ -54,7 +54,7 @@ public class PlayerInventoryMenu : InventoryMenu
         {
             itemDescriptionImage.sprite = itemData.sprite;
             itemDescriptionNameText.text = itemData.itemName;
-            itemDescriptionText.text = itemData.description;  // TODO: get "fullText" which might differ based on type (BG3: 
+            itemDescriptionText.text = itemData.FullDescription(); 
         }
         selectedSlotId = slotID;
     }

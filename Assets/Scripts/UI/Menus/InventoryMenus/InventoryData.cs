@@ -86,4 +86,9 @@ public class InventoryData : ScriptableObject
     {
         return new List<AbilityAction>();
     }
+
+    public virtual string FullDescription() 
+    {
+        return description;
+    }
 }

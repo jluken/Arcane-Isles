@@ -178,7 +178,7 @@ public class TradingMenu : InventoryMenu
         {
             itemDescriptionImage.sprite = itemData.sprite;
             itemDescriptionNameText.text = itemData.itemName;
-            itemDescriptionText.text = itemData.description;
+            itemDescriptionText.text = itemData.FullDescription();
         }
         selectedSlotId = slotID;
     }

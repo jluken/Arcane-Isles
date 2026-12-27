@@ -55,8 +55,10 @@ public class AttackAction : InteractionAction
 
         yield return new WaitForSeconds(animationTime);  // Based off animation time. TODO: tie them together
 
-        var diceRoll = Dice.RollDie(6) + Dice.RollDie(6);
-        var hitCalc = (precisionAttack ? actor.charStats.GetCurrStat(StatVal.precision) : actor.charStats.GetCurrStat(StatVal.finesse)) + diceRoll - (victim.charStats.GetCurrStat(StatVal.finesse) + 6);
+        var diceRoll = Dice.RollDie(6) + Dice.RollDie(6);  // TODO: consolidate dodge mechanics
+        var toHit = diceRoll + (precisionAttack ? actor.charStats.GetCurrStat(StatVal.precision) : actor.charStats.GetCurrStat(StatVal.finesse));
+        var dodge = 6 + victim.charStats.GetCurrStat(StatVal.finesse);
+        var hitCalc = toHit - dodge;
         bool crit = diceRoll == 12 || Dice.RollDie(12) <= hitCalc;
         if (crit)
         {
@@ -66,9 +68,10 @@ public class AttackAction : InteractionAction
         }
         else if (hitCalc >= 0) {
             victim.takeDamage(damage);
-            DialogueInterface.Instance.LogLine(actor.charStats.charName + " hits " + victim.charStats.charName + " for " + damage);
+            if(damage <= victim.ArmorVal()) DialogueInterface.Instance.LogLine(actor.charStats.charName + " is unable to break through " + victim.charStats.charName + "'s armor.");
+            else DialogueInterface.Instance.LogLine(actor.charStats.charName + " hits " + victim.charStats.charName + " for " + damage);
         }
-        else DialogueInterface.Instance.LogLine(actor.charStats.charName + " misses.");
+        else DialogueInterface.Instance.LogLine(actor.charStats.charName + " misses.");  // TODO: maybe "graze" for half damage?
         CombatManager.Instance.FinishAction();
         
         yield break;
@@ -81,11 +84,13 @@ public class AttackAction : InteractionAction
 
     public override void DisplayTarget()
     {
-        if (CanUseAbility()) { 
+        if (CanUseAbility())
+        {
             Cursor.SetCursor(CombatManager.Instance.attackCursor, Vector2.zero, CursorMode.Auto);
 
             var victim = target.GetComponent<Character>();
-            var hitTarget = -1 * ((precisionAttack ? actor.charStats.GetCurrStat(StatVal.precision) : actor.charStats.GetCurrStat(StatVal.finesse)) - (victim.charStats.GetCurrStat(StatVal.finesse) + 6));
+
+            var hitTarget = (6 + victim.charStats.GetCurrStat(StatVal.finesse)) - (precisionAttack ? actor.charStats.GetCurrStat(StatVal.precision) : actor.charStats.GetCurrStat(StatVal.finesse));
             UIController.Instance.ActivateInfobox("To hit", (Dice.TwoDSixProb(hitTarget) * 100) + "%");
         }
         else if (target != null) Cursor.SetCursor(CombatManager.Instance.attackCursorNull, Vector2.zero, CursorMode.Auto);

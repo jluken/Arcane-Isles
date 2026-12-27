@@ -119,7 +119,7 @@ public class PartyController : MonoBehaviour
     {
         foreach (var player in party) { 
             if(player.gameObject.activeSelf) player.mover.StopMoving();  
-            player.gameObject.SetActive(false); }
+            player.gameObject.SetActive(false); }  // TODO: set aside instead of turning off
     }
 
 
