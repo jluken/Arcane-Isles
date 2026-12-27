@@ -309,15 +309,15 @@ public class EntityInventory : MonoBehaviour
         return newStackSize;
     }
 
-    public void RemoveItem(string itemName)  // TODO: maybe move some of this logic into lua
+    public void RemoveItem(string itemName, int count = 1)  // TODO: maybe move some of this logic into lua
     {
-        if (!inventory.Any(inv => inv.type.itemName == itemName))
+        if (!inventory.Any(inv => inv.type.itemName == itemName && inv.count >= count))
         {
             //TODO: log error
             return;
         }
         int idx = inventory.IndexOf(inventory.FirstOrDefault(inv => inv.type.itemName == itemName));
-        UpdateInvStack(idx, -1);
+        UpdateInvStack(idx, -1 * count);
     }
 
     public void ConsumeInventory(EntityInventory newInventory)
@@ -334,10 +334,10 @@ public class EntityInventory : MonoBehaviour
         }
     }
 
-    public bool ItemCheck(string itemName)
+    public bool ItemCheck(string itemName, int count = 1)
     {
         if (itemName == null) return false;
-        return inventory.Any(inv => inv.type != null && inv.type.itemName == itemName);  // TODO: maybe make a count for robustness
+        return inventory.Any(inv => inv.type != null && inv.type.itemName == itemName && inv.count >= count);
     }
 
     public void DropAllInventory()

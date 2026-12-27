@@ -97,6 +97,10 @@ public class DialogueInterface : MonoBehaviour
         Lua.UnregisterFunction("HealthChange");
         Lua.UnregisterFunction("RestoreMagick");
         Lua.UnregisterFunction("Teleport");
+
+        Lua.UnregisterFunction("StartQuest");
+        Lua.UnregisterFunction("ActivateQuestEntry");
+        Lua.UnregisterFunction("FinishQuest");
     }
 
     public void StartPlayerObjConversation(string conversationName, Character player, Selectable obj)
@@ -207,12 +211,12 @@ public class DialogueInterface : MonoBehaviour
         return (double)PartyController.Instance.selectedPartyMember.charStats.GetCurrStat(skillType);
     }
 
-    public static bool ItemCheck(string item)
+    public static bool ItemCheck(string item, int count = 1)
     {
         //if (!Enum.TryParse(skill, out CharStats.StatVal skillType)) Debug.LogError("Invalid skill type " + skill);
         //return (double)PartyController.Instance.selectedPartyMember.charStats.GetCurrStat(skillType);
 
-        return PartyController.Instance.party.Any(member => member.inventory.ItemCheck(item));
+        return PartyController.Instance.party.Any(member => member.inventory.ItemCheck(item, count));
     }
 
     public static void RemoveItem(string itemName) // TODO: check companions too
@@ -247,6 +251,7 @@ public class DialogueInterface : MonoBehaviour
     public void TalkRecruit()
     {
         Debug.Log("Recruit");
+        DialogueInterface.Instance.ActivateQuestEntry("Stranded", 4);  // TODO: put in custom dialogue trigger
         //if (!Enum.TryParse(skill, out CharStats.StatVal skillType)) Debug.LogError("Invalid skill type " + skill);
         //PartyController.Instance.leader.charStats.resetStat(skillType, (int)value);
         var recruitAct = new Recruit();
@@ -279,6 +284,8 @@ public class DialogueInterface : MonoBehaviour
     public void ActivateQuestEntry(string questName, double entryNumd)
     {
         int entryNum = (int)entryNumd;
+        if (QuestLog.GetQuestState(questName) == QuestState.Unassigned) StartQuest(questName, entryNum);
+        if (QuestLog.GetQuestEntryState(questName, entryNum) != QuestState.Unassigned) return;
         QuestLog.SetQuestEntryState(questName, entryNum, QuestState.Active);
         DialogueLua.SetQuestField(questName, QuestEntryField(entryNum, "StartTime"), GameData.Instance.gameTime);
 

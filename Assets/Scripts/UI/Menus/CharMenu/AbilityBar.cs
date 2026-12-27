@@ -1,5 +1,6 @@
 using NUnit.Framework;
 using System.Collections.Generic;
+using System.Net;
 using UnityEngine;
 using UnityEngine.TextCore.Text;
 using UnityEngine.UI;
@@ -43,12 +44,14 @@ public class AbilityBar : SkillBar
 
         if (CharCreateMenu.Instance.remainingPoints > 0 && SkillBoxes[boxId].boxState == SkillBox.BoxState.empty)
         {
+            UIController.Instance.ButtonClickSound();
             storedAbilityVal++;
             SkillBoxes[boxId].Populate(SkillBox.BoxState.filled);
             CharCreateMenu.Instance.IncreaseAttr(ability);
         }
         else if (SkillBoxes[boxId].boxState == SkillBox.BoxState.filled) // Undo skill point selection
         {
+            UIController.Instance.ButtonClickSound();
             storedAbilityVal--;
             SkillBoxes[boxId].Populate(SkillBox.BoxState.empty);
             CharCreateMenu.Instance.DecreaseAttr(ability);
