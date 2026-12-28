@@ -150,6 +150,7 @@ public class DefaultUI : MenuScreen
 
     public void UpdateChatUI(List<string> latestChatLog)
     {
+        Debug.Log("Update Chat UI");
         chatWindowContent.GetComponent<TextMeshProUGUI>().text = "";
         foreach (var logEntry in latestChatLog)
         {
@@ -161,6 +162,7 @@ public class DefaultUI : MenuScreen
     private IEnumerator DisplayNewText()
     {
         yield return new WaitForEndOfFrame();
+        Debug.Log("Scroll Down");
         chatWindowScroll.verticalNormalizedPosition = 0f;
     }
 

@@ -311,12 +311,12 @@ public class EntityInventory : MonoBehaviour
 
     public void RemoveItem(string itemName, int count = 1)  // TODO: maybe move some of this logic into lua
     {
-        if (!inventory.Any(inv => inv.type.itemName == itemName && inv.count >= count))
+        if (!inventory.Any(inv => inv.type.name == itemName && inv.count >= count))
         {
             //TODO: log error
             return;
         }
-        int idx = inventory.IndexOf(inventory.FirstOrDefault(inv => inv.type.itemName == itemName));
+        int idx = inventory.IndexOf(inventory.FirstOrDefault(inv => inv.type.name == itemName));
         UpdateInvStack(idx, -1 * count);
     }
 
@@ -337,7 +337,7 @@ public class EntityInventory : MonoBehaviour
     public bool ItemCheck(string itemName, int count = 1)
     {
         if (itemName == null) return false;
-        return inventory.Any(inv => inv.type != null && inv.type.itemName == itemName && inv.count >= count);
+        return inventory.Any(inv => inv.type != null && inv.type.name == itemName && inv.count >= count);
     }
 
     public void DropAllInventory()

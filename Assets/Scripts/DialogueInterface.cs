@@ -17,7 +17,7 @@ public class DialogueInterface : MonoBehaviour
     public static DialogueInterface Instance { get; private set; }
 
     public GameObject DialogueCanvas;
-    public ScrollRect chatWindowScroll;
+    //public ScrollRect chatWindowScroll;
 
     public AbstractBarkUI descriptionBarkUIPrefab;
     private AbstractBarkUI descriptionBarkUI;
@@ -34,7 +34,7 @@ public class DialogueInterface : MonoBehaviour
     public delegate void DialogueEvent(string tag);
     public event DialogueEvent dialogueEvent;
 
-    private int prevSpeakerId;
+    //private int prevSpeakerId;
 
     private void Awake()
     {
@@ -82,6 +82,7 @@ public class DialogueInterface : MonoBehaviour
         Lua.RegisterFunction("StartQuest", this, typeof(DialogueInterface).GetMethod("StartQuest"));
         Lua.RegisterFunction("ActivateQuestEntry", this, typeof(DialogueInterface).GetMethod("ActivateQuestEntry"));
         Lua.RegisterFunction("FinishQuest", this, typeof(DialogueInterface).GetMethod("FinishQuest"));
+        Lua.RegisterFunction("AddXP", this, typeof(DialogueInterface).GetMethod("AddXP"));
     }
 
     void OnDisable()
@@ -101,6 +102,7 @@ public class DialogueInterface : MonoBehaviour
         Lua.UnregisterFunction("StartQuest");
         Lua.UnregisterFunction("ActivateQuestEntry");
         Lua.UnregisterFunction("FinishQuest");
+        Lua.UnregisterFunction("AddXP");
     }
 
     public void StartPlayerObjConversation(string conversationName, Character player, Selectable obj)
@@ -108,32 +110,34 @@ public class DialogueInterface : MonoBehaviour
         DialogueLua.SetActorField("Player", "Display Name", player.charStats.charName);
         DialogueManager.masterDatabase.GetActor("Player").spritePortrait = player.charStats.charImage;
         actor = player;
-        prevSpeakerId = -1;
+        //prevSpeakerId = -1;
         DialogueManager.StartConversation(conversationName, player.transform, obj.transform);
         //DialogueManager.Set
     }
 
-    private void OnConversationLine(Subtitle subtitle)
-    {
-        if (subtitle == null || subtitle.speakerInfo == null) return;
+    //public void OnConversationLine(Subtitle subtitle)
+    //{
+    //    Debug.Log("Conv update");
+    //    if (subtitle == null || subtitle.speakerInfo == null) return;
 
-        int currentSpeakerID = subtitle.speakerInfo.id;
+    //    int currentSpeakerID = subtitle.speakerInfo.id;
 
-        if (prevSpeakerId != -1 && currentSpeakerID != prevSpeakerId)
-        {
-            string speakerTag = String.IsNullOrEmpty(subtitle.speakerInfo.Name) ? "" : $"<b>{subtitle.speakerInfo.Name}:</b> ";
-            subtitle.formattedText.text = "\n" + speakerTag + subtitle.formattedText.text;
-        }
+    //    if (prevSpeakerId != -1 && currentSpeakerID != prevSpeakerId)
+    //    {
+    //        string speakerTag = String.IsNullOrEmpty(subtitle.speakerInfo.Name) ? "" : $"<b>{subtitle.speakerInfo.Name}:</b> ";
+    //        subtitle.formattedText.text = "\n" + speakerTag + subtitle.formattedText.text;
+    //    }
 
-        prevSpeakerId = currentSpeakerID;
-        StartCoroutine(DisplayNewDialogue());
-    }
+    //    prevSpeakerId = currentSpeakerID;
+    //    StartCoroutine(DisplayNewDialogue());
+    //}
 
-    private IEnumerator DisplayNewDialogue()
-    {
-        yield return new WaitForEndOfFrame();
-        chatWindowScroll.verticalNormalizedPosition = 0f;
-    }
+    //private IEnumerator DisplayNewDialogue()
+    //{
+    //    yield return new WaitForEndOfFrame();
+    //    Debug.Log("Conv scroll");
+    //    chatWindowScroll.verticalNormalizedPosition = 0f;
+    //}
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public void StartPlayerCharConversation(string conversationName, Character player, Character npc)
@@ -211,17 +215,17 @@ public class DialogueInterface : MonoBehaviour
         return (double)PartyController.Instance.selectedPartyMember.charStats.GetCurrStat(skillType);
     }
 
-    public static bool ItemCheck(string item, int count = 1)
+    public static bool ItemCheck(string item, double count = 1)
     {
         //if (!Enum.TryParse(skill, out CharStats.StatVal skillType)) Debug.LogError("Invalid skill type " + skill);
         //return (double)PartyController.Instance.selectedPartyMember.charStats.GetCurrStat(skillType);
 
-        return PartyController.Instance.party.Any(member => member.inventory.ItemCheck(item, count));
+        return PartyController.Instance.party.Any(member => member.inventory.ItemCheck(item, (int)count));
     }
 
-    public static void RemoveItem(string itemName) // TODO: check companions too
+    public static void RemoveItem(string itemName, double count = 1) // TODO: check companions too
     {
-        PartyController.Instance.playerChar.inventory.RemoveItem(itemName);
+        PartyController.Instance.playerChar.inventory.RemoveItem(itemName, (int)count);
     }
 
     public static void AddItem(string itemName)
@@ -292,9 +296,7 @@ public class DialogueInterface : MonoBehaviour
         int objectiveXP = DialogueLua.GetQuestField(questName, QuestEntryField(entryNum, "XP")).asInt;
         if (objectiveXP > 0)
         {
-            PartyController.Instance.xp += objectiveXP;
-            LogLine("+" + objectiveXP + "XP");
-            DefaultUI.Instance.UpdateStats();
+            AddXP(objectiveXP);
         }
         LogLine("Journal updated");
     }
@@ -312,6 +314,14 @@ public class DialogueInterface : MonoBehaviour
         //PartyController.Instance.xp += totalXp;
         //LogLine("+" + totalXp + "XP");
         //LogLine("Journal updated");
+    }
+
+    public void AddXP(double xp)
+    {
+        var intXp = (int)xp;
+        PartyController.Instance.xp += intXp;
+        LogLine("+" + intXp + "XP");
+        DefaultUI.Instance.UpdateStats();
     }
 
     public struct QuestData

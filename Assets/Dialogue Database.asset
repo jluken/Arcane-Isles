@@ -6902,8 +6902,8 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: ItemCheck("FirstAid", 1) == true
-      userScript: Variable["SwirlingIsle.Camp.FixedCobb"] = true; RemoveItem("firstaid");
-        AddXP(10);
+      userScript: Variable["SwirlingIsle.Camp.FixedCobb"] = true; RemoveItem("FirstAid",
+        1); AddXP(10);
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -9685,8 +9685,8 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 3502.125, y: 3525.6194}
-    canvasZoom: 0.54999995
+    canvasScrollPosition: {x: 2605.7039, y: 3420.2969}
+    canvasZoom: 0.48999998
   - id: 7
     fields:
     - title: Title
@@ -11587,8 +11587,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: 'This young [Variable=PlayerFormal]''s name is [Variable=PlayerFirstName].
-          [Variable=PlayerThey] assisted me in reviving Mr Cobb. '
+        value: 'This young [var=PlayerFormal]''s name is [var=PlayerFirstName]. [var=PlayerThey]
+          assisted me in reviving Mr Cobb. '
         type: 0
         typeString: 
       - title: Sequence
@@ -11871,10 +11871,10 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: 'Hah! A [Variable=PlayerFormal] and a scholar after my own heart,
-          and an asset to the crew. With a few more like you, we''ll soon be off
-          this island and headed for home. When the captain returns I''ll be sure
-          to tell him of your resourcefulness. '
+        value: 'Hah! A [var=PlayerFormal] and a scholar after my own heart, and an
+          asset to the crew. With a few more like you, we''ll soon be off this island
+          and headed for home. When the captain returns I''ll be sure to tell him
+          of your resourcefulness. '
         type: 0
         typeString: 
       - title: Sequence
@@ -11929,7 +11929,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: '[Variable=PlayerFirstName], I hardly think that''s appropriate.'
+        value: '[var=PlayerFirstName], I hardly think that''s appropriate.'
         type: 0
         typeString: 
       - title: Sequence
@@ -12324,9 +12324,9 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: This is [Variable=PlayerFirstName]. [Variable=PlayerTheyre] another
-          one of the Albatross crew that washed ashore. [Variable=PlayerThey] offered
-          to help me look for more survivors.
+        value: This is [var=PlayerFirstName]. [var=PlayerTheyre] another one of the
+          Albatross crew that washed ashore. [var=PlayerThey] offered to help me
+          look for more survivors.
         type: 0
         typeString: 
       - title: Sequence
@@ -12549,8 +12549,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: 'My dear [Variable=PlayerTitle] [Variable=PlayerLastName], voyages
-          such as this are are the lifeblood of all the kingdoms of Kosema. '
+        value: 'My dear [var=PlayerTitle] [var=PlayerLastName], voyages such as this
+          are are the lifeblood of all the kingdoms of Kosema. '
         type: 0
         typeString: 
       - title: Sequence
@@ -14201,7 +14201,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: SkillCheck("survival") >= 5
-      userScript: AddXP(10);
+      userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -14312,8 +14312,8 @@ MonoBehaviour:
         destinationDialogueID: 49
         isConnector: 0
         priority: 2
-      conditionsString: ItemCheck("canvas") == true
-      userScript: AddXP(10); RemoveItem("canvas")
+      conditionsString: ItemCheck("Canvas", 1) == true
+      userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -14424,7 +14424,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 
-      userScript: 
+      userScript: AddXP(10);
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -16124,7 +16124,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 
-      userScript: 
+      userScript: AddXP(10); RemoveItem("Canvas", 1)
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -16320,8 +16320,8 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 1244.0923, y: 1080.0266}
-    canvasZoom: 0.5200005
+    canvasScrollPosition: {x: 1342.4844, y: 1427.2708}
+    canvasZoom: 0.6700004
   - id: 9
     fields:
     - title: Title
@@ -19456,9 +19456,9 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: Aye, [Variable=PlayerInformal]. We're from The Albatross and simply
-          want to get home. Where's the rest of our crew? We'll make our way over
-          and join up with the others.
+        value: Aye, [var=PlayerInformal]. We're from The Albatross and simply want
+          to get home. Where's the rest of our crew? We'll make our way over and
+          join up with the others.
         type: 0
         typeString: 
       - title: Sequence
@@ -19995,9 +19995,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: ([Variable=PlayerFirstName] these two are <i>lying</i>. I don't know
-          what you have planned but we shouldn't do anything that might endanger
-          the others.)
+        value: ([var=PlayerFirstName] these two are <i>lying</i>. I don't know what
+          you have planned but we shouldn't do anything that might endanger the others.)
         type: 0
         typeString: 
       - title: Sequence
@@ -20362,7 +20361,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: '[Variable=PlayerInformal], you just signed your death warrant'
+        value: '[var=PlayerInformal], you just signed your death warrant'
         type: 0
         typeString: 
       - title: Sequence
@@ -21176,8 +21175,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: Good [Variable=PlayerInformal]! Let's head back to the ship and be
-          away. We can drop you off at Sabre's Point.
+        value: Good [var=PlayerInformal]! Let's head back to the ship and be away.
+          We can drop you off at Sabre's Point.
         type: 0
         typeString: 
       - title: Sequence
@@ -21835,7 +21834,7 @@ MonoBehaviour:
         typeString: 
       conversationID: 11
       isRoot: 0
-      isGroup: 0
+      isGroup: 1
       nodeColor: 
       delaySimStatus: 0
       falseConditionAction: Block
@@ -21854,7 +21853,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 2145.6636
+        x: 2147.226
         y: 1630.3531
         width: 160
         height: 30
@@ -21890,7 +21889,7 @@ MonoBehaviour:
         typeString: 
       conversationID: 11
       isRoot: 0
-      isGroup: 0
+      isGroup: 1
       nodeColor: 
       delaySimStatus: 0
       falseConditionAction: Block
@@ -23188,8 +23187,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: The [Variable=PlayerInformal] has a point. There's no need for any
-          further conflict. Right, Lucy?
+        value: The [var=PlayerInformal] has a point. There's no need for any further
+          conflict. Right, Lucy?
         type: 0
         typeString: 
       - title: Sequence
@@ -23742,9 +23741,9 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: <uppercase>[Variable=PlayerTheyWere]</uppercase> talking to me, and
-          [Variable=PlayerThey] make a good point. You're only captain because we
-          said you could be. Given the circumstances, it seems time to reevaluate.
+        value: <uppercase>[var=PlayerTheyWere]</uppercase> talking to me, and [var=PlayerThey]
+          make a good point. You're only captain because we said you could be. Given
+          the circumstances, it seems time to reevaluate.
         type: 0
         typeString: 
       - title: Sequence
@@ -25679,7 +25678,7 @@ MonoBehaviour:
         typeString: 
       - title: Dialogue Text
         value: Weren't you worried that this cruise would be a total loss? Let the
-          [Variable=PlayerInformal] offer a show of good faith.
+          [var=PlayerInformal] offer a show of good faith.
         type: 0
         typeString: 
       - title: Sequence
@@ -26428,8 +26427,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: The [Variable=PlayerInformal] brought us the map we need to get out
-          of here. We can let a few pieces of silver be forgiven. Hop aboard.
+        value: The [var=PlayerInformal] brought us the map we need to get out of
+          here. We can let a few pieces of silver be forgiven. Hop aboard.
         type: 0
         typeString: 
       - title: Sequence
@@ -26534,7 +26533,7 @@ MonoBehaviour:
         typeString: 
       - title: Dialogue Text
         value: Weren't you worried that this cruise would be a total loss? Let the
-          [Variable=PlayerInformal] offer a show of good faith.
+          [var=PlayerInformal] offer a show of good faith.
         type: 0
         typeString: 
       - title: Sequence
@@ -27046,8 +27045,8 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 981.57837, y: 2101.6448}
-    canvasZoom: 0.46000046
+    canvasScrollPosition: {x: 1337.5935, y: 1007.3357}
+    canvasZoom: 0.64000034
   - id: 12
     fields:
     - title: Title
@@ -27427,7 +27426,7 @@ MonoBehaviour:
         destinationDialogueID: 4
         isConnector: 0
         priority: 2
-      conditionsString: ItemCheck("taintedWater") == true and SkillCheck("stealth")
+      conditionsString: ItemCheck("taintedWater", 1) == true and SkillCheck("stealth")
         >= 4
       userScript: 
       onExecute:
@@ -27544,7 +27543,7 @@ MonoBehaviour:
         destinationDialogueID: 6
         isConnector: 0
         priority: 2
-      conditionsString: ItemCheck("taintedWater") == true and SkillCheck("stealth")
+      conditionsString: ItemCheck("taintedWater", 1) == true and SkillCheck("stealth")
         < 4
       userScript: 
       onExecute:
@@ -28206,7 +28205,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: Variable["SwirlingIsle.PirateCamp.CaskContents"] == "Rum"
-      userScript: RemoveItem("taintedWater"); AddItem("bottle")
+      userScript: RemoveItem("taintedWater", 1); AddItem("bottle")
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -28268,7 +28267,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: Variable["SwirlingIsle.PirateCamp.CaskContents"] == "Empty"
-      userScript: RemoveItem("taintedWater"); AddItem("bottle")
+      userScript: RemoveItem("taintedWater", 1); AddItem("bottle")
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -28322,7 +28321,7 @@ MonoBehaviour:
         destinationDialogueID: 21
         isConnector: 0
         priority: 2
-      conditionsString: ItemCheck("rum") == true
+      conditionsString: ItemCheck("rum", 1) == true
       userScript: 
       onExecute:
         m_PersistentCalls:
@@ -32005,8 +32004,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: '[Variable=PlayerFirstName], I''d be careful if we go in there. How
-          nimble are you? Maybe we could sneak by.'
+        value: '[var=PlayerFirstName], I''d be careful if we go in there. How nimble
+          are you? Maybe we could sneak by.'
         type: 0
         typeString: 
       - title: Sequence
@@ -33067,8 +33066,8 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: Variable["SwirlingIsle.Temple.AccessTeleporter"] == false
-        and Variable["SwirlingIsle.Temple.Idol"] == false and ItemCheck("teleportNail")
-        == false
+        and Variable["SwirlingIsle.Temple.Idol"] == false and ItemCheck("teleportNail",
+        1) == false
       userScript: 
       onExecute:
         m_PersistentCalls:
@@ -33288,7 +33287,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 
-      userScript: Variable["SwirlingIsle.Temple.AccessTeleporter"] == true; Teleport(6.0)
+      userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -33339,7 +33338,7 @@ MonoBehaviour:
       conditionPriority: 2
       outgoingLinks: []
       conditionsString: 
-      userScript: 
+      userScript: Variable["SwirlingIsle.Temple.AccessTeleporter"] == true; Teleport(6.0)
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -33562,7 +33561,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 
-      userScript: Variable["SwirlingIsle.Temple.AccessTeleporter"] == true; Teleport(6.0)
+      userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -33746,8 +33745,8 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: Variable["SwirlingIsle.Temple.AccessTeleporter"] == false
-        and Variable["SwirlingIsle.Temple.Idol"] == false and ItemCheck("teleportNail")
-        == true
+        and Variable["SwirlingIsle.Temple.Idol"] == false and ItemCheck("teleportNail",
+        1) == true
       userScript: 
       onExecute:
         m_PersistentCalls:
@@ -33859,14 +33858,14 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 
-      userScript: Variable["SwirlingIsle.Temple.AccessTeleporter"] == true; Teleport(6.0)
+      userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
         x: 1324.1377
-        y: 754.72406
+        y: 752.9999
         width: 160
         height: 30
     entryGroups: []
@@ -34049,7 +34048,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 'Variable["SwirlingIsle.Temple.AccessTeleporter"] == false
-        && Variable["SwirlingIsle.Temple.Idol"] == false '
+        and Variable["SwirlingIsle.Temple.Idol"] == false '
       userScript: 
       onExecute:
         m_PersistentCalls:
@@ -34269,7 +34268,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 
-      userScript: Variable["SwirlingIsle.Temple.AccessTeleporter"] == true; Teleport(6.0)
+      userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -34320,7 +34319,7 @@ MonoBehaviour:
       conditionPriority: 2
       outgoingLinks: []
       conditionsString: 
-      userScript: 
+      userScript: Variable["SwirlingIsle.Temple.AccessTeleporter"] == true; Teleport(4.0)
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -34382,7 +34381,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 'Variable["SwirlingIsle.Temple.AccessTeleporter"] == false
-        && Variable["SwirlingIsle.Temple.Idol"] == true '
+        and Variable["SwirlingIsle.Temple.Idol"] == true '
       userScript: 
       onExecute:
         m_PersistentCalls:
@@ -34543,7 +34542,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 
-      userScript: Variable["SwirlingIsle.Temple.AccessTeleporter"] == true; Teleport(6.0)
+      userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -34727,8 +34726,8 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: Variable["SwirlingIsle.Temple.AccessTeleporter"] == false
-        && Variable["SwirlingIsle.Temple.Idol"] == false && ItemCheck("teleportNail")
-        == true
+        and Variable["SwirlingIsle.Temple.Idol"] == false and ItemCheck("teleportNail",
+        1) == true
       userScript: 
       onExecute:
         m_PersistentCalls:
@@ -34840,7 +34839,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 
-      userScript: Variable["SwirlingIsle.Temple.AccessTeleporter"] == true; Teleport(4.0)
+      userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -34851,7 +34850,7 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 0, y: 0}
+    canvasScrollPosition: {x: 210.89246, y: 41.43479}
     canvasZoom: 0.46000046
   - id: 22
     fields:

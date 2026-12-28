@@ -4163,7 +4163,7 @@ MonoBehaviour:
   reach: 1
   defaultWeapon: {fileID: 11400000, guid: 807636dd5ec75ee49921f094702773b9, type: 2}
   wanderZone: {fileID: 0}
-  charConversation: 
+  charConversation: SwirlingIsle.SurvivorCamp.Diane
   combatantType: 3
   joinIn: 1
   onSight: 0
@@ -5603,7 +5603,7 @@ MonoBehaviour:
   reach: 1
   defaultWeapon: {fileID: 11400000, guid: 807636dd5ec75ee49921f094702773b9, type: 2}
   wanderZone: {fileID: 0}
-  charConversation: 
+  charConversation: SwirlingIsle.SurvivorCamp.Will
   combatantType: 3
   joinIn: 1
   onSight: 0

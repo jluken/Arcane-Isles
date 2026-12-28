@@ -232,7 +232,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3efaf07d5269a3d46918d95efa61ada4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  npc: {fileID: 0}
+  npc: {fileID: 401415315}
 --- !u!135 &79750774
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -1417,6 +1417,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   sandStep: {fileID: 0}
+  stoneStep: {fileID: 0}
   punch: {fileID: 0}
   blade: {fileID: 0}
   gun: {fileID: 0}
@@ -1565,7 +1566,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3efaf07d5269a3d46918d95efa61ada4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  npc: {fileID: 0}
+  npc: {fileID: 1076118855}
 --- !u!135 &452134637
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -2987,6 +2988,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   sandStep: {fileID: 0}
+  stoneStep: {fileID: 0}
   punch: {fileID: 0}
   blade: {fileID: 0}
   gun: {fileID: 0}
@@ -6035,7 +6037,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 454803b68c8da1b4db607cdaa1bf668e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  enemy: {fileID: 0}
+  enemy: {fileID: 1076118855}
   visRange: {fileID: 238637867}
 --- !u!135 &1750716594
 SphereCollider:
@@ -6056,7 +6058,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 2
+  m_Radius: 3
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1750716595
 MeshRenderer:
@@ -6566,7 +6568,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 454803b68c8da1b4db607cdaa1bf668e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  enemy: {fileID: 0}
+  enemy: {fileID: 401415315}
   visRange: {fileID: 574259950}
 --- !u!135 &1987178220
 SphereCollider:
@@ -6587,7 +6589,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 2
+  m_Radius: 3
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1987178221
 MeshRenderer:
