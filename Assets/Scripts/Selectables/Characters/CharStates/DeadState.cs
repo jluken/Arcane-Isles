@@ -16,6 +16,7 @@ public class DeadState : CharState
 
     public override void EnterState()
     {
+        Debug.Log("Enter Dead State");
         character.mover.StopMoving();
         character.combatantType = CombatManager.CombatantType.Dead;
         character.mover.GetDown();

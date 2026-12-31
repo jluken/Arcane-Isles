@@ -91,7 +91,7 @@ public class JournalScript : MenuScreen
         OpenQuest(null);
     }
 
-    public void OpenQuest(string questName)
+    public void OpenQuest(string questName) // TODO: maybe replace scroll with auto-detect size pages
     {
         Debug.Log("Open quest: " + questName);
         var questDetails = DialogueInterface.Instance.GetQuestDetails(questName).Where(qe => qe.startTime > 0).OrderBy(e => e.startTime).ToList();

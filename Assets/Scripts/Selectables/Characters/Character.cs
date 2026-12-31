@@ -215,12 +215,13 @@ public class Character : Selectable
 
     public int ArmorVal() { return charStats.naturalArmor + inventory.GetEquipmentArmor(); }
 
-    public void takeDamage(int rawDamage, bool bypassArmor = false)
+    public int takeDamage(int rawDamage, bool bypassArmor = false)
     {
         // TODO: alert
         var totalArmor = bypassArmor ? 0 : ArmorVal();
         var damage = Math.Max(rawDamage - totalArmor, 0);
         charStats.updateHealth(-1 * damage);
+        return damage;
     }
 
     public void TargetAttack()
@@ -286,7 +287,10 @@ public class Character : Selectable
 
     public virtual void Die()
     {
-        foreach (var equipSlot in inventory.equipment.Keys) inventory.Dequip(equipSlot);
+        var equipSlots = inventory.equipment.Keys.ToArray();// TODO: make this a static list for iteration
+        foreach (var equipSlot in equipSlots) inventory.Dequip(equipSlot);
+        disturbed = true;
+        animator.SetBool("Disturbed", disturbed);
         combatantType = CombatManager.CombatantType.Dead;  // TODO: should this be a state machine?
         StateMachine.ChangeState(DeadState);
         StartCoroutine(mover.PlantFeetAsync());

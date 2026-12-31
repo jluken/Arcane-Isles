@@ -16,6 +16,7 @@ public class DroppableItem : Selectable
     public override void Start()
     {
         base.Start();
+        description = itemData.description;
         //Debug.Log("Droppable started");
     }
 

@@ -159,7 +159,7 @@ public class DialogueInterface : MonoBehaviour
     {
         //Debug.Log("Record:");
         var speaker = PixelCrushers.DialogueSystem.CharacterInfo.GetLocalizedDisplayNameInDatabase(line.speakerInfo.nameInDatabase);
-        var words = line.dialogueEntry.currentDialogueText;
+        var words = FormattedText.Parse(line.dialogueEntry.currentDialogueText).text;
         if (String.IsNullOrEmpty(words)) return;
         if(words.StartsWith("[")) words = Regex.Replace(words, @"#\[.*\] ", string.Empty);
         chatHistory.Add(!string.IsNullOrEmpty(speaker) ? (speaker + ": " + words) : words );
@@ -246,8 +246,9 @@ public class DialogueInterface : MonoBehaviour
         PartyController.Instance.selectedPartyMember.charStats.SetStat(skillType, (int)value);
     }
 
-    public void HealthChange(float hp)
+    public void HealthChange(double hp)
     {
+        Debug.Log("update health: " + hp);
         PartyController.Instance.activePartyMember.charStats.updateHealth((int)hp);
         if (PartyController.Instance.activePartyMember.charStats.GetCurrStat(CharStats.StatVal.health) <= 0) DialogueManager.StopConversation();
     }

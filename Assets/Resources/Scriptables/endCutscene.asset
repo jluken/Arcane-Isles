@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: endCutscene
   m_EditorClassIdentifier: Assembly-CSharp::SlideshowImages
   slides:
-  - {fileID: 21300000, guid: b4efc18d18b91e34989d49e5c62f4432, type: 3}
+  - {fileID: 21300000, guid: ad56ae235e3f78e49bebb3e4c18a99a2, type: 3}

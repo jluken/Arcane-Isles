@@ -1214,7 +1214,6 @@ GameObject:
   - component: {fileID: 597588033}
   - component: {fileID: 597588032}
   - component: {fileID: 597588044}
-  - component: {fileID: 597588051}
   - component: {fileID: 597588050}
   - component: {fileID: 597588048}
   - component: {fileID: 597588052}
@@ -1238,7 +1237,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 597588027}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d1569bc291563824b83014e302b51925, type: 3}
   m_Name: 
@@ -1603,10 +1602,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54d155ca90d88f64c89c0d325182c724, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  charImage: {fileID: 21300000, guid: 21e47bd350797b149a83247837da5c2f, type: 3}
+  charImage: {fileID: 21300000, guid: b087cf4b3e090ad4089556f0e6eef053, type: 3}
   charName: Captain Fletcher
   gender: M
-  age: 20
+  age: 32
   level: 1
   naturalArmor: 0
   vigor: 4
@@ -1624,22 +1623,6 @@ MonoBehaviour:
   physick: 0
   insight: 0
   arcana: 0
---- !u!114 &597588051
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 597588027}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d1569bc291563824b83014e302b51925, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MoveToClick
-  activateDist: 1
-  controlled: 0
-  movingThreshold: 0.1
-  animationOverride: 
 --- !u!114 &597588052
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1665,7 +1648,7 @@ MonoBehaviour:
   joinIn: 0
   onSight: 0
   SideToJoin: 3
-  CombatBehavior: {fileID: 11400000, guid: 8862fe016dc0c9f489ec4c07cd52cb8d, type: 2}
+  CombatBehavior: {fileID: 11400000, guid: 7585fbd83b523664bbe05f9e0e76fe19, type: 2}
   AwarePlayers: []
   AggroRad: {fileID: 1472764683}
   AwareRad: {fileID: 1800763445}
@@ -1919,7 +1902,7 @@ Transform:
   m_GameObject: {fileID: 839243776}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 185.53, y: -0.02246, z: -338.37}
+  m_LocalPosition: {x: 185.53, y: -0.02246, z: -341.02}
   m_LocalScale: {x: 23.399998, y: 23.399998, z: 23.399998}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -2508,8 +2491,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 2.6, y: 1.93, z: 5.54}
-  m_Center: {x: -0.07, y: 0.34, z: -0.2}
+  m_Size: {x: 5.43, y: 4.35, z: 8.15}
+  m_Center: {x: -0.07, y: 0.34, z: -0.26}
 --- !u!208 &866718119
 NavMeshObstacle:
   m_ObjectHideFlags: 0
@@ -3511,7 +3494,6 @@ GameObject:
   - component: {fileID: 1418875993}
   - component: {fileID: 1418875992}
   - component: {fileID: 1418875991}
-  - component: {fileID: 1418875990}
   - component: {fileID: 1418875989}
   - component: {fileID: 1418875988}
   - component: {fileID: 1418875987}
@@ -3670,10 +3652,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54d155ca90d88f64c89c0d325182c724, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  charImage: {fileID: 21300000, guid: 21e47bd350797b149a83247837da5c2f, type: 3}
+  charImage: {fileID: 21300000, guid: 60237d57014d17d4d84786d4293727be, type: 3}
   charName: Lucy
   gender: F
-  age: 20
+  age: 21
   level: 1
   naturalArmor: 0
   vigor: 3
@@ -3691,22 +3673,6 @@ MonoBehaviour:
   physick: 0
   insight: 0
   arcana: 0
---- !u!114 &1418875990
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1418875983}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d1569bc291563824b83014e302b51925, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MoveToClick
-  activateDist: 1
-  controlled: 0
-  movingThreshold: 0.1
-  animationOverride: 
 --- !u!120 &1418875991
 LineRenderer:
   serializedVersion: 3
@@ -3824,7 +3790,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1418875983}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d1569bc291563824b83014e302b51925, type: 3}
   m_Name: 
@@ -4226,7 +4192,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 2
+  m_Radius: 3
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1472764681
 MeshRenderer:
@@ -4368,7 +4334,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 2
+  m_Radius: 3
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1506874895
 MeshRenderer:
@@ -5713,7 +5679,7 @@ Transform:
   m_GameObject: {fileID: 2121391351}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0.21234825, z: 0, w: 0.97719413}
-  m_LocalPosition: {x: 186.01, y: -1.61, z: -349.99}
+  m_LocalPosition: {x: 178.95, y: -1.61, z: -350.24}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:

@@ -1,4 +1,5 @@
 using NUnit.Framework;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using Unity.VisualScripting;
@@ -48,8 +49,13 @@ public class CharSigils : MonoBehaviour  // TODO: save system
     {
         if (etchedSigils.Contains(sigil) || character.inventory == null || character.inventory.money < sigil.etchPrice) return false;
         
-        character.inventory.money -= sigil.etchPrice;
+        //character.inventory.money -= sigil.etchPrice;  // TODO: worth it?
         etchedSigils.Add(sigil);
+        if (PartyController.Instance.activePartyMember != null)
+        {
+            PartyController.Instance.UpdateParty();
+            PartyController.Instance.activePartyMember.SetCharacterActions();  // TODO: consolidate this logic
+        }
         return true;
     }
 
@@ -58,8 +64,13 @@ public class CharSigils : MonoBehaviour  // TODO: save system
         int removePrice = sigil.etchPrice / 2;
         if (!etchedSigils.Contains(sigil) || character.inventory == null || character.inventory.money < removePrice) return false;
 
-        character.inventory.money -= removePrice;
+        //character.inventory.money -= removePrice;
         etchedSigils.Remove(sigil);
+        if (PartyController.Instance.activePartyMember != null)
+        {
+            PartyController.Instance.UpdateParty();
+            PartyController.Instance.activePartyMember.SetCharacterActions();  // TODO: consolidate this logic
+        }
         return true;
     }
 
@@ -123,7 +134,7 @@ public class CharSigils : MonoBehaviour  // TODO: save system
 
     public List<AbilityAction> SigilAbilities()
     {
-        return Enumerable.Range(0, character.charStats.GetCurrStat(StatVal.sigilSlots)).
+        return Enumerable.Range(0, Math.Max(character.charStats.GetCurrStat(StatVal.sigilSlots), 6)).  // TODO: handle more than 6 possibility with arcana skill
             Select(i => etchedSigils.Count > i ? etchedSigils[i].action : null).ToList();
     }
 }

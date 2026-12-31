@@ -28,7 +28,7 @@ public abstract class AbilityAction
         this.immediateAct = isImmediate;
     }
 
-    public void SetActor(Character actor)
+    public virtual void SetActor(Character actor)
     {
         this.actor = actor;
     }

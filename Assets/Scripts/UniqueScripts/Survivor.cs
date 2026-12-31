@@ -10,6 +10,13 @@ public class Survivor : MonoBehaviour
         DialogueInterface.Instance.dialogueEvent += Respond;
     }
 
+    public void OnDestroy()
+    {
+        EventHandler.Instance.deathEvent -= MarkDead;
+        EventHandler.Instance.makeEnemy -= TurnAgainst;
+        DialogueInterface.Instance.dialogueEvent -= Respond;
+    }
+
     public void MarkDead(Character npc)
     {
         if (npc != GetComponent<Character>()) return;

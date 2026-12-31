@@ -6,7 +6,7 @@ public class Dice
 {
     public static int RollDie(int dVal)
     {
-        return Random.Range(1, dVal);
+        return Random.Range(1, dVal + 1);
     }
 
     public static int RollnDie(int num, int dVal)
@@ -19,7 +19,7 @@ public class Dice
     public static int RollDicePool(int poolSize, int diceCount, int dVal)
     {
         int[] pool = new int[poolSize];
-        for (int i = 0; i <= poolSize; i++) pool[i] = RollDie(dVal);
+        for (int i = 0; i < poolSize; i++) pool[i] = RollDie(dVal);
         return pool.OrderByDescending(n => n).Take(diceCount).Sum();
     }
 

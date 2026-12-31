@@ -320,6 +320,7 @@ public class MoveToClick : MonoBehaviour
 
     public void GetDown(bool forceFall = false)
     {
+        Debug.Log("Get down");
         prone = true;
         if(forceFall) animationOverride = "Prone";
     }

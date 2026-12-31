@@ -125,6 +125,7 @@ public class PartyData
         charStatData.magick = charStats.GetCurrStat(CharStats.StatVal.magick, false);
         charStatData.vigor = charStats.GetRawStat(CharStats.StatVal.vigor);
         charStatData.finesse = charStats.GetRawStat(CharStats.StatVal.finesse);
+        charStatData.psyche = charStats.GetRawStat(CharStats.StatVal.psyche);
         charStatData.intimidation = charStats.GetRawStat(CharStats.StatVal.intimidation);
         charStatData.intimidationBoxes = charStats.GetStatBoxes(CharStats.StatVal.intimidation);
         charStatData.athletics = charStats.GetRawStat(CharStats.StatVal.athletics);

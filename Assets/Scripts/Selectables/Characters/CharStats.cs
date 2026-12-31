@@ -318,15 +318,19 @@ public class CharStats : MonoBehaviour
         setDerivedStats();
     }
 
-    public void updateHealth(int amount = 0)
+    public int updateHealth(int amount = 0)
     {
-        statMap[StatVal.health] = GetCurrStat(StatVal.health) + amount;
-        statMap[StatVal.health] = Math.Min(GetCurrStat(StatVal.health), GetCurrStat(StatVal.maxHealth));
+        var realUpdate = Math.Max(amount, -1 * GetCurrStat(StatVal.health));
+        realUpdate = Math.Min(amount, GetCurrStat(StatVal.maxHealth) - GetCurrStat(StatVal.health));
+        Debug.Log("real health update: " + realUpdate);
+        statMap[StatVal.health] = GetCurrStat(StatVal.health) + realUpdate;
+        //statMap[StatVal.health] = Math.Min(GetCurrStat(StatVal.health), GetCurrStat(StatVal.maxHealth));
         if (GetCurrStat(StatVal.health) <= 0) {
             statMap[StatVal.health] = 0;
             character.Die();
         }
         PartyController.Instance.UpdateParty();
+        return realUpdate;
     }
 
     public void updateMagick(int amount = 0)

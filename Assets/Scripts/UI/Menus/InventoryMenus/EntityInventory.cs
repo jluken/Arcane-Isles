@@ -204,8 +204,11 @@ public class EntityInventory : MonoBehaviour
         
         equipment[type] = itemData;
         EquipModel();
-        PartyController.Instance.UpdateParty();
-        PartyController.Instance.activePartyMember.SetCharacterActions();  // TODO: consolidate this logic
+        if(PartyController.Instance.activePartyMember != null)
+        {
+            PartyController.Instance.UpdateParty();
+            PartyController.Instance.activePartyMember.SetCharacterActions();  // TODO: consolidate this logic
+        }
     }
 
     public void EquipModel() // TODO: placeholder for more complex equipment system

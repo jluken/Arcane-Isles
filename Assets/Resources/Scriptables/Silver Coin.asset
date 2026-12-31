@@ -15,7 +15,7 @@ MonoBehaviour:
   itemName: Silver Coin
   description: A standard coin used throughout the Kingdoms for trade.
   sprite: {fileID: 21300000, guid: 2b339348683660149905f4fd1ed2f0f8, type: 3}
-  itemPrefab: {fileID: 113746, guid: 59c9a32041515f74d84432bfd84c16f6, type: 3}
+  itemPrefab: {fileID: 113746, guid: 3a4b543dae379f64b838acaf56cf6b82, type: 3}
   price: 1
   weight: 0.01
   dt: 0

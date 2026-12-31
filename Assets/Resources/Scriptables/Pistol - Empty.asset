@@ -32,5 +32,5 @@ MonoBehaviour:
   power: 0
   precision: 0
   range: 0
-  actionIcon: {fileID: 21300000, guid: 5bc124b58451e794ea6a1cde15f36f71, type: 3}
+  actionIcon: {fileID: 21300000, guid: d38815359c5915a46848999163ce9bba, type: 3}
   loaded: {fileID: 11400000, guid: a13a16779d6b82f4bb3859f7020582e0, type: 2}

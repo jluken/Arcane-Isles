@@ -97,6 +97,7 @@ public class CombatManager : MonoBehaviour
     public void Start()
     {
         EventHandler.Instance.deathEvent += RemoveCombatant;
+        DialogueInterface.Instance.dialogueEvent += Unsneak;
         //uiActions.FindAction("Cancel").performed += (sender) => UnsetAction();
         playerActions.FindAction("Crouch").performed += (sender) => ToggleSneak();
     }
@@ -331,6 +332,7 @@ public class CombatManager : MonoBehaviour
         actions[hideIdx] = hideAction;
         for (int i = weaponIdx; i < abilityCount; i++) actions[i] = null;
         for (int i = 0; i < weaponActions.Count; i++) actions[weaponIdx + i] = weaponActions[i];
+        Debug.Log("num sigils: " + sigilActions.Count);
         for (int i = 0; i < sigilActions.Count; i++) actions[sigilIdx + i] = sigilActions[i];
         UpdateCombatDisplay(selectedIdx, GetAction(selectedIdx));
         combatActionUpdate.Invoke();
@@ -528,6 +530,11 @@ public class CombatManager : MonoBehaviour
         }
     }
 
+    public void Unsneak(string eventTag)
+    {
+        if (eventTag != "Unsneak") return;
+        sneaking = false;
+    }
     public void ToggleSneak()
     {
         if (!UIController.Instance.StopClock())

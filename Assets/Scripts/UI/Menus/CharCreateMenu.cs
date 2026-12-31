@@ -220,6 +220,7 @@ public class CharCreateMenu : MenuScreen
         Debug.Log("Remaining points: " + remainingPoints);
 
         if (remainingPoints > 0 || (string.IsNullOrEmpty(firstNameField.text) && string.IsNullOrEmpty(lastNameField.text))) return;
+        PartyController.Instance.playerChar.charStats.SetStat(StatVal.level, 0);
         PartyController.Instance.playerChar.charStats.SetStat(StatVal.vigor, attrPoints[StatVal.vigor]);
         PartyController.Instance.playerChar.charStats.SetStat(StatVal.finesse, attrPoints[StatVal.finesse]);
         PartyController.Instance.playerChar.charStats.SetStat(StatVal.psyche, attrPoints[StatVal.psyche]);

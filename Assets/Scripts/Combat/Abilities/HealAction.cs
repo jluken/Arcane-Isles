@@ -37,7 +37,8 @@ public class HealAction : InteractionAction
         CombatManager.Instance.SpendActionPoints(actionCost);
         yield return new WaitForSeconds(1.0f); // TODO: first aid timeskip?
 
-        victim.charStats.updateHealth(totalHealing);
+        var healed = victim.charStats.updateHealth(totalHealing);
+        DialogueInterface.Instance.LogLine("Healed " + victim.charStats.charName + " for " + healed);
         //actor.inventory. // TODO: maybe handle "consumption" here using itemSource instead of from inventory?
         CombatManager.Instance.FinishAction();
         yield break;

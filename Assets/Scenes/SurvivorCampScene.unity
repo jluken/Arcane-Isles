@@ -1424,8 +1424,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54d155ca90d88f64c89c0d325182c724, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  charImage: {fileID: 21300000, guid: 21e47bd350797b149a83247837da5c2f, type: 3}
-  charName: Mr Trigg
+  charImage: {fileID: 21300000, guid: 21bf4da85261a4a41bf84e8760cae883, type: 3}
+  charName: Mr Triggs
   gender: M
   age: 20
   level: 1
@@ -4203,7 +4203,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54d155ca90d88f64c89c0d325182c724, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  charImage: {fileID: 21300000, guid: 21e47bd350797b149a83247837da5c2f, type: 3}
+  charImage: {fileID: 21300000, guid: 979b2a964209a9a478ad450371c40622, type: 3}
   charName: Diane
   gender: F
   age: 20
@@ -5643,7 +5643,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54d155ca90d88f64c89c0d325182c724, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  charImage: {fileID: 21300000, guid: 21e47bd350797b149a83247837da5c2f, type: 3}
+  charImage: {fileID: 21300000, guid: 6a8e42e359e9d6a4d860d8d4c1e7f2ed, type: 3}
   charName: Bill
   gender: M
   age: 20
@@ -6533,7 +6533,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: -7041271810160484653, guid: 83c715273f58a9540acf446bb2c69d34, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -6601,7 +6602,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 362180300865600318, guid: 8c2ec005aab65454b9a7ced13f40f5a3, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -6618,10 +6620,22 @@ PrefabInstance:
       propertyPath: age
       value: 28
       objectReference: {fileID: 0}
+    - target: {fileID: 5020189215640595335, guid: 220074c723ba1fd4ab1b78cd22b8ebdc, type: 3}
+      propertyPath: charImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 408f6b594adaf7a4b9667dffe17394da, type: 3}
     - target: {fileID: 5646883598692536439, guid: 220074c723ba1fd4ab1b78cd22b8ebdc, type: 3}
       propertyPath: m_Name
       value: Charles
       objectReference: {fileID: 0}
+    - target: {fileID: 6875397736489680760, guid: 220074c723ba1fd4ab1b78cd22b8ebdc, type: 3}
+      propertyPath: snip
+      value: 
+      objectReference: {fileID: 8300000, guid: 015e3db82fd561a46ba415f8644c7b95, type: 3}
+    - target: {fileID: 6875397736489680760, guid: 220074c723ba1fd4ab1b78cd22b8ebdc, type: 3}
+      propertyPath: stoneStep
+      value: 
+      objectReference: {fileID: 8300000, guid: e55550b55bc7e9f4586598ce715ac411, type: 3}
     - target: {fileID: 7717320258469356042, guid: 220074c723ba1fd4ab1b78cd22b8ebdc, type: 3}
       propertyPath: m_LocalPosition.x
       value: 12.522

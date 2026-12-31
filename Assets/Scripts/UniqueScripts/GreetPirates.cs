@@ -9,9 +9,10 @@ public class GreetPirates : MonoBehaviour
     public void Start()
     {
     }
-    private void OnTriggerEnter(Collider other)
+    private void OnTriggerStay(Collider other)
     {
-        if (!DialogueLua.GetVariable("SwirlingIsle.PirateCamp.MetPirates").asBool && other.gameObject.GetComponent<PartyMember>() != null)
+        if (!DialogueLua.GetVariable("SwirlingIsle.PirateCamp.MetPirates").asBool && other.gameObject.GetComponent<PartyMember>() != null &&
+            (other.gameObject.GetComponent<PartyMember>().charStats.GetCurrStat(CharStats.StatVal.stealth) < 3 || !CombatManager.Instance.sneaking)) // TODO: consolidate sneak logic
         {
             DialogueLua.SetVariable("SwirlingIsle.PirateCamp.MetPirates", true);
             var player = PartyController.Instance.playerChar;

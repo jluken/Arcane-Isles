@@ -39,12 +39,14 @@ public class SceneLoader : MonoBehaviour
     {
         UIController.Instance.intro = false;
         Slides.Instance.slidesEnd += InitSpawn;
+        UIController.Instance.PlayMusic(UIController.Instance.mainTheme);
         UIController.Instance.StartSlides(initCutscene);
     }
 
     public void InitSpawn()
     {
         Slides.Instance.slidesEnd -= InitSpawn;
+        UIController.Instance.CutSound();
         SetToLevelSpawn("BeachManager", spawnLoc: 0);
         PartyController.Instance.playerChar.mover.GetDown(true);  // TODO: need better way
     }
@@ -309,6 +311,7 @@ public class SceneLoader : MonoBehaviour
     public void End(string eventTag)
     {
         if (eventTag != "LeaveIsland") return;
+        Slides.Instance.slidesEnd += NewGame;
         UIController.Instance.StartSlides(endCutscene);  // TODO: reconfigure how slides work so this can go to main menu
     }
 }

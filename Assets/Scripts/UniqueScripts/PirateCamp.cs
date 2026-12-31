@@ -19,6 +19,17 @@ public class PirateCamp : MonoBehaviour
         DialogueInterface.Instance.dialogueEvent += PiratesDisappear;
         DialogueInterface.Instance.dialogueEvent += KillPirates;
     }
+
+    public void OnDestroy()
+    {
+        DialogueInterface.Instance.dialogueEvent -= RowOut;
+        DialogueInterface.Instance.dialogueEvent -= RowIn;
+        DialogueInterface.Instance.dialogueEvent -= Mutiny;
+        DialogueInterface.Instance.dialogueEvent -= PirateCampFight;
+        DialogueInterface.Instance.dialogueEvent -= PirateCampRollCall;
+        DialogueInterface.Instance.dialogueEvent -= PiratesDisappear;
+        DialogueInterface.Instance.dialogueEvent -= KillPirates;
+    }
     private void OnTriggerEnter(Collider other)
     {
         if (!DialogueLua.GetVariable("SwirlingIsle.PirateCamp.Arrived").asBool && other.gameObject.GetComponent<PartyMember>() != null)
@@ -88,7 +99,7 @@ public class PirateCamp : MonoBehaviour
 
     public void PiratesDisappear(string eventTag)
     {
-        if (eventTag != "piratesDisappear") return;
+        if (eventTag != "PiratesDisappear") return;
 
         capn.gameObject.SetActive(false);
         lucy.gameObject.SetActive(false);
@@ -99,7 +110,7 @@ public class PirateCamp : MonoBehaviour
 
     public void KillPirates(string eventTag)  // TODO: replace with unconscious
     {
-        if (eventTag != "killPirates") return;
+        if (eventTag != "killPirates" && eventTag != "PoisonPirates") return;
 
         capn.Die();
         lucy.Die();

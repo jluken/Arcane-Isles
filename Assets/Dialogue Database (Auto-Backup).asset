@@ -157,8 +157,8 @@ MonoBehaviour:
       value: False
       type: 2
       typeString: CustomFieldType_Boolean
-    portrait: {fileID: 0}
-    spritePortrait: {fileID: 0}
+    portrait: {fileID: 2800000, guid: 408f6b594adaf7a4b9667dffe17394da, type: 3}
+    spritePortrait: {fileID: 21300000, guid: 408f6b594adaf7a4b9667dffe17394da, type: 3}
     alternatePortraits: []
     spritePortraits: []
   - id: 6
@@ -179,8 +179,8 @@ MonoBehaviour:
       value: False
       type: 2
       typeString: CustomFieldType_Boolean
-    portrait: {fileID: 0}
-    spritePortrait: {fileID: 0}
+    portrait: {fileID: 2800000, guid: 60237d57014d17d4d84786d4293727be, type: 3}
+    spritePortrait: {fileID: 21300000, guid: 60237d57014d17d4d84786d4293727be, type: 3}
     alternatePortraits: []
     spritePortraits: []
   - id: 7
@@ -201,8 +201,8 @@ MonoBehaviour:
       value: False
       type: 2
       typeString: CustomFieldType_Boolean
-    portrait: {fileID: 0}
-    spritePortrait: {fileID: 0}
+    portrait: {fileID: 2800000, guid: b087cf4b3e090ad4089556f0e6eef053, type: 3}
+    spritePortrait: {fileID: 21300000, guid: b087cf4b3e090ad4089556f0e6eef053, type: 3}
     alternatePortraits: []
     spritePortraits: []
   items:
@@ -339,7 +339,7 @@ MonoBehaviour:
       type: 2
       typeString: CustomFieldType_Boolean
     - title: Entry Count
-      value: 13
+      value: 14
       type: 1
       typeString: CustomFieldType_Number
     - title: Entry 1 State
@@ -569,6 +569,23 @@ MonoBehaviour:
       typeString: CustomFieldType_Number
     - title: Entry 13 XP
       value: 50
+      type: 1
+      typeString: CustomFieldType_Number
+    - title: Entry 14 State
+      value: unassigned
+      type: 0
+      typeString: CustomFieldType_QuestState
+    - title: Entry 14
+      value: The captain's presence in the temple suggests there may be other survivors
+        from the Albatross somewhere on the island.
+      type: 0
+      typeString: CustomFieldType_Text
+    - title: Entry 14 StartTime
+      value: 0
+      type: 1
+      typeString: CustomFieldType_Number
+    - title: Entry 14 XP
+      value: 0
       type: 1
       typeString: CustomFieldType_Number
   - id: 3
@@ -2857,7 +2874,7 @@ MonoBehaviour:
         type: 5
         typeString: CustomFieldType_Actor
       - title: Menu Text
-        value: <i>Blindly lunge for the sword</i>
+        value: <color=red>[Sleight of Hand]</color> <i>Blindly lunge for the sword</i>
         type: 0
         typeString: CustomFieldType_Text
       - title: Dialogue Text
@@ -2889,7 +2906,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 492.1491
+        x: 493.7885
         y: 679.4882
         width: 160
         height: 30
@@ -3526,8 +3543,8 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 142.62296, y: 94.45026}
-    canvasZoom: 0.6099999
+    canvasScrollPosition: {x: 219.11179, y: 229.34227}
+    canvasZoom: 0.7899997
   - id: 5
     fields:
     - title: Title
@@ -3920,7 +3937,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 887.01746
+        x: 888.6568
         y: 863.5922
         width: 160
         height: 30
@@ -6902,8 +6919,8 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: ItemCheck("FirstAid", 1) == true
-      userScript: Variable["SwirlingIsle.Camp.FixedCobb"] = true; RemoveItem("firstaid");
-        AddXP(10);
+      userScript: Variable["SwirlingIsle.Camp.FixedCobb"] = true; RemoveItem("FirstAid",
+        1); AddXP(10);
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -9685,8 +9702,8 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 3502.125, y: 3525.6194}
-    canvasZoom: 0.54999995
+    canvasScrollPosition: {x: 2605.7039, y: 3420.2969}
+    canvasZoom: 0.48999998
   - id: 7
     fields:
     - title: Title
@@ -11587,8 +11604,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: 'This young [Variable=PlayerFormal]''s name is [Variable=PlayerFirstName].
-          [Variable=PlayerThey] assisted me in reviving Mr Cobb. '
+        value: 'This young [var=PlayerFormal]''s name is [var=PlayerFirstName]. [var=PlayerThey]
+          assisted me in reviving Mr Cobb. '
         type: 0
         typeString: 
       - title: Sequence
@@ -11871,10 +11888,10 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: 'Hah! A [Variable=PlayerFormal] and a scholar after my own heart,
-          and an asset to the crew. With a few more like you, we''ll soon be off
-          this island and headed for home. When the captain returns I''ll be sure
-          to tell him of your resourcefulness. '
+        value: 'Hah! A [var=PlayerFormal] and a scholar after my own heart, and an
+          asset to the crew. With a few more like you, we''ll soon be off this island
+          and headed for home. When the captain returns I''ll be sure to tell him
+          of your resourcefulness. '
         type: 0
         typeString: 
       - title: Sequence
@@ -11929,7 +11946,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: '[Variable=PlayerFirstName], I hardly think that''s appropriate.'
+        value: '[var=PlayerFirstName], I hardly think that''s appropriate.'
         type: 0
         typeString: 
       - title: Sequence
@@ -12324,9 +12341,9 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: This is [Variable=PlayerFirstName]. [Variable=PlayerTheyre] another
-          one of the Albatross crew that washed ashore. [Variable=PlayerThey] offered
-          to help me look for more survivors.
+        value: This is [var=PlayerFirstName]. [var=PlayerTheyre] another one of the
+          Albatross crew that washed ashore. [var=PlayerThey] offered to help me
+          look for more survivors.
         type: 0
         typeString: 
       - title: Sequence
@@ -12549,8 +12566,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: 'My dear [Variable=PlayerTitle] [Variable=PlayerLastName], voyages
-          such as this are are the lifeblood of all the kingdoms of Kosema. '
+        value: 'My dear [var=PlayerTitle] [var=PlayerLastName], voyages such as this
+          are are the lifeblood of all the kingdoms of Kosema. '
         type: 0
         typeString: 
       - title: Sequence
@@ -14201,7 +14218,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: SkillCheck("survival") >= 5
-      userScript: AddXP(10);
+      userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -14312,8 +14329,8 @@ MonoBehaviour:
         destinationDialogueID: 49
         isConnector: 0
         priority: 2
-      conditionsString: ItemCheck("canvas") == true
-      userScript: AddXP(10); RemoveItem("canvas")
+      conditionsString: ItemCheck("Canvas", 1) == true
+      userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -14424,7 +14441,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 
-      userScript: 
+      userScript: AddXP(10);
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -16124,7 +16141,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 
-      userScript: 
+      userScript: AddXP(10); RemoveItem("Canvas", 1)
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -16320,8 +16337,8 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 1244.0923, y: 1080.0266}
-    canvasZoom: 0.5200005
+    canvasScrollPosition: {x: 1342.4844, y: 1427.2708}
+    canvasZoom: 0.6700004
   - id: 9
     fields:
     - title: Title
@@ -18341,12 +18358,6 @@ MonoBehaviour:
       - originConversationID: 10
         originDialogueID: 2
         destinationConversationID: 10
-        destinationDialogueID: 6
-        isConnector: 0
-        priority: 2
-      - originConversationID: 10
-        originDialogueID: 2
-        destinationConversationID: 10
         destinationDialogueID: 9
         isConnector: 0
         priority: 2
@@ -18354,6 +18365,12 @@ MonoBehaviour:
         originDialogueID: 2
         destinationConversationID: 10
         destinationDialogueID: 14
+        isConnector: 0
+        priority: 2
+      - originConversationID: 10
+        originDialogueID: 2
+        destinationConversationID: 10
+        destinationDialogueID: 6
         isConnector: 0
         priority: 2
       conditionsString: 
@@ -18364,7 +18381,7 @@ MonoBehaviour:
       canvasRect:
         serializedVersion: 2
         x: 1244.1912
-        y: 422.31836
+        y: 425.7666
         width: 160
         height: 30
     - id: 3
@@ -18418,7 +18435,8 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: Variable["SwirlingIsle.PirateCamp.PiratesAvailable"] == true 
-        && Variable["SwirlingIsle.PirateCamp.Allies"] == false
+        and Variable["SwirlingIsle.PirateCamp.Allies"] == false and Variable["SwirlingIsle.PirateCamp.Mutiny"]
+        == false
       userScript: 
       onExecute:
         m_PersistentCalls:
@@ -18468,7 +18486,7 @@ MonoBehaviour:
       conditionPriority: 2
       outgoingLinks: []
       conditionsString: 
-      userScript: 
+      userScript: SpeechEvent("Unsneak")
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -18572,8 +18590,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1414.6827
-        y: 569.0396
+        x: 1416.407
+        y: 572.48785
         width: 160
         height: 30
     - id: 7
@@ -18627,8 +18645,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1473.6995
-        y: 420.67902
+        x: 1470.2511
+        y: 429.29974
         width: 160
         height: 30
     - id: 8
@@ -18730,8 +18748,9 @@ MonoBehaviour:
         destinationDialogueID: 5
         isConnector: 0
         priority: 2
-      conditionsString: Variable["SwirlingIsle.PirateCamp.PiratesAvailable"] == true 
-        && Variable["SwirlingIsle.PirateCamp.Allies"] == true
+      conditionsString: "Variable[\"SwirlingIsle.PirateCamp.PiratesAvailable\"] ==
+        true  and\n Variable[\"SwirlingIsle.PirateCamp.Allies\"] == true and Variable[\"SwirlingIsle.PirateCamp.Mutiny\"]
+        == false"
       userScript: 
       onExecute:
         m_PersistentCalls:
@@ -18739,7 +18758,7 @@ MonoBehaviour:
       canvasRect:
         serializedVersion: 2
         x: 921.6928
-        y: 592.9514
+        y: 591.2273
         width: 160
         height: 30
     - id: 10
@@ -19008,20 +19027,20 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: Variable["SwirlingIsle.PirateCamp.PiratesAvailable"] == true 
-        && Variable["SwirlingIsle.PirateCamp.Mutiny"] == true
+        and Variable["SwirlingIsle.PirateCamp.Mutiny"] == true
       userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1125.2256
-        y: 599.9045
+        x: 1144.1912
+        y: 598.18036
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 549.79297, y: 216.83835}
-    canvasZoom: 0.5800004
+    canvasScrollPosition: {x: 713.25116, y: 329.50888}
+    canvasZoom: 0.7600002
   - id: 11
     fields:
     - title: Title
@@ -19122,6 +19141,12 @@ MonoBehaviour:
         originDialogueID: 0
         destinationConversationID: 11
         destinationDialogueID: 96
+        isConnector: 0
+        priority: 2
+      - originConversationID: 11
+        originDialogueID: 0
+        destinationConversationID: 11
+        destinationDialogueID: 100
         isConnector: 0
         priority: 2
       - originConversationID: 11
@@ -19456,9 +19481,9 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: Aye, [Variable=PlayerInformal]. We're from The Albatross and simply
-          want to get home. Where's the rest of our crew? We'll make our way over
-          and join up with the others.
+        value: Aye, [var=PlayerInformal]. We're from The Albatross and simply want
+          to get home. Where's the rest of our crew? We'll make our way over and
+          join up with the others.
         type: 0
         typeString: 
       - title: Sequence
@@ -19730,12 +19755,6 @@ MonoBehaviour:
       - originConversationID: 11
         originDialogueID: 11
         destinationConversationID: 11
-        destinationDialogueID: 48
-        isConnector: 0
-        priority: 2
-      - originConversationID: 11
-        originDialogueID: 11
-        destinationConversationID: 11
         destinationDialogueID: 49
         isConnector: 0
         priority: 2
@@ -19995,9 +20014,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: ([Variable=PlayerFirstName] these two are <i>lying</i>. I don't know
-          what you have planned but we shouldn't do anything that might endanger
-          the others.)
+        value: ([var=PlayerFirstName] these two are <i>lying</i>. I don't know what
+          you have planned but we shouldn't do anything that might endanger the others.)
         type: 0
         typeString: 
       - title: Sequence
@@ -20238,9 +20256,9 @@ MonoBehaviour:
         typeString: 
       - title: Dialogue Text
         value: Look, this isn't a charter ship. If you can prove yourself useful
-          and get us that map to get out of this infernal sea then we'll reward you
-          by bringing you along with us, but that's it. We're not taking on a boat
-          load of extra passengers who are likely none too happy with us.
+          and bring us that map to get out of this infernal sea then we'll reward
+          you by bringing you along with us, but that's it. We're not taking on a
+          boat load of extra passengers who are likely none too happy with us.
         type: 0
         typeString: 
       - title: Sequence
@@ -20362,7 +20380,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: '[Variable=PlayerInformal], you just signed your death warrant'
+        value: '[var=PlayerInformal], you just signed your death warrant'
         type: 0
         typeString: 
       - title: Sequence
@@ -20724,7 +20742,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 2010.4769
+        x: 2008.303
         y: 1114.9003
         width: 160
         height: 30
@@ -21176,8 +21194,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: Good [Variable=PlayerInformal]! Let's head back to the ship and be
-          away. We can drop you off at Sabre's Point.
+        value: Good [var=PlayerInformal]! Let's head back to the ship and be away.
+          We can drop you off at Sabre's Point.
         type: 0
         typeString: 
       - title: Sequence
@@ -21835,7 +21853,7 @@ MonoBehaviour:
         typeString: 
       conversationID: 11
       isRoot: 0
-      isGroup: 0
+      isGroup: 1
       nodeColor: 
       delaySimStatus: 0
       falseConditionAction: Block
@@ -21890,7 +21908,7 @@ MonoBehaviour:
         typeString: 
       conversationID: 11
       isRoot: 0
-      isGroup: 0
+      isGroup: 1
       nodeColor: 
       delaySimStatus: 0
       falseConditionAction: Block
@@ -21902,7 +21920,7 @@ MonoBehaviour:
         destinationDialogueID: 50
         isConnector: 0
         priority: 2
-      conditionsString: Variable["SwirlingIsle.Temple.Arrived"] == true
+      conditionsString: Variable["SwirlingIsle.JournalFound"] == true
       userScript: 
       onExecute:
         m_PersistentCalls:
@@ -22395,7 +22413,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 2960.9705
+        x: 2962.6946
         y: 1971.2507
         width: 160
         height: 30
@@ -22663,7 +22681,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 3122.6284
+        x: 3120.4546
         y: 1685.9979
         width: 160
         height: 30
@@ -23188,8 +23206,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: The [Variable=PlayerInformal] has a point. There's no need for any
-          further conflict. Right, Lucy?
+        value: The [var=PlayerInformal] has a point. There's no need for any further
+          conflict. Right, Lucy?
         type: 0
         typeString: 
       - title: Sequence
@@ -23454,7 +23472,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: I'm curious, how did you decide which of you gives the orders?
+        value: Just so I know, which of you is captain?
         type: 0
         typeString: 
       - title: Sequence
@@ -23472,7 +23490,7 @@ MonoBehaviour:
       - originConversationID: 11
         originDialogueID: 78
         destinationConversationID: 11
-        destinationDialogueID: 79
+        destinationDialogueID: 142
         isConnector: 0
         priority: 2
       conditionsString: Dialog[thisID].SimStatus ~= "WasDisplayed"
@@ -23483,7 +23501,7 @@ MonoBehaviour:
       canvasRect:
         serializedVersion: 2
         x: 2158.571
-        y: 1697.6085
+        y: 1679.2411
         width: 160
         height: 30
     - id: 79
@@ -23537,7 +23555,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 2158.571
+        x: 2160.6118
         y: 1747.6085
         width: 160
         height: 30
@@ -23564,7 +23582,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: No, I want to hear Variable["PlayerThem"] out. Continue.
+        value: No, I want to hear [var=PlayerThem] out. Continue.
         type: 0
         typeString: 
       - title: Sequence
@@ -23605,7 +23623,7 @@ MonoBehaviour:
       canvasRect:
         serializedVersion: 2
         x: 2158.571
-        y: 1797.6085
+        y: 1799.7825
         width: 160
         height: 30
     - id: 81
@@ -23742,9 +23760,9 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: <uppercase>[Variable=PlayerTheyWere]</uppercase> talking to me, and
-          [Variable=PlayerThey] make a good point. You're only captain because we
-          said you could be. Given the circumstances, it seems time to reevaluate.
+        value: <uppercase>[var=PlayerTheyWere]</uppercase> talking to me, and [var=PlayerThey]
+          make a good point. You're only captain because we said you could be. Given
+          the circumstances, it seems time to reevaluate.
         type: 0
         typeString: 
       - title: Sequence
@@ -23822,8 +23840,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 2160.1335
-        y: 1889.796
+        x: 2205.0315
+        y: 1897.9592
         width: 160
         height: 30
     - id: 85
@@ -23949,7 +23967,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Actor
-        value: 2
+        value: 7
         type: 5
         typeString: CustomFieldType_Actor
       - title: Conversant
@@ -24200,9 +24218,9 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: I appreciate the practicality. Aye, we can get you off this island,
-          all we need from you is the navigational charts. Bring that to us and we
-          can take you home.
+        value: I appreciate the practicality. Aye, we have a vessel, but you'll need
+          to get us something we want if you plan on joining us. Bring us your ship's
+          navigational charts and you can come with us.
         type: 0
         typeString: 
       - title: Sequence
@@ -24232,12 +24250,6 @@ MonoBehaviour:
       - originConversationID: 11
         originDialogueID: 91
         destinationConversationID: 11
-        destinationDialogueID: 48
-        isConnector: 0
-        priority: 2
-      - originConversationID: 11
-        originDialogueID: 91
-        destinationConversationID: 11
         destinationDialogueID: 33
         isConnector: 0
         priority: 2
@@ -24248,8 +24260,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 2212.0637
-        y: 1176.6519
+        x: 2266.4116
+        y: 1167.9562
         width: 160
         height: 30
     - id: 92
@@ -24469,15 +24481,16 @@ MonoBehaviour:
         destinationDialogueID: 98
         isConnector: 0
         priority: 2
-      conditionsString: Variable["SwirlingIsle.PirateCamp.Mutiny"] == true
+      conditionsString: Variable["SwirlingIsle.PirateCamp.Mutiny"] == true and Dialog[thisID].SimStatus
+        ~= "WasDisplayed"
       userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 3431.0464
-        y: 508.0661
+        x: 3771.0464
+        y: 540.5661
         width: 160
         height: 30
     - id: 97
@@ -24531,8 +24544,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 3344.508
-        y: 627.2968
+        x: 3692.008
+        y: 644.7969
         width: 160
         height: 30
     - id: 98
@@ -24586,8 +24599,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 3550.2773
-        y: 629.2199
+        x: 3890.2773
+        y: 661.7199
         width: 160
         height: 30
     - id: 99
@@ -24635,8 +24648,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 3561.816
-        y: 702.2968
+        x: 3901.816
+        y: 734.7968
         width: 160
         height: 30
     - id: 100
@@ -24695,15 +24708,15 @@ MonoBehaviour:
         destinationDialogueID: 113
         isConnector: 0
         priority: 2
-      conditionsString: 
+      conditionsString: Variable["SwirlingIsle.PirateCamp.Mutiny"] == true
       userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 3471.515
-        y: 930.80817
+        x: 3811.515
+        y: 963.30817
         width: 160
         height: 30
     - id: 101
@@ -24825,8 +24838,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 2568.3618
-        y: 706.94916
+        x: 2573.0493
+        y: 713.19916
         width: 160
         height: 30
     - id: 103
@@ -25272,8 +25285,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 3749.7756
-        y: 989.5037
+        x: 4089.7756
+        y: 1022.0037
         width: 160
         height: 30
     - id: 111
@@ -25333,8 +25346,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 3751.9495
-        y: 1039.5038
+        x: 4091.9495
+        y: 1072.0038
         width: 160
         height: 30
     - id: 112
@@ -25388,8 +25401,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 3447.602
-        y: 1154.7212
+        x: 3787.602
+        y: 1187.2212
         width: 160
         height: 30
     - id: 113
@@ -25437,8 +25450,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 3710.645
-        y: 1161.2428
+        x: 4050.645
+        y: 1193.7428
         width: 160
         height: 30
     - id: 114
@@ -25480,14 +25493,14 @@ MonoBehaviour:
       conditionPriority: 2
       outgoingLinks: []
       conditionsString: 
-      userScript: 
+      userScript: SpeechEvent("LeaveIsland"); ActivateQuestEntry("Stranded", 11)
       onExecute:
         m_PersistentCalls:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 3454.1235
-        y: 1222.1124
+        x: 3794.1235
+        y: 1252.7942
         width: 160
         height: 30
     - id: 115
@@ -25679,7 +25692,7 @@ MonoBehaviour:
         typeString: 
       - title: Dialogue Text
         value: Weren't you worried that this cruise would be a total loss? Let the
-          [Variable=PlayerInformal] offer a show of good faith.
+          [var=PlayerInformal] offer a show of good faith.
         type: 0
         typeString: 
       - title: Sequence
@@ -26428,8 +26441,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: The [Variable=PlayerInformal] brought us the map we need to get out
-          of here. We can let a few pieces of silver be forgiven. Hop aboard.
+        value: The [var=PlayerInformal] brought us the map we need to get out of
+          here. We can let a few pieces of silver be forgiven. Hop aboard.
         type: 0
         typeString: 
       - title: Sequence
@@ -26534,7 +26547,7 @@ MonoBehaviour:
         typeString: 
       - title: Dialogue Text
         value: Weren't you worried that this cruise would be a total loss? Let the
-          [Variable=PlayerInformal] offer a show of good faith.
+          [var=PlayerInformal] offer a show of good faith.
         type: 0
         typeString: 
       - title: Sequence
@@ -26925,7 +26938,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1537.1913
+        x: 1539.0095
         y: 4112.333
         width: 160
         height: 30
@@ -27045,9 +27058,241 @@ MonoBehaviour:
         y: 475.86603
         width: 160
         height: 30
+    - id: 142
+      fields:
+      - title: Title
+        value: 
+        type: 0
+        typeString: 
+      - title: Description
+        value: 
+        type: 0
+        typeString: 
+      - title: Actor
+        value: 7
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Conversant
+        value: 1
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Menu Text
+        value: 
+        type: 0
+        typeString: 
+      - title: Dialogue Text
+        value: That'd be me.
+        type: 0
+        typeString: 
+      - title: Sequence
+        value: 
+        type: 0
+        typeString: 
+      conversationID: 11
+      isRoot: 0
+      isGroup: 0
+      nodeColor: 
+      delaySimStatus: 0
+      falseConditionAction: Block
+      conditionPriority: 2
+      outgoingLinks:
+      - originConversationID: 11
+        originDialogueID: 142
+        destinationConversationID: 11
+        destinationDialogueID: 144
+        isConnector: 0
+        priority: 2
+      - originConversationID: 11
+        originDialogueID: 142
+        destinationConversationID: 11
+        destinationDialogueID: 143
+        isConnector: 0
+        priority: 2
+      conditionsString: 
+      userScript: 
+      onExecute:
+        m_PersistentCalls:
+          m_Calls: []
+      canvasRect:
+        serializedVersion: 2
+        x: 2415.7136
+        y: 1700.6698
+        width: 160
+        height: 30
+    - id: 143
+      fields:
+      - title: Title
+        value: 
+        type: 0
+        typeString: 
+      - title: Description
+        value: 
+        type: 0
+        typeString: 
+      - title: Actor
+        value: 1
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Conversant
+        value: 7
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Menu Text
+        value: 
+        type: 0
+        typeString: 
+      - title: Dialogue Text
+        value: Why do you get to call the shots and not her?
+        type: 0
+        typeString: 
+      - title: Sequence
+        value: 
+        type: 0
+        typeString: 
+      conversationID: 11
+      isRoot: 0
+      isGroup: 0
+      nodeColor: 
+      delaySimStatus: 0
+      falseConditionAction: Block
+      conditionPriority: 2
+      outgoingLinks:
+      - originConversationID: 11
+        originDialogueID: 143
+        destinationConversationID: 11
+        destinationDialogueID: 79
+        isConnector: 0
+        priority: 2
+      conditionsString: 
+      userScript: 
+      onExecute:
+        m_PersistentCalls:
+          m_Calls: []
+      canvasRect:
+        serializedVersion: 2
+        x: 2354.4893
+        y: 1750.6698
+        width: 160
+        height: 30
+    - id: 144
+      fields:
+      - title: Title
+        value: 
+        type: 0
+        typeString: 
+      - title: Description
+        value: 
+        type: 0
+        typeString: 
+      - title: Actor
+        value: 1
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Conversant
+        value: 7
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Menu Text
+        value: 
+        type: 0
+        typeString: 
+      - title: Dialogue Text
+        value: Good to know.
+        type: 0
+        typeString: 
+      - title: Sequence
+        value: 
+        type: 0
+        typeString: 
+      conversationID: 11
+      isRoot: 0
+      isGroup: 0
+      nodeColor: 
+      delaySimStatus: 0
+      falseConditionAction: Block
+      conditionPriority: 2
+      outgoingLinks:
+      - originConversationID: 11
+        originDialogueID: 144
+        destinationConversationID: 11
+        destinationDialogueID: 145
+        isConnector: 0
+        priority: 2
+      conditionsString: 
+      userScript: 
+      onExecute:
+        m_PersistentCalls:
+          m_Calls: []
+      canvasRect:
+        serializedVersion: 2
+        x: 2544.285
+        y: 1752.7106
+        width: 160
+        height: 30
+    - id: 145
+      fields:
+      - title: Title
+        value: 
+        type: 0
+        typeString: 
+      - title: Description
+        value: 
+        type: 0
+        typeString: 
+      - title: Actor
+        value: 7
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Conversant
+        value: 1
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Menu Text
+        value: 
+        type: 0
+        typeString: 
+      - title: Dialogue Text
+        value: And ye best remember who's in charge
+        type: 0
+        typeString: 
+      - title: Sequence
+        value: 
+        type: 0
+        typeString: 
+      conversationID: 11
+      isRoot: 0
+      isGroup: 0
+      nodeColor: 
+      delaySimStatus: 0
+      falseConditionAction: Block
+      conditionPriority: 2
+      outgoingLinks:
+      - originConversationID: 11
+        originDialogueID: 145
+        destinationConversationID: 11
+        destinationDialogueID: 15
+        isConnector: 0
+        priority: 2
+      - originConversationID: 11
+        originDialogueID: 145
+        destinationConversationID: 11
+        destinationDialogueID: 89
+        isConnector: 0
+        priority: 2
+      conditionsString: 
+      userScript: 
+      onExecute:
+        m_PersistentCalls:
+          m_Calls: []
+      canvasRect:
+        serializedVersion: 2
+        x: 2544.285
+        y: 2033.3225
+        width: 160
+        height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 981.57837, y: 2101.6448}
-    canvasZoom: 0.46000046
+    canvasScrollPosition: {x: 1863.8159, y: 270.38773}
+    canvasZoom: 0.48999998
   - id: 12
     fields:
     - title: Title
@@ -27372,7 +27617,7 @@ MonoBehaviour:
         destinationDialogueID: 14
         isConnector: 0
         priority: 2
-      conditionsString: Variable["SwirlingIsle.PirateCamp.CaskContents"] == "Empty"
+      conditionsString: Variable["SwirlingIsle.PirateCamp.CaskContents"] == "Rum"
       userScript: 
       onExecute:
         m_PersistentCalls:
@@ -27427,7 +27672,7 @@ MonoBehaviour:
         destinationDialogueID: 4
         isConnector: 0
         priority: 2
-      conditionsString: ItemCheck("taintedWater") == true and SkillCheck("stealth")
+      conditionsString: ItemCheck("taintedWater", 1) == true and SkillCheck("stealth")
         >= 4
       userScript: 
       onExecute:
@@ -27435,8 +27680,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1215.5773
-        y: 619.5881
+        x: 1666.3234
+        y: 710.6328
         width: 160
         height: 30
     - id: 4
@@ -27544,7 +27789,19 @@ MonoBehaviour:
         destinationDialogueID: 6
         isConnector: 0
         priority: 2
-      conditionsString: ItemCheck("taintedWater") == true and SkillCheck("stealth")
+      - originConversationID: 13
+        originDialogueID: 5
+        destinationConversationID: 13
+        destinationDialogueID: 24
+        isConnector: 0
+        priority: 2
+      - originConversationID: 13
+        originDialogueID: 5
+        destinationConversationID: 13
+        destinationDialogueID: 30
+        isConnector: 0
+        priority: 2
+      conditionsString: ItemCheck("taintedWater", 1) == true and SkillCheck("stealth")
         < 4
       userScript: 
       onExecute:
@@ -27552,8 +27809,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1437.9302
-        y: 619.588
+        x: 1105.0945
+        y: 608.3291
         width: 160
         height: 30
     - id: 6
@@ -27601,15 +27858,16 @@ MonoBehaviour:
         destinationDialogueID: 7
         isConnector: 0
         priority: 2
-      conditionsString: 
-      userScript: 
+      conditionsString: Variable["SwirlingIsle.PirateCamp.PiratesAvailable"] == true 
+        and Variable["SwirlingIsle.PirateCamp.Mutiny"] == false
+      userScript: SpeechEvent("Unsneak")
       onExecute:
         m_PersistentCalls:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1457.93
-        y: 688.41156
+        x: 1096.9918
+        y: 689.52026
         width: 160
         height: 30
     - id: 7
@@ -27635,7 +27893,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: What are you doing over there, Variable["PlayerInformal"]?
+        value: What are you doing over there, [var=PlayerInformal]?
         type: 0
         typeString: 
       - title: Sequence
@@ -27669,8 +27927,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1477.93
-        y: 760.7646
+        x: 1093.471
+        y: 757.8832
         width: 160
         height: 30
     - id: 8
@@ -27725,8 +27983,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1399.2356
-        y: 835.2553
+        x: 1021.62366
+        y: 827.79266
         width: 160
         height: 30
     - id: 9
@@ -27780,8 +28038,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1597.4424
-        y: 835.1548
+        x: 1219.8301
+        y: 827.69214
         width: 160
         height: 30
     - id: 10
@@ -27836,8 +28094,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1399.2356
-        y: 896.2309
+        x: 1021.62366
+        y: 888.76825
         width: 160
         height: 30
     - id: 11
@@ -27885,7 +28143,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1615.4559
+        x: 1617.18
         y: 361.9555
         width: 160
         height: 30
@@ -27927,7 +28185,7 @@ MonoBehaviour:
       falseConditionAction: Block
       conditionPriority: 2
       outgoingLinks: []
-      conditionsString: 
+      conditionsString: Variable["SwirlingIsle.PirateCamp.PiratesAvailable"] == true
       userScript: SpeechEvent("PoisonPirates"); Variable["SwirlingIsle.PirateCamp.CaskContents"]
         = "Empty"; Variable["SwirlingIsle.PirateCamp.PiratesAvailable"] = false
       onExecute:
@@ -27935,8 +28193,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1077.3131
-        y: 1384.0347
+        x: 1035.8845
+        y: 1494.0347
         width: 160
         height: 30
     - id: 13
@@ -27984,8 +28242,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1608.418
-        y: 891.2523
+        x: 1230.8057
+        y: 887.238
         width: 160
         height: 30
     - id: 14
@@ -28205,8 +28463,20 @@ MonoBehaviour:
         destinationDialogueID: 12
         isConnector: 0
         priority: 2
+      - originConversationID: 13
+        originDialogueID: 17
+        destinationConversationID: 13
+        destinationDialogueID: 23
+        isConnector: 0
+        priority: 2
+      - originConversationID: 13
+        originDialogueID: 17
+        destinationConversationID: 13
+        destinationDialogueID: 31
+        isConnector: 0
+        priority: 2
       conditionsString: Variable["SwirlingIsle.PirateCamp.CaskContents"] == "Rum"
-      userScript: RemoveItem("taintedWater"); AddItem("bottle")
+      userScript: RemoveItem("taintedWater", 1); AddItem("bottle")
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -28268,7 +28538,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: Variable["SwirlingIsle.PirateCamp.CaskContents"] == "Empty"
-      userScript: RemoveItem("taintedWater"); AddItem("bottle")
+      userScript: RemoveItem("taintedWater", 1); AddItem("bottle")
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -28322,7 +28592,7 @@ MonoBehaviour:
         destinationDialogueID: 21
         isConnector: 0
         priority: 2
-      conditionsString: ItemCheck("rum") == true
+      conditionsString: ItemCheck("rum", 1) == true
       userScript: 
       onExecute:
         m_PersistentCalls:
@@ -28426,6 +28696,18 @@ MonoBehaviour:
         destinationDialogueID: 12
         isConnector: 0
         priority: 2
+      - originConversationID: 13
+        originDialogueID: 21
+        destinationConversationID: 13
+        destinationDialogueID: 23
+        isConnector: 0
+        priority: 2
+      - originConversationID: 13
+        originDialogueID: 21
+        destinationConversationID: 13
+        destinationDialogueID: 31
+        isConnector: 0
+        priority: 2
       conditionsString: 
       userScript: 
       onExecute:
@@ -28499,9 +28781,490 @@ MonoBehaviour:
         y: 871.9342
         width: 160
         height: 30
+    - id: 23
+      fields:
+      - title: Title
+        value: 
+        type: 0
+        typeString: 
+      - title: Description
+        value: 
+        type: 0
+        typeString: 
+      - title: Actor
+        value: 1
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Conversant
+        value: 1
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Menu Text
+        value: <i>Empty the tainted rum</i>
+        type: 0
+        typeString: 
+      - title: Dialogue Text
+        value: 
+        type: 0
+        typeString: 
+      - title: Sequence
+        value: 
+        type: 0
+        typeString: 
+      conversationID: 13
+      isRoot: 0
+      isGroup: 0
+      nodeColor: 
+      delaySimStatus: 0
+      falseConditionAction: Block
+      conditionPriority: 2
+      outgoingLinks: []
+      conditionsString: 
+      userScript: Variable["SwirlingIsle.PirateCamp.CaskContents"] = "Empty"
+      onExecute:
+        m_PersistentCalls:
+          m_Calls: []
+      canvasRect:
+        serializedVersion: 2
+        x: 825.59564
+        y: 1489.8372
+        width: 160
+        height: 30
+    - id: 24
+      fields:
+      - title: Title
+        value: 
+        type: 0
+        typeString: 
+      - title: Description
+        value: 
+        type: 0
+        typeString: 
+      - title: Actor
+        value: 3
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Conversant
+        value: 1
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Menu Text
+        value: 
+        type: 0
+        typeString: 
+      - title: Dialogue Text
+        value: At the sound of the cork popping out of the cask, the captain looks
+          over and sees you tampering with the rum.
+        type: 0
+        typeString: 
+      - title: Sequence
+        value: 
+        type: 0
+        typeString: 
+      conversationID: 13
+      isRoot: 0
+      isGroup: 0
+      nodeColor: 
+      delaySimStatus: 0
+      falseConditionAction: Block
+      conditionPriority: 2
+      outgoingLinks:
+      - originConversationID: 13
+        originDialogueID: 24
+        destinationConversationID: 13
+        destinationDialogueID: 25
+        isConnector: 0
+        priority: 2
+      conditionsString: Variable["SwirlingIsle.PirateCamp.PiratesAvailable"] == true 
+        and Variable["SwirlingIsle.PirateCamp.Mutiny"] == true
+      userScript: SpeechEvent("Unsneak")
+      onExecute:
+        m_PersistentCalls:
+          m_Calls: []
+      canvasRect:
+        serializedVersion: 2
+        x: 684.18854
+        y: 695.22064
+        width: 160
+        height: 30
+    - id: 25
+      fields:
+      - title: Title
+        value: 
+        type: 0
+        typeString: 
+      - title: Description
+        value: 
+        type: 0
+        typeString: 
+      - title: Actor
+        value: 6
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Conversant
+        value: 3
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Menu Text
+        value: 
+        type: 0
+        typeString: 
+      - title: Dialogue Text
+        value: What are you doing over there, [var=PlayerInformal]?
+        type: 0
+        typeString: 
+      - title: Sequence
+        value: 
+        type: 0
+        typeString: 
+      conversationID: 13
+      isRoot: 0
+      isGroup: 0
+      nodeColor: 
+      delaySimStatus: 0
+      falseConditionAction: Block
+      conditionPriority: 2
+      outgoingLinks:
+      - originConversationID: 13
+        originDialogueID: 25
+        destinationConversationID: 13
+        destinationDialogueID: 26
+        isConnector: 0
+        priority: 2
+      - originConversationID: 13
+        originDialogueID: 25
+        destinationConversationID: 13
+        destinationDialogueID: 27
+        isConnector: 0
+        priority: 2
+      conditionsString: 
+      userScript: 
+      onExecute:
+        m_PersistentCalls:
+          m_Calls: []
+      canvasRect:
+        serializedVersion: 2
+        x: 680.66766
+        y: 763.58356
+        width: 160
+        height: 30
+    - id: 26
+      fields:
+      - title: Title
+        value: 
+        type: 0
+        typeString: 
+      - title: Description
+        value: 
+        type: 0
+        typeString: 
+      - title: Actor
+        value: 1
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Conversant
+        value: 7
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Menu Text
+        value: 
+        type: 0
+        typeString: 
+      - title: Dialogue Text
+        value: '[Guile] Just looking for a bit of liquid courage before heading back
+          into the jungle.'
+        type: 0
+        typeString: 
+      - title: Sequence
+        value: 
+        type: 0
+        typeString: 
+      conversationID: 13
+      isRoot: 0
+      isGroup: 0
+      nodeColor: 
+      delaySimStatus: 0
+      falseConditionAction: Block
+      conditionPriority: 2
+      outgoingLinks:
+      - originConversationID: 13
+        originDialogueID: 26
+        destinationConversationID: 13
+        destinationDialogueID: 28
+        isConnector: 0
+        priority: 2
+      conditionsString: SkillCheck("guile") >= 5
+      userScript: 
+      onExecute:
+        m_PersistentCalls:
+          m_Calls: []
+      canvasRect:
+        serializedVersion: 2
+        x: 608.8204
+        y: 833.4931
+        width: 160
+        height: 30
+    - id: 27
+      fields:
+      - title: Title
+        value: 
+        type: 0
+        typeString: 
+      - title: Description
+        value: 
+        type: 0
+        typeString: 
+      - title: Actor
+        value: 1
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Conversant
+        value: 7
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Menu Text
+        value: 
+        type: 0
+        typeString: 
+      - title: Dialogue Text
+        value: <color=red>[Guile]</color> I'm inspecting the rum.
+        type: 0
+        typeString: 
+      - title: Sequence
+        value: 
+        type: 0
+        typeString: 
+      conversationID: 13
+      isRoot: 0
+      isGroup: 0
+      nodeColor: 
+      delaySimStatus: 0
+      falseConditionAction: Block
+      conditionPriority: 2
+      outgoingLinks:
+      - originConversationID: 13
+        originDialogueID: 27
+        destinationConversationID: 13
+        destinationDialogueID: 29
+        isConnector: 0
+        priority: 2
+      conditionsString: 
+      userScript: 
+      onExecute:
+        m_PersistentCalls:
+          m_Calls: []
+      canvasRect:
+        serializedVersion: 2
+        x: 807.0268
+        y: 833.3925
+        width: 160
+        height: 30
+    - id: 28
+      fields:
+      - title: Title
+        value: 
+        type: 0
+        typeString: 
+      - title: Description
+        value: 
+        type: 0
+        typeString: 
+      - title: Actor
+        value: 6
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Conversant
+        value: 1
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Menu Text
+        value: 
+        type: 0
+        typeString: 
+      - title: Dialogue Text
+        value: Whatever.
+        type: 0
+        typeString: 
+      - title: Sequence
+        value: 
+        type: 0
+        typeString: 
+      conversationID: 13
+      isRoot: 0
+      isGroup: 0
+      nodeColor: 
+      delaySimStatus: 0
+      falseConditionAction: Block
+      conditionPriority: 2
+      outgoingLinks: []
+      conditionsString: 
+      userScript: 
+      onExecute:
+        m_PersistentCalls:
+          m_Calls: []
+      canvasRect:
+        serializedVersion: 2
+        x: 608.8204
+        y: 894.4687
+        width: 160
+        height: 30
+    - id: 29
+      fields:
+      - title: Title
+        value: 
+        type: 0
+        typeString: 
+      - title: Description
+        value: 
+        type: 0
+        typeString: 
+      - title: Actor
+        value: 6
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Conversant
+        value: 1
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Menu Text
+        value: 
+        type: 0
+        typeString: 
+      - title: Dialogue Text
+        value: Just because I'm helping you out doesn't mean you can help yourself
+          to my rum.
+        type: 0
+        typeString: 
+      - title: Sequence
+        value: 
+        type: 0
+        typeString: 
+      conversationID: 13
+      isRoot: 0
+      isGroup: 0
+      nodeColor: 
+      delaySimStatus: 0
+      falseConditionAction: Block
+      conditionPriority: 2
+      outgoingLinks: []
+      conditionsString: 
+      userScript: 
+      onExecute:
+        m_PersistentCalls:
+          m_Calls: []
+      canvasRect:
+        serializedVersion: 2
+        x: 818.0024
+        y: 892.9384
+        width: 160
+        height: 30
+    - id: 30
+      fields:
+      - title: Title
+        value: 
+        type: 0
+        typeString: 
+      - title: Description
+        value: 
+        type: 0
+        typeString: 
+      - title: Actor
+        value: 3
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Conversant
+        value: 1
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Menu Text
+        value: 
+        type: 0
+        typeString: 
+      - title: Dialogue Text
+        value: 
+        type: 0
+        typeString: 
+      - title: Sequence
+        value: 
+        type: 0
+        typeString: 
+      conversationID: 13
+      isRoot: 0
+      isGroup: 1
+      nodeColor: 
+      delaySimStatus: 0
+      falseConditionAction: Block
+      conditionPriority: 2
+      outgoingLinks:
+      - originConversationID: 13
+        originDialogueID: 30
+        destinationConversationID: 13
+        destinationDialogueID: 4
+        isConnector: 0
+        priority: 2
+      conditionsString: Variable["SwirlingIsle.PirateCamp.PiratesAvailable"] == false
+      userScript: 
+      onExecute:
+        m_PersistentCalls:
+          m_Calls: []
+      canvasRect:
+        serializedVersion: 2
+        x: 1423.0049
+        y: 737.43353
+        width: 160
+        height: 30
+    - id: 31
+      fields:
+      - title: Title
+        value: 
+        type: 0
+        typeString: 
+      - title: Description
+        value: 
+        type: 0
+        typeString: 
+      - title: Actor
+        value: 1
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Conversant
+        value: 3
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Menu Text
+        value: <i>Leave</i>
+        type: 0
+        typeString: 
+      - title: Dialogue Text
+        value: 
+        type: 0
+        typeString: 
+      - title: Sequence
+        value: 
+        type: 0
+        typeString: 
+      conversationID: 13
+      isRoot: 0
+      isGroup: 0
+      nodeColor: 
+      delaySimStatus: 0
+      falseConditionAction: Block
+      conditionPriority: 2
+      outgoingLinks: []
+      conditionsString: Variable["SwirlingIsle.PirateCamp.PiratesAvailable"] == false
+      userScript: Variable["SwirlingIsle.PirateCamp.CaskContents"] = "Poison"
+      onExecute:
+        m_PersistentCalls:
+          m_Calls: []
+      canvasRect:
+        serializedVersion: 2
+        x: 1232.3792
+        y: 1493.1388
+        width: 160
+        height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 529.4623, y: 82.38141}
-    canvasZoom: 0.52000046
+    canvasScrollPosition: {x: 574.0086, y: 996.71344}
+    canvasZoom: 0.6700003
   - id: 14
     fields:
     - title: Title
@@ -28726,8 +29489,9 @@ MonoBehaviour:
       - title: Dialogue Text
         value: You emerge from the forest and see a small camp on the banks of the
           river flowing from the trees behind you. Two figures sit around a fire
-          drinking from amber brown bottles. Behind them is a rowboat and further
-          off in the distance sits a sloop safely anchored in the bay.
+          drinking from amber brown bottles that litter the sand. Behind them is
+          a rowboat and further off in the distance sits a sloop safely anchored
+          in the bay.
         type: 0
         typeString: 
       - title: Sequence
@@ -30489,6 +31253,12 @@ MonoBehaviour:
       - originConversationID: 17
         originDialogueID: 13
         destinationConversationID: 17
+        destinationDialogueID: 37
+        isConnector: 0
+        priority: 2
+      - originConversationID: 17
+        originDialogueID: 13
+        destinationConversationID: 17
         destinationDialogueID: 15
         isConnector: 0
         priority: 2
@@ -30499,7 +31269,7 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1195.7343
+        x: 1199.5804
         y: 1179.3342
         width: 160
         height: 30
@@ -30617,8 +31387,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1309.6875
-        y: 1295.2135
+        x: 1692.3794
+        y: 1306.752
         width: 160
         height: 30
     - id: 16
@@ -31814,8 +32584,63 @@ MonoBehaviour:
         y: 1754.9852
         width: 160
         height: 30
+    - id: 37
+      fields:
+      - title: Title
+        value: 
+        type: 0
+        typeString: 
+      - title: Description
+        value: 
+        type: 0
+        typeString: 
+      - title: Actor
+        value: 3
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Conversant
+        value: 1
+        type: 5
+        typeString: CustomFieldType_Actor
+      - title: Menu Text
+        value: 
+        type: 0
+        typeString: 
+      - title: Dialogue Text
+        value: 
+        type: 0
+        typeString: 
+      - title: Sequence
+        value: Continue()
+        type: 0
+        typeString: 
+      conversationID: 17
+      isRoot: 0
+      isGroup: 0
+      nodeColor: 
+      delaySimStatus: 0
+      falseConditionAction: Block
+      conditionPriority: 2
+      outgoingLinks:
+      - originConversationID: 17
+        originDialogueID: 37
+        destinationConversationID: 17
+        destinationDialogueID: 15
+        isConnector: 0
+        priority: 2
+      conditionsString: Variable["SwirlingIsle.Camp.Arrived"] == false
+      userScript: ActivateQuestEntry("Stranded", 14)
+      onExecute:
+        m_PersistentCalls:
+          m_Calls: []
+      canvasRect:
+        serializedVersion: 2
+        x: 1338.0419
+        y: 1298.565
+        width: 160
+        height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 266.56128, y: 795.3523}
+    canvasScrollPosition: {x: 453.09958, y: 901.12177}
     canvasZoom: 0.5200006
   - id: 18
     fields:
@@ -32005,8 +32830,8 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Dialogue Text
-        value: '[Variable=PlayerFirstName], I''d be careful if we go in there. How
-          nimble are you? Maybe we could sneak by.'
+        value: '[var=PlayerFirstName], I''d be careful if we go in there. How nimble
+          are you? Maybe we could sneak by.'
         type: 0
         typeString: 
       - title: Sequence
@@ -33067,8 +33892,8 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: Variable["SwirlingIsle.Temple.AccessTeleporter"] == false
-        and Variable["SwirlingIsle.Temple.Idol"] == false and ItemCheck("teleportNail")
-        == false
+        and Variable["SwirlingIsle.Temple.Idol"] == false and ItemCheck("teleportNail",
+        1) == false
       userScript: 
       onExecute:
         m_PersistentCalls:
@@ -33288,7 +34113,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 
-      userScript: Variable["SwirlingIsle.Temple.AccessTeleporter"] == true; Teleport(6.0)
+      userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -33339,7 +34164,7 @@ MonoBehaviour:
       conditionPriority: 2
       outgoingLinks: []
       conditionsString: 
-      userScript: 
+      userScript: Variable["SwirlingIsle.Temple.AccessTeleporter"] == true; Teleport(6.0)
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -33562,7 +34387,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 
-      userScript: Variable["SwirlingIsle.Temple.AccessTeleporter"] == true; Teleport(6.0)
+      userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -33746,8 +34571,8 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: Variable["SwirlingIsle.Temple.AccessTeleporter"] == false
-        and Variable["SwirlingIsle.Temple.Idol"] == false and ItemCheck("teleportNail")
-        == true
+        and Variable["SwirlingIsle.Temple.Idol"] == false and ItemCheck("teleportNail",
+        1) == true
       userScript: 
       onExecute:
         m_PersistentCalls:
@@ -33859,14 +34684,14 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 
-      userScript: Variable["SwirlingIsle.Temple.AccessTeleporter"] == true; Teleport(6.0)
+      userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
         x: 1324.1377
-        y: 754.72406
+        y: 752.9999
         width: 160
         height: 30
     entryGroups: []
@@ -34049,7 +34874,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 'Variable["SwirlingIsle.Temple.AccessTeleporter"] == false
-        && Variable["SwirlingIsle.Temple.Idol"] == false '
+        and Variable["SwirlingIsle.Temple.Idol"] == false '
       userScript: 
       onExecute:
         m_PersistentCalls:
@@ -34269,7 +35094,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 
-      userScript: Variable["SwirlingIsle.Temple.AccessTeleporter"] == true; Teleport(6.0)
+      userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -34320,7 +35145,7 @@ MonoBehaviour:
       conditionPriority: 2
       outgoingLinks: []
       conditionsString: 
-      userScript: 
+      userScript: Variable["SwirlingIsle.Temple.AccessTeleporter"] == true; Teleport(4.0)
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -34382,7 +35207,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 'Variable["SwirlingIsle.Temple.AccessTeleporter"] == false
-        && Variable["SwirlingIsle.Temple.Idol"] == true '
+        and Variable["SwirlingIsle.Temple.Idol"] == true '
       userScript: 
       onExecute:
         m_PersistentCalls:
@@ -34543,7 +35368,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 
-      userScript: Variable["SwirlingIsle.Temple.AccessTeleporter"] == true; Teleport(6.0)
+      userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -34727,8 +35552,8 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: Variable["SwirlingIsle.Temple.AccessTeleporter"] == false
-        && Variable["SwirlingIsle.Temple.Idol"] == false && ItemCheck("teleportNail")
-        == true
+        and Variable["SwirlingIsle.Temple.Idol"] == false and ItemCheck("teleportNail",
+        1) == true
       userScript: 
       onExecute:
         m_PersistentCalls:
@@ -34840,7 +35665,7 @@ MonoBehaviour:
         isConnector: 0
         priority: 2
       conditionsString: 
-      userScript: Variable["SwirlingIsle.Temple.AccessTeleporter"] == true; Teleport(4.0)
+      userScript: 
       onExecute:
         m_PersistentCalls:
           m_Calls: []
@@ -34851,7 +35676,7 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 0, y: 0}
+    canvasScrollPosition: {x: 210.89246, y: 41.43479}
     canvasZoom: 0.46000046
   - id: 22
     fields:

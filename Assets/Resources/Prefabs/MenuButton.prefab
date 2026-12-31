@@ -67,8 +67,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Menu button
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 1bc57899fbc502844aa666d85958ad56, type: 2}
+  m_sharedMaterial: {fileID: 2979575941332459030, guid: 1bc57899fbc502844aa666d85958ad56, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -92,8 +92,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20
-  m_fontSizeBase: 20
+  m_fontSize: 32
+  m_fontSizeBase: 32
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -103,6 +103,7 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -149,6 +150,7 @@ GameObject:
   - component: {fileID: 4635172408900197876}
   - component: {fileID: 3248156151650491927}
   - component: {fileID: 1565783855243250118}
+  - component: {fileID: 8880392130789951104}
   m_Layer: 5
   m_Name: MenuButton
   m_TagString: Untagged
@@ -197,7 +199,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -270,4 +272,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2229353a55592794988e620e4949830d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  buttonText: {fileID: 5559815576769091024}
+--- !u!114 &8880392130789951104
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8812967107137880690}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c38262efced8b01408034df65f6f1515, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHighlight
   buttonText: {fileID: 5559815576769091024}

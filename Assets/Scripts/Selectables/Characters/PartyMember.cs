@@ -10,6 +10,7 @@ public class PartyMember : Character
     public SelectionData setPlayer;
     public SelectionData stay;
     public SelectionData follow;
+    public SelectionData freeTrade;
 
     private bool stayPut;
 
@@ -30,6 +31,12 @@ public class PartyMember : Character
             actionName = "Follow",
             immediateAction = Follow
         };
+        freeTrade = new SelectionData(this)
+        {
+            actionName = "Trade",
+            setSelect = true,
+            interaction = new Open()
+        };
         base.Awake();
     }
 
@@ -48,7 +55,7 @@ public class PartyMember : Character
         base.SetStates();
 
         var activeActs = new List<SelectionData>() { inspectSelection };
-        var acts = new List<SelectionData>() { setPlayer, talk, CanFollow() ? stay : follow, inspectSelection };
+        var acts = new List<SelectionData>() { setPlayer, freeTrade, talk, CanFollow() ? stay : follow, inspectSelection };
         var combatActs = new List<SelectionData>() { inspectSelection };
 
         ActiveState = new ActiveState(this, StateMachine, activeActs);

@@ -33,6 +33,6 @@ public class Sword : WeaponItem
         var tagLine = "";
         if(tags.Count > 0) tagLine = "\nTags: " + string.Join(", ", tags);
 
-        return description + "\nDamage: " + damageDie + "D" + (modifier != 0 ? "+" + modifier : "") + "\nAP: " + swingAp + tagLine;
+        return description + "\nDamage: " + damageDie + "D" + (modifier > 0 ? "+" + modifier : modifier < 0 ? modifier : "") + "\nAP: " + swingAp + tagLine;
     }
 }

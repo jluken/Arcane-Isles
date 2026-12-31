@@ -67,11 +67,18 @@ public class AttackAction : InteractionAction
             DialogueInterface.Instance.LogLine(actor.charStats.charName + " critically hits " + victim.charStats.charName + " for " + damage);
         }
         else if (hitCalc >= 0) {
-            victim.takeDamage(damage);
-            if(damage <= victim.ArmorVal()) DialogueInterface.Instance.LogLine(actor.charStats.charName + " is unable to break through " + victim.charStats.charName + "'s armor.");
-            else DialogueInterface.Instance.LogLine(actor.charStats.charName + " hits " + victim.charStats.charName + " for " + damage);
+            var total = victim.takeDamage(damage);
+            if(total <= 0) DialogueInterface.Instance.LogLine(actor.charStats.charName + " is unable to break through " + victim.charStats.charName + "'s armor.");
+            else DialogueInterface.Instance.LogLine(actor.charStats.charName + " hits " + victim.charStats.charName + " for " + total);
         }
-        else DialogueInterface.Instance.LogLine(actor.charStats.charName + " misses.");  // TODO: maybe "graze" for half damage?
+        else {
+            damage = damage / 2;
+            var total = victim.takeDamage(damage);
+            if(damage <= 0) DialogueInterface.Instance.LogLine(actor.charStats.charName + " grazes " + victim.charStats.charName + " for no damage.");
+            else if (total <= 0) DialogueInterface.Instance.LogLine(actor.charStats.charName + " is unable to break through " + victim.charStats.charName + "'s armor.");
+            else DialogueInterface.Instance.LogLine(actor.charStats.charName + " grazes " + victim.charStats.charName + " for " + total);
+        }
+        //else DialogueInterface.Instance.LogLine(actor.charStats.charName + " misses."); // TODO: maybe "graze" for half damage?
         CombatManager.Instance.FinishAction();
         
         yield break;

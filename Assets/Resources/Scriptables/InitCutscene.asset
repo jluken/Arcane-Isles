@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: InitCutscene
   m_EditorClassIdentifier: Assembly-CSharp::SlideshowImages
   slides:
-  - {fileID: 21300000, guid: 52c2174cab49166439168c59c5a66b53, type: 3}
-  - {fileID: 21300000, guid: 1712bd82395cac74c91655ebc559885e, type: 3}
-  - {fileID: 21300000, guid: 3c1114acbd88f604a96902462a376df6, type: 3}
+  - {fileID: 21300000, guid: fbb677b18a82b884a9941b77b1d8a0c4, type: 3}
+  - {fileID: 21300000, guid: f8360727464e30842b771b5574eecb74, type: 3}
+  - {fileID: 21300000, guid: 5ffc6b49a4d8d06428047cab2d9d1aa1, type: 3}

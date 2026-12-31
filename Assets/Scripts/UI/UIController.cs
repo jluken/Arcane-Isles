@@ -192,6 +192,7 @@ public class UIController : MonoBehaviour
             if (!currOpen)
             {
                 defaultUI.DeactivateMenu();
+                CloseOverlays();
                 PlaySound(paperOpen);
                 screenKeyCodes[key].ActivateMenu();
             }
@@ -242,6 +243,7 @@ public class UIController : MonoBehaviour
         DeactivateAllMenus();
         slideScreen.SetSlides(images);
         slideScreen.ActivateMenu();
+        //PlaySound(mainTheme);
     }
 
     public void ActivateDefaultScreen()
@@ -374,16 +376,30 @@ public class UIController : MonoBehaviour
 
     // UI Sounds
     private AudioSource audioSource;
+    public AudioSource audioMusicSource;
 
     public AudioClip paperOpen;  // TODO: put these in a single place
     public AudioClip chestOpen;
     public AudioClip scribble;
+
+    public AudioClip mainTheme;
 
     public void PlaySound(AudioClip clip, float vol = 0.5f)
     {
         audioSource.clip = clip;
         audioSource.volume = vol;
         audioSource.Play();
+    }
+
+    public void PlayMusic(AudioClip clip, float vol = 0.5f)
+    {
+        audioMusicSource.clip = clip;
+        audioMusicSource.Play();
+    }
+
+    public void CutSound()
+    {
+        if(audioMusicSource != null) audioMusicSource.Stop();
     }
 
     public void ButtonClickSound() { PlaySound(scribble, 0.1f); }

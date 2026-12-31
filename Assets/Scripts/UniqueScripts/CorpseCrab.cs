@@ -11,6 +11,12 @@ public class CorpseCrab : MonoBehaviour
         EventHandler.Instance.deathEvent += MarkDead;
     }
 
+    public void OnDestroy()
+    {
+        DialogueInterface.Instance.dialogueEvent -= FightCrab;
+        EventHandler.Instance.deathEvent -= MarkDead;
+    }
+
     public void FightCrab(string eventTag)
     {
         if (eventTag != "corpseCrab") return;
@@ -22,6 +28,6 @@ public class CorpseCrab : MonoBehaviour
     {
         if (npc != GetComponent<Character>()) return;
 
-        DialogueLua.SetVariable("Beach_Corpse_Sword", true);
+        DialogueLua.SetVariable("Beach_Corpse_Crab", false);
     }
 }

@@ -1,4 +1,5 @@
 using NUnit.Framework;
+using PixelCrushers.DialogueSystem;
 using System.Collections;
 using System.Collections.Generic;
 using System.Drawing;
@@ -14,9 +15,15 @@ public class Teleport : PointAction
     {
     }
 
+    public override void SetActor(Character actor)
+    {
+        base.SetActor(actor);
+        TeleportRange();
+    }
+
     public float TeleportRange()
     {
-        range = actor.charStats.GetCurrStat(CharStats.StatVal.arcana);
+        range = 2 * actor.charStats.GetCurrStat(CharStats.StatVal.arcana);
         return range;
     }
 
@@ -37,6 +44,11 @@ public class Teleport : PointAction
         CombatManager.Instance.SpendActionPoints(actionCost);
         yield return new WaitForSeconds(0.5f);
         CombatManager.Instance.FinishAction();
+        if (!DialogueLua.GetVariable("SwirlingIsle.WitnessedSigil").asBool)  // TODO: more elegant way to do this (tie to isle/all sigils?)
+        {
+            DialogueInterface.Instance.StartPlayerCharConversation("SwirlingIsle.SigilReaction", actor, actor);
+            DialogueLua.SetVariable("SwirlingIsle.WitnessedSigil", true);
+        }
         yield break;
     }
 
