@@ -39204,7 +39204,7 @@ PrefabInstance:
       objectReference: {fileID: 125054453}
     - target: {fileID: 3875720371764870746, guid: 7dc3a51f4bf2f9a469e951651f79ad12, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: ActivateDefaultScreen
+      value: CloseOverlays
       objectReference: {fileID: 0}
     - target: {fileID: 5987694916844005797, guid: 7dc3a51f4bf2f9a469e951651f79ad12, type: 3}
       propertyPath: m_Name
