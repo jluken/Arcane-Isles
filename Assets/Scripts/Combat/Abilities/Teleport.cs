@@ -23,7 +23,7 @@ public class Teleport : PointAction
 
     public float TeleportRange()
     {
-        range = 2 * actor.charStats.GetCurrStat(CharStats.StatVal.arcana);
+        range = 3 * actor.charStats.GetCurrStat(CharStats.StatVal.arcana);
         return range;
     }
 
