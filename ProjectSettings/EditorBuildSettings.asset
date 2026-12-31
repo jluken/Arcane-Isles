@@ -4,6 +4,48 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/GameplayScene.unity
+    guid: 1e7c2e312a4ba644db46541c905398a8
+  - enabled: 1
+    path: Assets/Scenes/SceneLoader.unity
+    guid: 0f64debc70b75824f8fcfd70a105c601
+  - enabled: 1
+    path: Assets/Scenes/PartyScene.unity
+    guid: bf0e3a116708ed24b831240a67a5e168
+  - enabled: 1
+    path: Assets/Scenes/UIScene.unity
+    guid: 78c256cc9542e22458ec0b87c51e5b44
+  - enabled: 1
+    path: Assets/Scenes/BeachManager.unity
+    guid: 8387817530de5e942b635d2145e7d746
+  - enabled: 1
+    path: Assets/Scenes/Beach.unity
+    guid: 5676bd8a0931e274a80ce2974461fce2
+  - enabled: 1
+    path: Assets/Scenes/SurvivorCamp.unity
+    guid: b4b77d79e12dd4c4eac7b23c59a17afc
+  - enabled: 1
+    path: Assets/Scenes/SurvivorCampScene.unity
+    guid: cc48f82f705511b4287d2df0693018e5
+  - enabled: 1
+    path: Assets/Scenes/PirateCamp.unity
+    guid: 92513f37d4ebbc74794b7b3e08e8a3f3
+  - enabled: 1
+    path: Assets/Scenes/PirateCampScene.unity
+    guid: c65696efbf844b5499a17f018c9e9528
+  - enabled: 1
+    path: Assets/Scenes/Temple.unity
+    guid: cfc0060f532ffc64c8779fde34e2194a
+  - enabled: 1
+    path: Assets/Scenes/OuterTemple.unity
+    guid: bd797eabe6461eb419871ad90a059049
+  - enabled: 1
+    path: Assets/Scenes/InnerTemple.unity
+    guid: 28cab3a1b28402e4891418fca45e8246
+  - enabled: 1
+    path: Assets/Scenes/TestWorldManager.unity
+    guid: edcf38a6e7b58e6478524442f0563bff
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 32d7f36850e984149966efb86ce7cf99, type: 3}

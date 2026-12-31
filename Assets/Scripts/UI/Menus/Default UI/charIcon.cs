@@ -49,7 +49,6 @@ public class charIcon : MonoBehaviour
         iconChar = npcChar;
         partyIcon = isPartyIcon;
         var partyMemberStats = npcChar.charStats;
-        //Debug.Log("Current party icon member: " + npcChar);
         charPic.sprite = partyMemberStats.charImage;
         var maxHealth = partyMemberStats.GetCurrStat(CharStats.StatVal.maxHealth);
         var currHealth = partyMemberStats.GetCurrStat(CharStats.StatVal.health);
