@@ -57,6 +57,10 @@ MonoBehaviour:
       value: Player
       type: 0
       typeString: CustomFieldType_Text
+    - title: Guid
+      value: 731816d7-293d-4e20-b6f9-271fda9a39e0
+      type: 0
+      typeString: 
     portrait: {fileID: 0}
     spritePortrait: {fileID: 0}
     alternatePortraits: []
@@ -83,6 +87,10 @@ MonoBehaviour:
       value: NPC
       type: 0
       typeString: CustomFieldType_Text
+    - title: Guid
+      value: 655188a2-d94b-4c59-b4f7-f9361de41036
+      type: 0
+      typeString: 
     portrait: {fileID: 0}
     spritePortrait: {fileID: 0}
     alternatePortraits: []
@@ -109,6 +117,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: CustomFieldType_Text
+    - title: Guid
+      value: ee16f40e-d116-4584-aeb4-9047f0515720
+      type: 0
+      typeString: 
     portrait: {fileID: 0}
     spritePortrait: {fileID: 0}
     alternatePortraits: []
@@ -135,6 +147,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: CustomFieldType_Text
+    - title: Guid
+      value: 89fa49ea-a95f-427d-bd5b-1d8c6b985d0f
+      type: 0
+      typeString: 
     portrait: {fileID: 0}
     spritePortrait: {fileID: 0}
     alternatePortraits: []
@@ -157,6 +173,10 @@ MonoBehaviour:
       value: False
       type: 2
       typeString: CustomFieldType_Boolean
+    - title: Guid
+      value: 53734af3-b4bf-41cd-a8e0-d30480559f2f
+      type: 0
+      typeString: 
     portrait: {fileID: 2800000, guid: 408f6b594adaf7a4b9667dffe17394da, type: 3}
     spritePortrait: {fileID: 21300000, guid: 408f6b594adaf7a4b9667dffe17394da, type: 3}
     alternatePortraits: []
@@ -179,6 +199,10 @@ MonoBehaviour:
       value: False
       type: 2
       typeString: CustomFieldType_Boolean
+    - title: Guid
+      value: dac05c0a-7b68-4127-8ca9-2946567eb8cd
+      type: 0
+      typeString: 
     portrait: {fileID: 2800000, guid: 60237d57014d17d4d84786d4293727be, type: 3}
     spritePortrait: {fileID: 21300000, guid: 60237d57014d17d4d84786d4293727be, type: 3}
     alternatePortraits: []
@@ -201,6 +225,10 @@ MonoBehaviour:
       value: False
       type: 2
       typeString: CustomFieldType_Boolean
+    - title: Guid
+      value: e8404498-d18d-4069-8ad6-5d39e9c1536d
+      type: 0
+      typeString: 
     portrait: {fileID: 2800000, guid: b087cf4b3e090ad4089556f0e6eef053, type: 3}
     spritePortrait: {fileID: 21300000, guid: b087cf4b3e090ad4089556f0e6eef053, type: 3}
     alternatePortraits: []
@@ -308,6 +336,10 @@ MonoBehaviour:
       value: 0
       type: 1
       typeString: CustomFieldType_Number
+    - title: Guid
+      value: 4f1157db-35f3-40fe-b550-0e310b1132b6
+      type: 0
+      typeString: 
   - id: 2
     fields:
     - title: Name
@@ -588,6 +620,10 @@ MonoBehaviour:
       value: 0
       type: 1
       typeString: CustomFieldType_Number
+    - title: Guid
+      value: ee01fb67-6dcb-4405-8ede-19892f99860c
+      type: 0
+      typeString: 
   - id: 3
     fields:
     - title: Name
@@ -645,6 +681,10 @@ MonoBehaviour:
       value: 0
       type: 1
       typeString: CustomFieldType_Number
+    - title: Guid
+      value: f5082b8f-aa3f-458a-93a7-cbaadc488a7e
+      type: 0
+      typeString: 
   locations: []
   variables:
   - id: 1
@@ -661,6 +701,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: CustomFieldType_Text
+    - title: Guid
+      value: 71b7b896-d400-45b7-a754-accda121c1cd
+      type: 0
+      typeString: 
   - id: 2
     fields:
     - title: Name
@@ -673,6 +717,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Boolean
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: 420d5312-4b14-43a5-8f69-772fcf88f8d7
       type: 0
       typeString: 
   - id: 3
@@ -689,6 +737,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: b2cdebb8-e0b7-4eab-86d8-153fa29864f1
+      type: 0
+      typeString: 
   - id: 4
     fields:
     - title: Name
@@ -703,6 +755,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: CustomFieldType_Text
+    - title: Guid
+      value: 18015b5f-b744-4241-95aa-d4f9950dd7ce
+      type: 0
+      typeString: 
   - id: 5
     fields:
     - title: Name
@@ -717,6 +773,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: CustomFieldType_Text
+    - title: Guid
+      value: 66426c8e-c467-4be4-8855-39db40f8e89c
+      type: 0
+      typeString: 
   - id: 6
     fields:
     - title: Name
@@ -729,6 +789,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Text
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: 4a85bdee-147e-4186-9eaa-711d2f730115
       type: 0
       typeString: 
   - id: 7
@@ -745,6 +809,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: CustomFieldType_Text
+    - title: Guid
+      value: 8ae5c87d-0cd5-4216-98c7-2076802ccbcb
+      type: 0
+      typeString: 
   - id: 8
     fields:
     - title: Name
@@ -757,6 +825,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Text
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: 56dbf4f8-7a98-4e55-aeed-ee196c4c7cf7
       type: 0
       typeString: 
   - id: 9
@@ -773,6 +845,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: 258eefaa-c9cf-4c64-b3bb-5eaa82365bf3
+      type: 0
+      typeString: 
   - id: 10
     fields:
     - title: Name
@@ -785,6 +861,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Boolean
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: 2323b245-e194-4b6d-99f1-624ad1e87aab
       type: 0
       typeString: 
   - id: 11
@@ -801,6 +881,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: e9190b52-2c4d-4100-8553-1a5c123746c1
+      type: 0
+      typeString: 
   - id: 12
     fields:
     - title: Name
@@ -813,6 +897,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Boolean
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: e0372b1f-c06e-433f-ba8a-37ad4a3aea33
       type: 0
       typeString: 
   - id: 13
@@ -829,6 +917,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: CustomFieldType_Text
+    - title: Guid
+      value: bffa1f2a-5981-4fc1-93a2-205fb2f33a16
+      type: 0
+      typeString: 
   - id: 14
     fields:
     - title: Name
@@ -841,6 +933,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Boolean
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: 74d7fed3-a4cc-4c62-be58-eb9beb111d22
       type: 0
       typeString: 
   - id: 15
@@ -857,6 +953,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: e6f96249-2ff6-4c02-8894-84ac36e06bea
+      type: 0
+      typeString: 
   - id: 16
     fields:
     - title: Name
@@ -869,6 +969,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Boolean
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: 22b6d8f1-92c7-4997-a3e5-9e950204e8c6
       type: 0
       typeString: 
   - id: 17
@@ -885,6 +989,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: f05e4f05-83a6-484e-a17a-ec4ca73a578d
+      type: 0
+      typeString: 
   - id: 18
     fields:
     - title: Name
@@ -899,6 +1007,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: CustomFieldType_Text
+    - title: Guid
+      value: 499f68e0-e844-42b6-974a-8606ed86bd8e
+      type: 0
+      typeString: 
   - id: 19
     fields:
     - title: Name
@@ -911,6 +1023,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Boolean
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: 5efa6df2-6fe3-41ee-91b8-a6f12a9f51d6
       type: 0
       typeString: 
   - id: 20
@@ -927,6 +1043,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: e7739657-0a90-4124-a493-6b0af291cd15
+      type: 0
+      typeString: 
   - id: 21
     fields:
     - title: Name
@@ -939,6 +1059,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Boolean
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: 07aa9ca5-4d49-46c1-9b58-6f14dffd886b
       type: 0
       typeString: 
   - id: 22
@@ -955,6 +1079,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: 46a91196-1945-4f69-969b-fc652832da54
+      type: 0
+      typeString: 
   - id: 23
     fields:
     - title: Name
@@ -967,6 +1095,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Text
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: b28a76bb-0ffc-4df4-96b2-66e5d3cfff2e
       type: 0
       typeString: 
   - id: 24
@@ -983,6 +1115,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: 217d7591-368c-4256-b462-cb936c50ce04
+      type: 0
+      typeString: 
   - id: 25
     fields:
     - title: Name
@@ -995,6 +1131,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Text
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: a91584fa-312b-415c-8b16-998bd89126df
       type: 0
       typeString: 
   - id: 26
@@ -1011,6 +1151,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: 8246e56b-8400-4ddd-be64-bf8c44dc9dd8
+      type: 0
+      typeString: 
   - id: 27
     fields:
     - title: Name
@@ -1023,6 +1167,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Text
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: a9ccb4e3-85c1-4c6f-ac2e-62c6861350a8
       type: 0
       typeString: 
   - id: 28
@@ -1039,6 +1187,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: e0c466cd-6b18-4475-94ae-2ab3d4e2e81e
+      type: 0
+      typeString: 
   - id: 29
     fields:
     - title: Name
@@ -1051,6 +1203,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Boolean
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: 04ada459-d835-4db1-aa40-67667411f69b
       type: 0
       typeString: 
   - id: 30
@@ -1067,6 +1223,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: b53f47c3-d456-4f2f-b86e-91af60499b2a
+      type: 0
+      typeString: 
   - id: 31
     fields:
     - title: Name
@@ -1079,6 +1239,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Boolean
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: 980364ce-dbdc-46db-9426-f12c8bc779da
       type: 0
       typeString: 
   - id: 32
@@ -1095,6 +1259,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: 0e5c0cae-913f-4e58-9fef-598e35b7a079
+      type: 0
+      typeString: 
   - id: 33
     fields:
     - title: Name
@@ -1107,6 +1275,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Boolean
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: 4943a09d-0ab2-47a2-8887-dbfc9e37311b
       type: 0
       typeString: 
   - id: 34
@@ -1123,6 +1295,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: cfcac422-c9fd-4133-b983-fe34de2d3e6b
+      type: 0
+      typeString: 
   - id: 35
     fields:
     - title: Name
@@ -1135,6 +1311,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Boolean
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: 352fa746-d02c-49b8-ada5-8504cd270026
       type: 0
       typeString: 
   - id: 36
@@ -1151,6 +1331,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: cae14bf2-68d2-40aa-afcd-769f9a1bf130
+      type: 0
+      typeString: 
   - id: 37
     fields:
     - title: Name
@@ -1163,6 +1347,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Boolean
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: b443efbc-f7bc-4155-b7d7-349aea4f763b
       type: 0
       typeString: 
   - id: 38
@@ -1179,6 +1367,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: d6bbda54-06dd-43ef-9eb2-8d12ab69763d
+      type: 0
+      typeString: 
   - id: 39
     fields:
     - title: Name
@@ -1191,6 +1383,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Text
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: 03380734-a9e3-4364-a234-fc3181819ab4
       type: 0
       typeString: 
   - id: 40
@@ -1207,6 +1403,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: 9a9286ea-41c1-4a31-82e9-a3cd027fc4bc
+      type: 0
+      typeString: 
   - id: 41
     fields:
     - title: Name
@@ -1219,6 +1419,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Text
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: d5feea93-f504-4ffb-b11e-ce97f5263830
       type: 0
       typeString: 
   - id: 42
@@ -1235,6 +1439,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: 7b0f9d9b-d9b1-4028-a01e-9666e34b3419
+      type: 0
+      typeString: 
   - id: 43
     fields:
     - title: Name
@@ -1247,6 +1455,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Text
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: 128b7c33-77c1-4236-8a03-631b946e6729
       type: 0
       typeString: 
   - id: 44
@@ -1263,6 +1475,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: 7ffe98a8-32b1-42b5-afa1-ee42a64bd63e
+      type: 0
+      typeString: 
   - id: 45
     fields:
     - title: Name
@@ -1275,6 +1491,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Boolean
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: bea5d442-8494-49e9-90ec-48d3a782648a
       type: 0
       typeString: 
   - id: 46
@@ -1291,6 +1511,10 @@ MonoBehaviour:
       value: 
       type: 0
       typeString: 
+    - title: Guid
+      value: 599a4a8a-c4f3-4394-bf58-fc46325c37d8
+      type: 0
+      typeString: 
   - id: 47
     fields:
     - title: Name
@@ -1303,6 +1527,10 @@ MonoBehaviour:
       typeString: CustomFieldType_Boolean
     - title: Description
       value: 
+      type: 0
+      typeString: 
+    - title: Guid
+      value: 999dfb82-b85c-4830-93d9-820ff942710e
       type: 0
       typeString: 
   conversations:
@@ -1324,6 +1552,10 @@ MonoBehaviour:
       value: 2
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 07a11c81-4234-4fe9-a5ca-f4bcda763657
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -1350,6 +1582,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -2102,6 +2335,10 @@ MonoBehaviour:
       value: 2
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 0b08d220-e21d-4d0f-a080-b5ce48435316
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -2128,6 +2365,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -2255,6 +2493,10 @@ MonoBehaviour:
       value: 2
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 762ab215-a5c8-4abb-b6eb-e2bd59bc093a
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -2281,6 +2523,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -2408,6 +2651,10 @@ MonoBehaviour:
       value: 3
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 6eb66c08-95a0-40fd-a583-3632a36ead6d
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -2434,6 +2681,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -3563,6 +3811,10 @@ MonoBehaviour:
       value: 3
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 04426d96-afdc-4cbf-a742-3132c7706e4b
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -3589,6 +3841,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -4235,6 +4488,10 @@ MonoBehaviour:
       value: 2
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 8969be76-18a3-4419-bf69-ded087d59896
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -4261,6 +4518,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -9722,6 +9980,10 @@ MonoBehaviour:
       value: 2
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: fb07436e-4b4c-4e9d-8913-e2646e8f2a0d
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -9748,6 +10010,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -13248,6 +13511,10 @@ MonoBehaviour:
       value: 2
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: e8a64ecf-49ff-4f58-bd5a-b5b5fcd236ae
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -13274,6 +13541,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -16357,6 +16625,10 @@ MonoBehaviour:
       value: 2
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 538e02a0-6eba-4f2b-8a30-1221725f3d78
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -16383,6 +16655,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -18155,6 +18428,10 @@ MonoBehaviour:
       value: 3
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 217bd682-96aa-4618-b240-d6740df81e78
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -18181,6 +18458,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -19059,6 +19337,10 @@ MonoBehaviour:
       value: 2
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: d02f2e89-859e-4f4a-b874-81b1a8b6c2d9
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -19085,6 +19367,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -19177,7 +19460,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Actor
-        value: 2
+        value: 3
         type: 5
         typeString: CustomFieldType_Actor
       - title: Conversant
@@ -21997,7 +22280,7 @@ MonoBehaviour:
         type: 0
         typeString: 
       - title: Actor
-        value: 2
+        value: 3
         type: 5
         typeString: CustomFieldType_Actor
       - title: Conversant
@@ -27383,6 +27666,10 @@ MonoBehaviour:
       value: 3
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: cf043673-1295-4d24-9772-add198fd8fa6
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -27409,6 +27696,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -27481,6 +27769,10 @@ MonoBehaviour:
       value: 3
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 28ce8d10-0fa4-4148-9b0d-19abba6d8c94
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -27507,6 +27799,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -29355,6 +29648,10 @@ MonoBehaviour:
       value: 3
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 53fecad6-757a-43ce-a5cd-9920900b1b2b
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -29381,6 +29678,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -29453,6 +29751,10 @@ MonoBehaviour:
       value: 3
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 21f73760-ca82-461b-8c3a-4a522288a451
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -29479,6 +29781,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -29726,6 +30029,10 @@ MonoBehaviour:
       value: 3
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: dacf9e6a-227f-4ec9-984a-d00bd10943d4
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -29752,6 +30059,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -30504,6 +30812,10 @@ MonoBehaviour:
       value: 3
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 207b4584-09fb-43c3-9365-0d22fce353a0
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -30530,6 +30842,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -32731,6 +33044,10 @@ MonoBehaviour:
       value: 3
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 3019ba84-d036-46ee-bfaf-2e688db0de79
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -32757,6 +33074,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -32999,6 +33317,10 @@ MonoBehaviour:
       value: 3
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 3515a5e9-6dab-43cc-a5ae-50e93f8f7b49
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -33025,6 +33347,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -33804,6 +34127,10 @@ MonoBehaviour:
       value: 3
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 56a5fd8e-b9af-41d4-9fbb-9d2246fd140b
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -33830,6 +34157,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -34786,6 +35114,10 @@ MonoBehaviour:
       value: 3
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 78ece9a7-4be7-40c2-928b-d0bc69599108
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -34812,6 +35144,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -35767,6 +36100,10 @@ MonoBehaviour:
       value: 3
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: 5d69a222-7252-4c6d-a4a3-6f4401a89359
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -35793,6 +36130,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0
@@ -36566,6 +36904,10 @@ MonoBehaviour:
       value: 2
       type: 5
       typeString: CustomFieldType_Actor
+    - title: Guid
+      value: cfd0f4e0-b161-409b-bb43-a08e58260bc9
+      type: 0
+      typeString: 
     overrideSettings:
       useOverrides: 0
       overrideSubtitleSettings: 0
@@ -36592,6 +36934,7 @@ MonoBehaviour:
       cancelConversation:
         key: 27
         buttonName: 
+      actorSubtitlePanelOverrides: []
     nodeColor: 
     dialogueEntries:
     - id: 0

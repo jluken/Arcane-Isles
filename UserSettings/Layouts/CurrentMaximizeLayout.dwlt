@@ -19,12 +19,12 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 36
-    width: 1920
-    height: 941
+    width: 1918
+    height: 932
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 135489
+  controlID: 440
   draggingID: 0
 --- !u!114 &2
 MonoBehaviour:
@@ -47,10 +47,10 @@ MonoBehaviour:
     m_TextWithWhitespace: "Game\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 407
-    y: 79
-    width: 988
-    height: 550
+    x: 401
+    y: 87
+    width: 991
+    height: 544
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -106,23 +106,23 @@ MonoBehaviour:
       serializedVersion: 2
       x: 0
       y: 21
-      width: 988
-      height: 529
-    m_Scale: {x: 0.48981482, y: 0.48981482}
-    m_Translation: {x: 494, y: 264.5}
+      width: 991
+      height: 523
+    m_Scale: {x: 0.48425925, y: 0.48425925}
+    m_Translation: {x: 495.5, y: 261.5}
     m_MarginLeft: 0
     m_MarginRight: 0
     m_MarginTop: 0
     m_MarginBottom: 0
     m_LastShownAreaInsideMargins:
       serializedVersion: 2
-      x: -1008.54443
+      x: -1023.2123
       y: -540
-      width: 2017.0889
+      width: 2046.4246
       height: 1080
     m_MinimalGUI: 1
-  m_defaultScale: 0.48981482
-  m_LastWindowPixelSize: {x: 988, y: 550}
+  m_defaultScale: 0.48425925
+  m_LastWindowPixelSize: {x: 991, y: 544}
   m_ClearInEditMode: 1
   m_NoCameraWarning: 1
   m_LowResolutionForAspectRatios: 01000000000000000000
@@ -148,12 +148,12 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 1397
-    height: 941
+    width: 1396
+    height: 932
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 135490
+  controlID: 441
   draggingID: 0
 --- !u!114 &4
 MonoBehaviour:
@@ -174,12 +174,12 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 1397
-    height: 576
+    width: 1396
+    height: 570
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 135491
+  controlID: 442
   draggingID: 0
 --- !u!114 &5
 MonoBehaviour:
@@ -198,10 +198,10 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 407
-    height: 576
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+    width: 403
+    height: 570
+  m_MinSize: {x: 201, y: 226}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 6}
   m_Panes:
   - {fileID: 6}
@@ -229,10 +229,10 @@ MonoBehaviour:
     m_TextWithWhitespace: "Hierarchy\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 0
-    y: 79
-    width: 406
-    height: 550
+    x: -2
+    y: 87
+    width: 402
+    height: 544
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -248,242 +248,26 @@ MonoBehaviour:
     m_DynamicPanelBehavior: 0
   m_SceneHierarchy:
     m_TreeViewState:
-      scrollPos: {x: 0, y: 300}
+      scrollPos: {x: 0, y: 120}
       m_SelectedIDs:
-      - m_Data: 53972
+      - m_Data: 59122
       m_LastClickedID:
-        m_Data: 0
+        m_Data: 59122
       m_ExpandedIDs:
-      - m_Data: -2008120
-      - m_Data: -1937046
-      - m_Data: -1937036
-      - m_Data: -1937020
-      - m_Data: -1934198
-      - m_Data: -1934188
-      - m_Data: -1934172
-      - m_Data: -1930562
-      - m_Data: -1930552
-      - m_Data: -1930536
-      - m_Data: -1924652
-      - m_Data: -1924642
-      - m_Data: -1924626
-      - m_Data: -1924020
-      - m_Data: -1924010
-      - m_Data: -1923994
-      - m_Data: -1921560
-      - m_Data: -1864954
-      - m_Data: -1861506
-      - m_Data: -1861494
-      - m_Data: -1786166
-      - m_Data: -1786162
-      - m_Data: -1786158
-      - m_Data: -1786154
-      - m_Data: -1786090
-      - m_Data: -1786070
-      - m_Data: -1786058
-      - m_Data: -1785854
-      - m_Data: -1785850
-      - m_Data: -1773942
-      - m_Data: -1747718
-      - m_Data: -1695344
-      - m_Data: -1612988
-      - m_Data: -1596488
-      - m_Data: -1596376
-      - m_Data: -1596310
-      - m_Data: -1446230
-      - m_Data: -1438804
-      - m_Data: -1438776
-      - m_Data: -1438718
-      - m_Data: -1173096
-      - m_Data: -967352
-      - m_Data: -850942
-      - m_Data: -837228
-      - m_Data: -778386
-      - m_Data: -778366
-      - m_Data: -580456
-      - m_Data: -459110
-      - m_Data: -348610
-      - m_Data: -348606
-      - m_Data: -348602
-      - m_Data: -348598
-      - m_Data: -348534
-      - m_Data: -348514
-      - m_Data: -348502
-      - m_Data: -348298
-      - m_Data: -348294
-      - m_Data: -348204
-      - m_Data: -347542
-      - m_Data: -347538
-      - m_Data: -347534
-      - m_Data: -347470
-      - m_Data: -347450
-      - m_Data: -347438
-      - m_Data: -347234
-      - m_Data: -347230
-      - m_Data: -347140
-      - m_Data: -344912
-      - m_Data: -344908
-      - m_Data: -344904
-      - m_Data: -344840
-      - m_Data: -344820
-      - m_Data: -344808
-      - m_Data: -344604
-      - m_Data: -344600
-      - m_Data: -344372
-      - m_Data: -344368
-      - m_Data: -344364
-      - m_Data: -344360
-      - m_Data: -344296
-      - m_Data: -344276
-      - m_Data: -344264
-      - m_Data: -344060
-      - m_Data: -344056
-      - m_Data: -115558
-      - m_Data: -101330
-      - m_Data: -48096
-      - m_Data: -1346
-      - m_Data: -1344
-      - m_Data: -1342
-      - m_Data: -1340
-      - m_Data: -1338
-      - m_Data: -1336
-      - m_Data: -1334
-      - m_Data: -1332
-      - m_Data: -1330
       - m_Data: -1328
-      - m_Data: -1326
-      - m_Data: -1324
       - m_Data: -1322
-      - m_Data: -12
-      - m_Data: 55404
-      - m_Data: 55518
-      - m_Data: 55572
-      - m_Data: 55578
-      - m_Data: 55584
-      - m_Data: 55604
-      - m_Data: 55608
-      - m_Data: 55620
-      - m_Data: 55624
-      - m_Data: 55644
-      - m_Data: 55652
-      - m_Data: 55656
-      - m_Data: 56038
-      - m_Data: 56718
-      - m_Data: 57218
-      - m_Data: 61836
-      - m_Data: 170416
-      - m_Data: 255400
-      - m_Data: 660922
-      - m_Data: 661176
-      - m_Data: 664396
-      - m_Data: 808062
-      - m_Data: 876298
-      - m_Data: 876372
-      - m_Data: 876376
-      - m_Data: 1115136
-      - m_Data: 1115246
-      - m_Data: 1115406
-      - m_Data: 1115484
-      - m_Data: 1115506
-      - m_Data: 1115854
-      - m_Data: 1170828
-      - m_Data: 1456956
-      - m_Data: 1457796
-      - m_Data: 1459356
-      - m_Data: 1459358
-      - m_Data: 1459428
-      - m_Data: 1459504
-      - m_Data: 1459546
-      - m_Data: 1459564
-      - m_Data: 1459580
-      - m_Data: 1459628
-      - m_Data: 1459948
-      - m_Data: 1460072
-      - m_Data: 1460162
-      - m_Data: 1460510
-      - m_Data: 1461068
-      - m_Data: 1461152
-      - m_Data: 1461278
-      - m_Data: 1461368
-      - m_Data: 1462350
-      - m_Data: 1462442
-      - m_Data: 1462482
-      - m_Data: 1462634
-      - m_Data: 1462846
-      - m_Data: 1463144
-      - m_Data: 1463328
-      - m_Data: 1463480
-      - m_Data: 1463714
-      - m_Data: 1463998
-      - m_Data: 1464338
-      - m_Data: 1464384
-      - m_Data: 1464430
-      - m_Data: 1464698
-      - m_Data: 1464962
-      - m_Data: 1465154
-      - m_Data: 1465640
-      - m_Data: 1465898
-      - m_Data: 1466222
-      - m_Data: 1466246
-      - m_Data: 1466380
-      - m_Data: 1466552
-      - m_Data: 1466814
-      - m_Data: 1466962
-      - m_Data: 1467194
-      - m_Data: 1467210
-      - m_Data: 1467292
-      - m_Data: 1562132
-      - m_Data: 1617984
-      - m_Data: 1618094
-      - m_Data: 1618254
-      - m_Data: 1618332
-      - m_Data: 1619440
-      - m_Data: 1621718
-      - m_Data: 1621990
-      - m_Data: 1622046
-      - m_Data: 1622326
-      - m_Data: 1622444
-      - m_Data: 1623034
-      - m_Data: 1623172
-      - m_Data: 1623400
-      - m_Data: 1641968
-      - m_Data: 1644150
-      - m_Data: 2239902
-      - m_Data: 2239926
-      - m_Data: 2240292
-      - m_Data: 2472074
-      - m_Data: 2473426
-      - m_Data: 2687860
-      - m_Data: 3071902
-      - m_Data: 3180578
-      - m_Data: 3180716
-      - m_Data: 3180948
-      - m_Data: 3484758
-      - m_Data: 3485030
-      - m_Data: 3571116
-      - m_Data: 3607102
-      - m_Data: 3607540
-      - m_Data: 3659390
-      - m_Data: 3659714
-      - m_Data: 3678184
-      - m_Data: 3678336
-      - m_Data: 3678452
-      - m_Data: 3769398
-      - m_Data: 3770800
-      - m_Data: 3771576
-      - m_Data: 3773644
-      - m_Data: 3774418
-      - m_Data: 3774950
-      - m_Data: 3775994
-      - m_Data: 3776866
-      - m_Data: 3777394
-      - m_Data: 3778214
-      - m_Data: 3779066
-      - m_Data: 3779842
-      - m_Data: 3780030
-      - m_Data: 3816372
-      - m_Data: 4367418
-      - m_Data: 4367604
+      - m_Data: 56334
+      - m_Data: 56766
+      - m_Data: 57722
+      - m_Data: 59088
+      - m_Data: 59094
+      - m_Data: 59106
+      - m_Data: 59108
+      - m_Data: 59124
+      - m_Data: 59130
+      - m_Data: 59132
+      - m_Data: 62268
+      - m_Data: 62270
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -554,35 +338,7 @@ MonoBehaviour:
       m_SelectedIDs: []
       m_LastClickedID:
         m_Data: 0
-      m_ExpandedIDs:
-      - m_Data: -1864954
-      - m_Data: -48096
-      - m_Data: -34530
-      - m_Data: -1346
-      - m_Data: -1344
-      - m_Data: -1342
-      - m_Data: -1340
-      - m_Data: -1338
-      - m_Data: -1336
-      - m_Data: -1334
-      - m_Data: -1332
-      - m_Data: -1330
-      - m_Data: -1328
-      - m_Data: 80886
-      - m_Data: 81436
-      - m_Data: 81994
-      - m_Data: 82506
-      - m_Data: 82510
-      - m_Data: 116834
-      - m_Data: 117082
-      - m_Data: 136024
-      - m_Data: 138354
-      - m_Data: 167688
-      - m_Data: 168474
-      - m_Data: 168816
-      - m_Data: 224972
-      - m_Data: 227288
-      - m_Data: 227320
+      m_ExpandedIDs: []
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -624,10 +380,10 @@ MonoBehaviour:
   m_Children: []
   m_Position:
     serializedVersion: 2
-    x: 407
+    x: 403
     y: 0
-    width: 990
-    height: 576
+    width: 993
+    height: 570
   m_MinSize: {x: 202, y: 226}
   m_MaxSize: {x: 4002, y: 4026}
   m_ActualView: {fileID: 2}
@@ -637,7 +393,7 @@ MonoBehaviour:
   - {fileID: 10}
   - {fileID: 11}
   m_Selected: 1
-  m_LastSelected: 2
+  m_LastSelected: 3
 --- !u!114 &9
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -659,10 +415,10 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 407
-    y: 79
-    width: 988
-    height: 550
+    x: 401
+    y: 87
+    width: 991
+    height: 544
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -1219,9 +975,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 681.45447, y: 331.3875, z: -4.987078}
+    m_Target: {x: 746.9639, y: 591.6011, z: 75.672554}
     speed: 2
-    m_Value: {x: 681.45447, y: 331.3875, z: -4.987078}
+    m_Value: {x: 746.9639, y: 591.6011, z: 75.672554}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1268,13 +1024,13 @@ MonoBehaviour:
     m_gridOpacity: 0.5
     m_NearestPlaneToHandleMode: 0
   m_Rotation:
-    m_Target: {x: -0.05246868, y: 0.016476449, z: 0.00086582976, w: 0.9984844}
+    m_Target: {x: -0.031456202, y: -0.04945521, z: -0.0015583537, w: 0.99827904}
     speed: 2
-    m_Value: {x: -0.05246878, y: 0.01647648, z: 0.0008658314, w: 0.9984863}
+    m_Value: {x: -0.03145622, y: -0.04945524, z: -0.0015583546, w: 0.99827963}
   m_Size:
-    m_Target: 620.69653
+    m_Target: 364.7936
     speed: 2
-    m_Value: 620.69653
+    m_Value: 364.7936
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1292,7 +1048,7 @@ MonoBehaviour:
     m_FarClip: 10000
     m_DynamicClip: 1
     m_OcclusionCulling: 0
-  m_LastSceneViewRotation: {x: -0.08717229, y: 0.89959055, z: -0.21045254, w: -0.3726226}
+  m_LastSceneViewRotation: {x: 0.039662603, y: 0.94449764, z: -0.30150753, w: 0.12424667}
   m_LastSceneViewOrtho: 0
   m_Viewpoint:
     m_SceneView: {fileID: 9}
@@ -1317,570 +1073,6 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3424c03dd9e533544a90f81267b56ab8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::PixelCrushers.DialogueSystem.DialogueEditor.DialogueEditorWindow
-  m_MinSize: {x: 720, y: 240}
-  m_MaxSize: {x: 4000, y: 4000}
-  m_TitleContent:
-    m_Text: Dialogue
-    m_Image: {fileID: 0}
-    m_Tooltip: 
-    m_TextWithWhitespace: "Dialogue\u200B"
-  m_Pos:
-    serializedVersion: 2
-    x: 407
-    y: 79
-    width: 988
-    height: 550
-  m_SerializedDataModeController:
-    m_DataMode: 0
-    m_PreferredDataMode: 0
-    m_SupportedDataModes: 
-    isAutomatic: 1
-  m_ViewDataDictionary: {fileID: 0}
-  m_OverlayCanvas:
-    m_LastAppliedPresetName: Default
-    m_SaveData: []
-    m_ContainerData: []
-    m_DynamicPanelContainerData: []
-    m_OverlaysVisible: 1
-    m_DynamicPanelBehavior: 0
-  actorFoldouts:
-    propertiesKeys: 
-    propertiesValues: 
-    fieldsKeys: 040000000500000006000000
-    fieldsValues: 000000
-  actorFilter: 
-  hideFilteredOutActors: 0
-  actorListSelectedIndex: 6
-  actorTexturesFoldout: 1
-  actorSpritesFoldout: 1
-  showNodeEditor: 1
-  currentConversationID: 4
-  globalSearchText: '[Variable='
-  globalReplaceText: '[var='
-  globalSearchSpecificConversation: 0
-  globalSearchConversationIndex: -1
-  globalSearchUseRegex: 0
-  databaseFoldouts:
-    database: 1
-    emphasisSettings: 0
-    emphasisSetting: 
-    globalReplace: 1
-    merge: 0
-    export: 0
-    localization: 0
-    stats: 0
-    checkIssues: 0
-    editorSettings: 0
-    AI: 0
-  databaseToMerge: {fileID: 0}
-  conflictingIDRule: 0
-  mergeProperties: 1
-  mergeEmphases: 1
-  mergeActors: 1
-  mergeItems: 1
-  mergeLocations: 1
-  mergeVariables: 1
-  mergeConversations: 1
-  exportFormat: 0
-  chatMapperExportPath: 
-  csvExportPath: 
-  jsonExportPath: 
-  voiceoverExportPath: 
-  languageTextExportPath: 
-  screenplayExportPath: 
-  proofreadingExportPath: 
-  entrytagFormat: 0
-  encodingType: 4
-  isSearchBarOpen: 0
-  searchString: 
-  searchCaseSensitive: 0
-  currentEntryID: 14
-  itemFoldouts:
-    propertiesKeys: 
-    propertiesValues: 
-    fieldsKeys: 01000000
-    fieldsValues: 01
-  itemFilter: 
-  hideFilteredOutItems: 0
-  itemListSelectedIndex: 1
-  questEntrySelectedIdx: 13
-  showCompactQuestEntryList: 0
-  localizationLanguages:
-    languages: []
-    extraEntryFields: []
-    extraQuestFields: []
-    extraItemFields: []
-    importMainTextIndex: -1
-    outputFolder: 
-  exportLocalizationConversationTitle: 0
-  exportLocalizationKeyField: 0
-  exportAssignFieldValues: 0
-  exportLocalizationCreateNewFields: 0
-  exportIncludeEntriesWithoutText: 0
-  localizationKeyField: Articy Id
-  localizationEntrySortMethod: 0
-  locationFoldouts:
-    propertiesKeys: 
-    propertiesValues: 
-    fieldsKeys: 
-    fieldsValues: 
-  locationFilter: 
-  hideFilteredOutLocations: 0
-  locationListSelectedIndex: -1
-  toolbar:
-    current: 5
-  database: {fileID: 11400000, guid: 0b2bc021b8fb9f94abd8ece4da831df7, type: 2}
-  debug: 0
-  registerCompleteObjectUndo: 1
-  scrollPosition: {x: 0, y: 0}
-  templateFoldouts:
-    templates: 0
-    actors: 0
-    items: 0
-    quests: 0
-    locations: 0
-    conversations: 0
-    dialogueEntries: 0
-    variables: 0
-  variableView:
-    database: {fileID: 11400000, guid: 0b2bc021b8fb9f94abd8ece4da831df7, type: 2}
-    isDialogueEditorWindow: 1
-    variableFilter: 
-    showVariableGroupFoldouts: 1
-    expandedVariableGroups: []
-  watches: []
-  autoUpdateWatches: 0
-  watchUpdateFrequency: 1
-  nextWatchUpdateTime: 680974.0935401
-  watchableVariableNames:
-  - Alert
-  - Beach_Corpse_Crab
-  - Beach_Corpse_Found
-  - Beach_Corpse_Sword
-  - boosted
-  - BugSlain
-  - DescriptionText
-  - PlayerAge
-  - PlayerFirstName
-  - PlayerFormal
-  - PlayerInformal
-  - PlayerLastName
-  - PlayerTheir
-  - PlayerTheirs
-  - PlayerThem
-  - PlayerThey
-  - PlayerTheyAre
-  - PlayerTheyre
-  - PlayerTheyWere
-  - PlayerTitle
-  - SwirlingIsle.Camp.Arrived
-  - SwirlingIsle.Camp.Enemies
-  - SwirlingIsle.Camp.FixedCobb
-  - SwirlingIsle.Camp.HurtCobb
-  - SwirlingIsle.Camp.MetCharles
-  - SwirlingIsle.Camp.MetTriggs
-  - SwirlingIsle.Camp.MetWill
-  - SwirlingIsle.Camp.RecruitCharles
-  - SwirlingIsle.JournalFound
-  - SwirlingIsle.PirateCamp.Allies
-  - SwirlingIsle.PirateCamp.Arrived
-  - SwirlingIsle.PirateCamp.CaskContents
-  - SwirlingIsle.PirateCamp.MoneyOffer
-  - SwirlingIsle.PirateCamp.Mutiny
-  - SwirlingIsle.PirateCamp.OnBoat
-  - SwirlingIsle.PirateCamp.PiratesAvailable
-  - SwirlingIsle.Temple.AccessTeleporter
-  - SwirlingIsle.Temple.Arrived
-  - SwirlingIsle.Temple.Idol
-  - SwirlingIsle.Temple.SideSeen
-  - SwirlingIsle_Beach_WreckFound
-  - SwirlingIsle_Beach_WreckLooted
-  - TestVar.One
-  - TestVar.Two.four
-  - TestVar.Two.three
-  - Variable[_SwirlingIsle.PirateCamp.MoneyOffer_]_=_tru
-  - Variable[_SwirlingIsle.PirateCamp.MoneyOffer_]_=_true
-  watchableQuestNames:
-  - A Lost Treasure
-  - Kill the bug
-  - Stranded
-  luaCommand: 
-  zoomLocked: 0
-  _zoom: 0.7899997
-  canvasRectWidthMultiplier: 1
-  canvasScrollView: {x: 100000, y: 100000}
-  canvasScrollPosition: {x: 219.11179, y: 229.34227}
-  conversationTitles:
-  - TestConvo1
-  - DescriptionBark
-  - Shopkeep
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.SurvivorCamp.Will
-  - SwirlingIsle.PirateCamp.Rowboat
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Mate
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.PirateCamp.Sleepy
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.PirateCamp.Sloop
-  - SwirlingIsle.Temple.Captain
-  - SwirlingIsle.Temple.EnterSide
-  - SwirlingIsle.Temple.MagicPool
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.Temple.Teleport2
-  - SwirlingIsle.Temple.Idol
-  conversationTitlesForMenu:
-  - TestConvo1
-  - DescriptionBark
-  - Shopkeep
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.SurvivorCamp.Will
-  - SwirlingIsle.PirateCamp.Rowboat
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Mate
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.PirateCamp.Sleepy
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.PirateCamp.Sloop
-  - SwirlingIsle.Temple.Captain
-  - SwirlingIsle.Temple.EnterSide
-  - SwirlingIsle.Temple.MagicPool
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.Temple.Teleport2
-  - SwirlingIsle.Temple.Idol
-  conversationIndex: 3
-  confirmDelete: 1
-  trimWhitespaceAroundPipes: 1
-  conversationTitleFilter: 
-  prevConversationStack:
-  - DescriptionBark
-  - TestConvo1
-  - DescriptionBark
-  - TestConvo1
-  - New Conversation 3
-  - TestConvo1
-  - Shopkeep
-  - SwirlingIsle.Beach.Corpse
-  - TestConvo1
-  - SwirlingIsle.Beach.Corpse
-  - Shopkeep
-  - SwirlingIsle.Beach.Corpse
-  - TestConvo1
-  - SwirlingIsle.Beach.Corpse
-  - TestConvo1
-  - SwirlingIsle.Beach.Corpse
-  - TestConvo1
-  - SwirlingIsle.Beach.Corpse
-  - DescriptionBark
-  - SwirlingIsle.Beach.Corpse
-  - TestConvo1
-  - SwirlingIsle.Beach.Corpse
-  - TestConvo1
-  - SwirlingIsle.Beach.Corpse
-  - TestConvo1
-  - SwirlingIsle.Beach.Corpse
-  - TestConvo1
-  - SwirlingIsle.Beach.Corpse
-  - TestConvo1
-  - SwirlingIsle.Beach.Corpse
-  - TestConvo1
-  - SwirlingIsle.Beach.Corpse
-  - TestConvo1
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.PirateCamp.Mate
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.PirateCamp.Sleepy
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Mate
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.PirateCamp.Boat
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.PirateCamp.Boat
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Boat
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.PirateCamp.Boat
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Boat
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Sloop
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Sloop
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.PirateCamp.Sloop
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.PirateCamp.Sloop
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.PirateCamp.Sloop
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.Temple.Captain
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.Temple.Captain
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.Temple.Captain
-  - SwirlingIsle.PirateCamp.Sloop
-  - SwirlingIsle.PirateCamp.Rowboat
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.Temple.Captain
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.Temple.Captain
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.Temple.Captain
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.Temple.Captain
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.Temple.Idol
-  - SwirlingIsle.Temple.EnterSide
-  - SwirlingIsle.Temple.MagicText
-  - SwirlingIsle.Temple.EnterSide
-  - SwirlingIsle.Temple.Captain
-  - SwirlingIsle.Temple.EnterSide
-  - SwirlingIsle.Temple.MagicText
-  - SwirlingIsle.Temple.EnterSide
-  - SwirlingIsle.Temple.MagicText
-  - SwirlingIsle.PirateCamp.Sloop
-  - SwirlingIsle.Temple.MagicPool
-  - SwirlingIsle.Temple.Captain
-  - SwirlingIsle.Temple.MagicPool
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.Temple.Idol
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.PirateCamp.Sloop
-  - SwirlingIsle.PirateCamp.Rowboat
-  - SwirlingIsle.PirateCamp.Sloop
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.Temple.Teleport2
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.Temple.Idol
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.Temple.Idol
-  - SwirlingIsle.Temple.EnterSide
-  - SwirlingIsle.Temple.Idol
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.Temple.Idol
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.Temple.Idol
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.Temple.Idol
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.Temple.Teleport2
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.Temple.Teleport2
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.SurvivorCamp.Will
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.SurvivorCamp.Will
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.SurvivorCamp.Will
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.SurvivorCamp.Will
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.SurvivorCamp.Will
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.SurvivorCamp.Will
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Mate
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.Temple.Captain
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.Temple.Captain
-  - SwirlingIsle.Temple.EnterSide
-  - SwirlingIsle.Temple.MagicPool
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.Temple.Idol
-  - SwirlingIsle.Temple.MagicPool
-  - SwirlingIsle.PirateCamp.Rowboat
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.SurvivorCamp.Will
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.Temple.Captain
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.Temple.Captain
-  - SwirlingIsle.PirateCamp.Sloop
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.SurvivorCamp.Charles
-  - SwirlingIsle.SurvivorCamp.Triggs
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.SurvivorCamp.Diane
-  - SwirlingIsle.Temple.Teleport1
-  - SwirlingIsle.Temple.Teleport2
-  - SwirlingIsle.PirateCamp.Rowboat
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Arrival
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.PirateCamp.Rowboat
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.Beach.Corpse
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Rowboat
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.PirateCamp.Rowboat
-  - SwirlingIsle.PirateCamp.Cask
-  - SwirlingIsle.Temple.Captain
-  - SwirlingIsle.Beach.Wreck
-  - SwirlingIsle.PirateCamp.Captain
-  - SwirlingIsle.Temple.Captain
-  nextConversationStack: []
---- !u!114 &11
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
   m_Script: {fileID: 12914, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: 
   m_EditorClassIdentifier: UnityEditor.Graphs.dll::UnityEditor.Graphs.AnimatorControllerTool
@@ -1893,10 +1085,10 @@ MonoBehaviour:
     m_TextWithWhitespace: "Animator\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 407
-    y: 79
-    width: 988
-    height: 550
+    x: 404
+    y: 87
+    width: 991
+    height: 544
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -1915,6 +1107,7 @@ MonoBehaviour:
     - {fileID: -2764979118890464697, guid: b5221ea5a335ceb43b556a954b3b65fa, type: 2}
     - {fileID: -4550301562704603685, guid: ed44c4f98b950b646acc53581680cd4e, type: 2}
     - {fileID: 1689076200911788815, guid: 31e51be58f255fc4ea825b6eb673dce9, type: 2}
+    - {fileID: 110700000, guid: 62b8011547f389344ba48f87b2ada51c, type: 2}
     m_ValueSerializationHelper:
     - e00: 0.8452632
       e01: 0
@@ -1964,10 +1157,26 @@ MonoBehaviour:
       e31: 0
       e32: 0
       e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
   m_PreviewAnimator: {fileID: 0}
-  m_AnimatorController: {fileID: 9100000, guid: ed44c4f98b950b646acc53581680cd4e, type: 2}
+  m_AnimatorController: {fileID: 9100000, guid: 62b8011547f389344ba48f87b2ada51c, type: 2}
   m_BreadCrumbs:
-  - m_Target: {fileID: -4550301562704603685, guid: ed44c4f98b950b646acc53581680cd4e, type: 2}
+  - m_Target: {fileID: 110700000, guid: 62b8011547f389344ba48f87b2ada51c, type: 2}
     m_ScrollPosition: {x: 0, y: 0}
   stateMachineGraph: {fileID: 0}
   stateMachineGraphGUI: {fileID: 0}
@@ -1980,6 +1189,199 @@ MonoBehaviour:
   m_CurrentEditor: 1
   m_LayerEditor:
     m_SelectedLayerIndex: 0
+--- !u!114 &11
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cdc3f53f16780e44bb98b6429176e81c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::PixelCrushers.DialogueSystem.DialogueEditor.DialogueDatabaseEditorWindow
+  m_MinSize: {x: 720, y: 240}
+  m_MaxSize: {x: 4000, y: 4000}
+  m_TitleContent:
+    m_Text: Dialogue Editor
+    m_Image: {fileID: 0}
+    m_Tooltip: 
+    m_TextWithWhitespace: "Dialogue Editor\u200B"
+  m_Pos:
+    serializedVersion: 2
+    x: 401
+    y: 87
+    width: 991
+    height: 544
+  m_SerializedDataModeController:
+    m_DataMode: 0
+    m_PreferredDataMode: 0
+    m_SupportedDataModes: 
+    isAutomatic: 1
+  m_ViewDataDictionary: {fileID: 0}
+  m_OverlayCanvas:
+    m_LastAppliedPresetName: Default
+    m_SaveData: []
+    m_ContainerData: []
+    m_DynamicPanelContainerData: []
+    m_OverlaysVisible: 1
+    m_DynamicPanelBehavior: 0
+  actorsPanelState:
+    selectedIndex: -1
+    filter: 
+    hideFilteredOut: 0
+    fieldsFoldout: 0
+    expandedGroups: []
+    texturesFoldout: 0
+    spritesFoldout: 0
+  conversationsPanelState:
+    selectedIndex: 10
+    filter: 
+    hideFilteredOut: 0
+    fieldsFoldout: 0
+    expandedGroups: []
+    views:
+    - conversationID: 5
+      position: {x: -230, y: -319, z: 0}
+      scale: {x: 0.7561437, y: 0.7561437, z: 1}
+    - conversationID: 11
+      position: {x: -2432, y: -1108, z: 0}
+      scale: {x: 0.8695652, y: 0.8695652, z: 1}
+    selectionConversationID: 11
+    selectedEntryIDs: 
+    selectedGroupIndices: 
+    entryFieldsFoldout: 0
+    entryEventsFoldout: 0
+    localizedMenuTextFoldout: 0
+    localizedDialogueTextFoldout: 0
+    localizedSequenceFoldout: 0
+    localizedResponseMenuSequenceFoldout: 0
+    showFullNodeText: 0
+    showNodeIDs: 0
+    showAllActorNames: 0
+    showActorPortraits: 0
+    showLinkOrderOnArrows: 1
+    lastTemplateFilename: 
+    trimWhitespaceAroundPipes: 1
+    alternateActorsAtPipes: 0
+    autoArrangeOnCreate: 0
+    addNewNodesToRight: 0
+    confirmNodeAndLinkDeletion: 1
+    isSearchBarOpen: 0
+    searchText: 
+    searchCaseSensitive: 0
+  databasePanelState:
+    emphasisSettingsFoldout: 0
+    expandedEmphasisSettings: 
+    searchText: 
+    replaceText: 
+    searchUseRegex: 0
+    searchMatchCase: 1
+    searchSpecificConversation: 0
+    searchConversationID: -1
+    statsActorsFoldout: 1
+    statsConversationsFoldout: 0
+    statsActorsSortColumn: words
+    statsActorsSortDescending: 1
+    statsConversationsSortColumn: words
+    statsConversationsSortDescending: 1
+    issueChecksInitialized: 1
+    enabledIssueChecks: 00000000010000000200000003000000040000000500000006000000
+    issueEntrytagFormatSet: 0
+    issueEntrytagFormat: 0
+    showIssueErrors: 1
+    showIssueWarnings: 1
+    showIssueInfo: 1
+    issueFilter: 
+    issuesSortColumn: severity
+    issuesSortDescending: 0
+    mergeSource: {fileID: 0}
+    mergeProperties: 1
+    mergeEmphases: 1
+    mergeActors: 1
+    mergeItems: 1
+    mergeLocations: 1
+    mergeVariables: 1
+    mergeConversations: 1
+    mergeConflictingIDRule: 0
+    exportFormat: 0
+    chatMapperExportPath: 
+    jsonExportPath: 
+    csvExportPath: 
+    voiceoverExportPath: 
+    languageTextExportPath: 
+    screenplayExportPath: 
+    proofreadingExportPath: 
+    exportActors: 1
+    exportItems: 1
+    exportLocations: 1
+    exportVariables: 1
+    exportConversations: 1
+    exportCanvasRect: 1
+    exportConversationsAfterEntries: 0
+    exportConversationTitleSeparateColumn: 0
+    exportSpecificActor: 0
+    exportActorID: 1
+    exportOmitHiddenLines: 0
+    exportSortMode: 0
+    exportVoiceoverInfoFieldName: 
+    exportEntrytagFormatSet: 0
+    exportEntrytagFormat: 0
+    exportEncodingType: 4
+    localizationLanguagesLoaded: 1
+    localizationLanguages:
+      languages: []
+      extraEntryFields: []
+      extraQuestFields: []
+      extraItemFields: []
+      importMainTextIndex: -1
+      outputFolder: 
+    localizationUseConversationTitle: 0
+    localizationUseKeyField: 0
+    localizationKeyField: Articy Id
+    localizationAssignKeyValues: 0
+    localizationCreateNewFields: 0
+    localizationIncludeBlankEntries: 1
+    localizationSortMethod: 0
+  itemsPanelState:
+    selectedIndex: -1
+    filter: 
+    hideFilteredOut: 0
+    fieldsFoldout: 0
+    expandedGroups: []
+    compactQuestEntries: 1
+    selectedQuestEntry: 0
+    expandedLocalizations: []
+  locationsPanelState:
+    selectedIndex: -1
+    filter: 
+    hideFilteredOut: 0
+    fieldsFoldout: 0
+    expandedGroups: []
+  database: {fileID: 11400000, guid: 0b2bc021b8fb9f94abd8ece4da831df7, type: 2}
+  templateHolder: {fileID: 0}
+  templateHolders:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  templatePanelState:
+    expandedCategories: []
+    exportPath: 
+  currentCategory: 5
+  variablesPanelState:
+    selectedIndex: -1
+    filter: 
+    hideFilteredOut: 0
+    fieldsFoldout: 0
+    expandedGroups: []
+  watchesPanelState:
+    watches: []
+    autoRefresh: 0
+    refreshFrequency: 1
+    conversationsExpanded: 0
+    luaCommand: 
 --- !u!114 &12
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1990,24 +1392,24 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 1
   m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: ProjectBrowser
+  m_Name: ConsoleWindow
   m_EditorClassIdentifier: 
   m_Children: []
   m_Position:
     serializedVersion: 2
     x: 0
-    y: 576
-    width: 1397
-    height: 365
-  m_MinSize: {x: 231, y: 276}
-  m_MaxSize: {x: 10001, y: 10026}
-  m_ActualView: {fileID: 13}
+    y: 570
+    width: 1396
+    height: 362
+  m_MinSize: {x: 101, y: 126}
+  m_MaxSize: {x: 4001, y: 4026}
+  m_ActualView: {fileID: 15}
   m_Panes:
   - {fileID: 13}
   - {fileID: 14}
   - {fileID: 15}
-  m_Selected: 0
-  m_LastSelected: 2
+  m_Selected: 2
+  m_LastSelected: 1
 --- !u!114 &13
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -2029,10 +1431,10 @@ MonoBehaviour:
     m_TextWithWhitespace: "Project\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 0
-    y: 655
-    width: 1396
-    height: 339
+    x: 1
+    y: 657
+    width: 1395
+    height: 336
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -2057,7 +1459,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets
+    - Assets/TextMesh Pro/Fonts
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -2067,68 +1469,68 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 65
   m_LastFolders:
-  - Assets
+  - Assets/TextMesh Pro/Fonts
   m_LastFoldersGridSize: 65
   m_LastProjectPath: C:\Users\Jackson\Arcane Isles
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 31}
+    scrollPos: {x: 0, y: 964}
     m_SelectedIDs:
-    - m_Data: 71630
+    - m_Data: 69570
     m_LastClickedID:
-      m_Data: 71630
+      m_Data: 69570
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 71630
-    - m_Data: 71632
-    - m_Data: 71634
-    - m_Data: 71636
-    - m_Data: 71638
-    - m_Data: 71640
-    - m_Data: 71642
-    - m_Data: 71644
-    - m_Data: 71646
-    - m_Data: 71648
-    - m_Data: 71650
-    - m_Data: 71652
-    - m_Data: 71654
-    - m_Data: 71656
-    - m_Data: 71658
-    - m_Data: 71660
-    - m_Data: 71662
-    - m_Data: 71664
-    - m_Data: 71666
-    - m_Data: 71668
-    - m_Data: 71670
-    - m_Data: 71672
-    - m_Data: 71674
-    - m_Data: 71676
-    - m_Data: 71678
-    - m_Data: 71680
-    - m_Data: 71682
-    - m_Data: 71684
-    - m_Data: 71686
-    - m_Data: 71688
-    - m_Data: 71690
-    - m_Data: 71692
-    - m_Data: 71694
-    - m_Data: 71696
-    - m_Data: 71698
-    - m_Data: 71702
-    - m_Data: 71704
-    - m_Data: 71706
-    - m_Data: 71710
-    - m_Data: 71712
-    - m_Data: 71714
-    - m_Data: 71716
-    - m_Data: 71718
-    - m_Data: 71720
-    - m_Data: 71722
-    - m_Data: 71724
-    - m_Data: 71726
-    - m_Data: 117652
+    - m_Data: 68158
+    - m_Data: 68160
+    - m_Data: 68162
+    - m_Data: 68164
+    - m_Data: 68166
+    - m_Data: 68168
+    - m_Data: 68170
+    - m_Data: 68172
+    - m_Data: 68174
+    - m_Data: 68176
+    - m_Data: 68178
+    - m_Data: 68180
+    - m_Data: 68182
+    - m_Data: 68184
+    - m_Data: 68186
+    - m_Data: 68188
+    - m_Data: 68190
+    - m_Data: 68192
+    - m_Data: 68194
+    - m_Data: 68196
+    - m_Data: 68198
+    - m_Data: 68200
+    - m_Data: 68202
+    - m_Data: 68204
+    - m_Data: 68206
+    - m_Data: 68208
+    - m_Data: 68210
+    - m_Data: 68212
+    - m_Data: 68214
+    - m_Data: 68216
+    - m_Data: 68218
+    - m_Data: 68220
+    - m_Data: 68222
+    - m_Data: 68224
+    - m_Data: 68226
+    - m_Data: 68228
+    - m_Data: 68230
+    - m_Data: 68232
+    - m_Data: 68234
+    - m_Data: 68236
+    - m_Data: 68238
+    - m_Data: 68240
+    - m_Data: 68242
+    - m_Data: 68244
+    - m_Data: 68246
+    - m_Data: 68248
+    - m_Data: 68250
+    - m_Data: 68252
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -2162,54 +1564,54 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 71630
-    - m_Data: 71632
-    - m_Data: 71634
-    - m_Data: 71636
-    - m_Data: 71638
-    - m_Data: 71640
-    - m_Data: 71642
-    - m_Data: 71644
-    - m_Data: 71646
-    - m_Data: 71648
-    - m_Data: 71650
-    - m_Data: 71652
-    - m_Data: 71654
-    - m_Data: 71656
-    - m_Data: 71658
-    - m_Data: 71660
-    - m_Data: 71662
-    - m_Data: 71664
-    - m_Data: 71666
-    - m_Data: 71668
-    - m_Data: 71670
-    - m_Data: 71672
-    - m_Data: 71674
-    - m_Data: 71676
-    - m_Data: 71678
-    - m_Data: 71680
-    - m_Data: 71682
-    - m_Data: 71684
-    - m_Data: 71686
-    - m_Data: 71688
-    - m_Data: 71690
-    - m_Data: 71692
-    - m_Data: 71694
-    - m_Data: 71696
-    - m_Data: 71698
-    - m_Data: 71702
-    - m_Data: 71704
-    - m_Data: 71706
-    - m_Data: 71710
-    - m_Data: 71712
-    - m_Data: 71714
-    - m_Data: 71716
-    - m_Data: 71718
-    - m_Data: 71720
-    - m_Data: 71722
-    - m_Data: 71724
-    - m_Data: 71726
-    - m_Data: 117652
+    - m_Data: 68158
+    - m_Data: 68160
+    - m_Data: 68162
+    - m_Data: 68164
+    - m_Data: 68166
+    - m_Data: 68168
+    - m_Data: 68170
+    - m_Data: 68172
+    - m_Data: 68174
+    - m_Data: 68176
+    - m_Data: 68178
+    - m_Data: 68180
+    - m_Data: 68182
+    - m_Data: 68184
+    - m_Data: 68186
+    - m_Data: 68188
+    - m_Data: 68190
+    - m_Data: 68192
+    - m_Data: 68194
+    - m_Data: 68196
+    - m_Data: 68198
+    - m_Data: 68200
+    - m_Data: 68202
+    - m_Data: 68204
+    - m_Data: 68206
+    - m_Data: 68208
+    - m_Data: 68210
+    - m_Data: 68212
+    - m_Data: 68214
+    - m_Data: 68216
+    - m_Data: 68218
+    - m_Data: 68220
+    - m_Data: 68222
+    - m_Data: 68224
+    - m_Data: 68226
+    - m_Data: 68228
+    - m_Data: 68230
+    - m_Data: 68232
+    - m_Data: 68234
+    - m_Data: 68236
+    - m_Data: 68238
+    - m_Data: 68240
+    - m_Data: 68242
+    - m_Data: 68244
+    - m_Data: 68246
+    - m_Data: 68248
+    - m_Data: 68250
+    - m_Data: 68252
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -2237,11 +1639,10 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs:
-    - m_Data: 53972
+    m_SelectedInstanceIDs: []
     m_LastClickedEntityId:
-      m_Data: 53972
-    m_HadKeyboardFocusLastEvent: 1
+      m_Data: 0
+    m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs:
     - m_Data: 337272
     - m_Data: 21026
@@ -2313,9 +1714,9 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 1
-    y: 625
+    y: 657
     width: 1395
-    height: 368
+    height: 336
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -2354,10 +1755,10 @@ MonoBehaviour:
     m_TextWithWhitespace: "Console\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 0
-    y: 655
-    width: 1396
-    height: 339
+    x: -2
+    y: 657
+    width: 1395
+    height: 336
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -2386,10 +1787,10 @@ MonoBehaviour:
   m_Children: []
   m_Position:
     serializedVersion: 2
-    x: 1397
+    x: 1396
     y: 0
-    width: 523
-    height: 941
+    width: 522
+    height: 932
   m_MinSize: {x: 275, y: 50}
   m_MaxSize: {x: 4000, y: 4000}
   m_ActualView: {fileID: 17}
@@ -2418,10 +1819,10 @@ MonoBehaviour:
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1397
-    y: 79
-    width: 522
-    height: 915
+    x: 1394
+    y: 87
+    width: 521
+    height: 906
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -2443,7 +1844,7 @@ MonoBehaviour:
     m_PrefName: Preview_InspectorPreview
   m_LastInspectedObjectEntityId:
     m_Data: 0
-  m_LastVerticalScrollValue: 0
+  m_LastVerticalScrollValue: 588
   m_GlobalObjectId: 
   m_InspectorMode: 0
   m_LockTracker:
