@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 18b8386e3fe08924ba0325004f7f5f4a, type: 3}
   m_Name: Stephen
   m_EditorClassIdentifier: Assembly-CSharp::CompanionData
-  charImage: {fileID: 21300000, guid: 49cea4d82c4819d439e5b56256978565, type: 3}
-  charName: Stephen
+  charImage: {fileID: 21300000, guid: 408f6b594adaf7a4b9667dffe17394da, type: 3}
+  charName: Dr. Braam
   Vigor: 2
   Finesse: 4
   Psyche: 4

@@ -9239,7 +9239,7 @@ MonoBehaviour:
         typeString: 
       conversationID: 6
       isRoot: 0
-      isGroup: 0
+      isGroup: 1
       nodeColor: 
       delaySimStatus: 0
       falseConditionAction: Block
@@ -9648,7 +9648,7 @@ MonoBehaviour:
       canvasRect:
         serializedVersion: 2
         x: 7198.474
-        y: 1164.4504
+        y: 1165.879
         width: 160
         height: 30
     - id: 110
@@ -9702,8 +9702,8 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 2605.7039, y: 3420.2969}
-    canvasZoom: 0.48999998
+    canvasScrollPosition: {x: 6309.7466, y: 661.4879}
+    canvasZoom: 0.6999998
   - id: 7
     fields:
     - title: Title
