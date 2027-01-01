@@ -15,6 +15,7 @@ public class EquipmentSlot : ItemSlot
         Debug.Log("EQUIPMENT DROP");
         GameObject dropped = eventData.pointerDrag;
         DraggableItem draggableItem = dropped.GetComponent<DraggableItem>();
+        if (draggableItem == null) return;
         Debug.Log(equipType);
         Debug.Log(draggableItem.inventoryData.itemType);
         if (EntityInventory.equippables[equipType].Contains(draggableItem.inventoryData.itemType))

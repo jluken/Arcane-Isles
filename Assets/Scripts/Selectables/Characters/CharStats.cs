@@ -143,7 +143,7 @@ public class CharStats : MonoBehaviour
     {
         Debug.Log("loaded endurance: " + statData.endurance);
         charName = statData.name;
-        charImage = Resources.Load<Sprite>("Sprites/portraits/" + statData.charImageName);
+        charImage = Resources.Load<Sprite>("Sprites/portraits/" + statData.charImageName);  // TODO: maybe not where this goes?
 
         statMap[StatVal.level] = statData.level;
 

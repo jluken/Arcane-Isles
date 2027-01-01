@@ -54,6 +54,7 @@ public class PartyController : MonoBehaviour
         playerChar = party[0];  // main char
         var mainCharData = partyData.partyMembers[0];
         playerChar.LoadFromSaveData(mainCharData);
+        UICharModel.Instance.SetChar(PartyController.Instance.playerChar.renderBody);
         DestroyCompanions();
         foreach (PartyData.CharSaveData partyMemberData in partyData.partyMembers.Skip(1))
         {
@@ -135,7 +136,7 @@ public class PartyController : MonoBehaviour
         {
             var charRoot = recruitedCompanion.transform.root.gameObject;
             SceneLoader.Instance.GetCurrentSceneManager(charRoot).RemoveNPC(recruitedCompanion);
-            SceneManager.MoveGameObjectToScene(charRoot, SceneManager.GetSceneByName("PartyScene")); // TODO: hard coded?
+            SceneManager.MoveGameObjectToScene(charRoot, SceneManager.GetSceneByName("GameplayScene")); // TODO: hard coded?
             recruitedCompanion.Recruit();
             
         }
